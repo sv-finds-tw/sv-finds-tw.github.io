@@ -1,0 +1,8 @@
+# 矽谷找台廠（SV Finds Taiwan）
+
+> 每天追蹤在找台灣工廠、或在買工廠數據的海外新創（多在矽谷）：他們要買工廠的什麼、募資多少、投資人與客戶是誰，以及台灣工廠怎麼接上。只收規模和台灣中小工廠接近、真的可能合作的新創。每筆附日期與原始報導。屬於 B2BWorks（b2bworks.ai）。
+
+- [首頁](https://sv-finds-tw.github.io/)：新創與台灣工廠類型的對照圖；工廠可選類型後用 LINE 登記想被媒合。
+- [English](https://sv-finds-tw.github.io/en.html)：for startups that need Taiwan factories for video data capture, pilot runs or parts.
+- [完整追蹤](https://sv-finds-tw.github.io/track.html)：四個主題——工廠影片換收入、AI 幫買方找工廠、工廠數據與品質、工廠怎麼接；每家新創的募資、投資人、客戶與來源。
+- [隱私說明](https://sv-finds-tw.github.io/privacy.html)

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>完整追蹤｜矽谷找台廠 SV Finds Taiwan</title>
+<meta name="description" content="在找台灣工廠或工廠數據的矽谷新創：募資、投資人、客戶，以及台灣工廠怎麼接上。每筆附日期與原始報導。">
+<link rel="canonical" href="https://sv-finds-tw.github.io/track.html">
+<meta name="theme-color" content="#07080b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<script src="data.js"></script>
+<style>
+:root{--bg:#07080b;--panel:#101218;--fg:#f4efe2;--mut:#a9a596;--gold:#e9b949;--teal:#38d1c5;--line:#ffffff14}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--fg);font-family:Inter,"Noto Sans TC","Noto Sans CJK TC",sans-serif}
+body{display:grid;grid-template-rows:minmax(176px,18fr) 67fr minmax(52px,15fr);height:100dvh;gap:8px;padding:8px}
+.top{display:grid;grid-template-columns:1fr 2fr;gap:8px;min-height:0}
+.goal{position:relative;border-radius:16px;border:1px solid var(--line);background:linear-gradient(135deg,#e9b9491f,#101218 60%);display:flex;align-items:center;gap:12px;padding:10px 14px;min-height:0}
+.home{position:absolute;top:8px;left:10px;color:var(--fg);text-decoration:none;font-weight:900;font-size:12px;border:1px solid var(--gold);padding:4px 10px;border-radius:999px}
+.lang{position:absolute;top:8px;right:10px;color:var(--mut);text-decoration:none;font-weight:700;font-size:12px}
+.ring{width:66px;height:66px;flex:none;margin-top:14px}
+.goal div{margin-top:14px}.goal small{font-size:11px;color:var(--teal);letter-spacing:.16em;font-weight:900}
+.goal b{display:block;font-size:clamp(13px,1.15vw,17px);font-weight:900;line-height:1.3}
+.goal span{font-size:12px;color:var(--mut)}
+/* syllabus: route rail with ship */
+.syl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px 8px 8px;min-height:0;overflow:hidden}
+.rail{position:absolute;left:6%;right:6%;top:15px;height:3px;background:repeating-linear-gradient(90deg,#e9b94966 0 8px,transparent 8px 14px)}
+.ship{position:absolute;top:4px;width:26px;height:24px;transition:left .6s cubic-bezier(.6,.1,.2,1);filter:drop-shadow(0 0 8px #e9b949)}
+.col{display:flex;flex-direction:column;gap:3px;min-width:0}
+.col h3{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:900;padding:4px 6px;border-radius:10px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.col h3 em{flex:none;font-style:normal;width:24px;height:24px;border-radius:8px;display:grid;place-items:center;background:#ffffff12;color:var(--gold);font:900 13px Inter,sans-serif}
+.col.on h3 em{background:var(--gold);color:#140f00;box-shadow:0 0 16px var(--gold)}
+.pill{font:600 12px Inter,"Noto Sans TC",sans-serif;text-align:left;color:var(--mut);background:none;border:0;padding:2px 8px 2px 26px;border-radius:999px;cursor:pointer;position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill:before{content:"";position:absolute;left:12px;top:50%;width:6px;height:6px;border-radius:50%;background:#ffffff30;transform:translateY(-50%)}
+.pill.on{background:var(--gold);color:#140f00;font-weight:900}.pill.on:before{background:#140f00}
+.pill.seen:not(.on):before{background:var(--teal)}
+/* middle */
+.mid{display:grid;grid-template-columns:minmax(240px,1fr) 1.5fr minmax(220px,.8fr);gap:8px;min-height:0}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;min-height:0;overflow:auto}
+.box h2{font-size:clamp(20px,2vw,30px);font-weight:900;margin-bottom:10px}
+.tl{list-style:none;position:relative;padding-left:18px}
+.tl:before{content:"";position:absolute;left:5px;top:4px;bottom:4px;width:2px;background:linear-gradient(var(--gold),var(--teal))}
+.tl li{position:relative;padding:10px 12px;margin-bottom:8px;border-radius:12px;cursor:pointer;border:1px solid transparent}
+.tl li:before{content:"";position:absolute;left:-18px;top:16px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+.tl li.on{background:#ffffff0a;border-color:var(--gold)}.tl li.on:before{background:var(--gold)}
+.tl time{font-size:12px;color:var(--gold);font-weight:800}
+.tl p{font-size:14px;font-weight:800;margin-top:2px;line-height:1.45}
+.det .q{font-size:clamp(18px,1.7vw,26px);font-weight:900;line-height:1.4}
+.det .d{color:var(--mut);margin-top:12px;line-height:1.75;font-size:15px}
+.det .src{margin-top:14px;font-size:13px;color:var(--mut)}.det .src a{color:var(--gold)}
+.need{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}.need h4{font-size:11px;color:var(--teal);letter-spacing:.16em;margin-bottom:10px}.need span{display:inline-block;margin:0 6px 6px 0;padding:6px 11px;border-radius:999px;border:1px solid #38d1c566;color:var(--fg);font-size:13px;font-weight:700}.need span.on{background:var(--teal);color:#05201e;border-color:var(--teal)}.need p{margin-top:8px;color:var(--mut);font-size:14px;line-height:1.6}
+.det .cta{display:inline-block;margin-top:16px;background:var(--gold);color:#140f00;text-decoration:none;font-weight:900;padding:10px 14px;border-radius:12px;font-size:14px}
+.kpi{display:grid;gap:8px;align-content:start}
+.kpi h4{font-size:11px;color:var(--teal);letter-spacing:.16em}
+.kpi div{background:#ffffff08;border-radius:12px;padding:10px 12px;border-left:3px solid var(--gold)}
+.kpi b{display:block;font:900 clamp(20px,2vw,30px)/1.15 Inter,"Noto Sans TC",sans-serif;color:var(--gold)}
+.kpi span{font-size:12px;color:var(--mut)}
+/* bottom */
+.bot{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;min-height:0}
+details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:8px 12px;min-height:0;overflow:auto}
+summary{cursor:pointer;font-weight:900;font-size:14px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"▸ ";color:var(--gold)}details[open] summary:before{content:"▾ "}
+summary em{font-style:normal;color:var(--gold);margin-right:6px}
+details li{font-size:13px;color:var(--mut);margin:4px 0 0 18px}
+#alltext{position:fixed;right:18px;bottom:16px;z-index:5;padding:4px 10px;border-radius:999px;background:#ffffff0d}
+#alltext[open]{border-radius:16px;padding:12px 16px;top:8px;bottom:8px;width:min(560px,92vw);background:var(--panel);border:1.5px solid var(--gold);overflow:auto}
+#alltext summary{font-size:12px;color:var(--mut)}
+#alltext h3{font-size:15px;margin:12px 0 4px}#alltext p{font-size:13px;color:var(--mut);margin:4px 0}
+@media (max-width:900px){
+ html,body{overflow:auto}body{display:block;height:auto;padding:8px}
+ .top,.mid,.bot{grid-template-columns:1fr;margin-bottom:8px}
+ .goal{min-height:96px}
+ .syl{grid-template-columns:repeat(4,minmax(150px,1fr));overflow-x:auto}
+ .rail{right:auto;width:600px}
+ .box{max-height:none}
+ #alltext{position:static;margin-top:8px;display:block}
+}
+</style>
+</head>
+<body>
+<section class="top">
+ <div class="goal"><a class="home" href="index.html" id="home"></a><a class="lang" id="lang"></a>
+  <svg class="ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="#ffffff18" stroke-width="4"/><circle id="arc" cx="18" cy="18" r="15.5" fill="none" stroke="#38d1c5" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 100" transform="rotate(-90 18 18)" pathLength="100"/><text id="pct" x="18" y="21" text-anchor="middle" font-size="9" font-weight="900" fill="#f4efe2"></text></svg>
+  <div><small id="goalK"></small><b id="goal"></b><span id="goalSub"></span></div></div>
+ <nav class="syl" id="syl" aria-label="outline"><div class="rail"></div><svg class="ship" id="ship" viewBox="0 0 26 24" aria-hidden="true"><path d="M2 15 H24 L20 22 H6 Z" fill="#e9b949"/><rect x="7" y="8" width="5" height="6" fill="#38d1c5"/><rect x="13" y="5" width="5" height="9" fill="#e9b949"/></svg></nav>
+</section>
+<section class="mid">
+ <div class="box"><h2 id="subTitle"></h2><ol class="tl" id="tl"></ol></div>
+ <div class="box det" id="det" aria-live="polite"></div>
+ <div class="box kpi" id="kpi"></div>
+</section>
+<section class="bot" id="bot"></section>
+<script>
+(function(){
+const S=window.SITE,$=i=>document.getElementById(i);
+const L=/[?&]en\b/.test(location.search)?'en':'zh';
+if(L==='en'){document.documentElement.lang='en';document.title='Full tracker | SV Finds Taiwan'}
+const T={zh:{home:'← 首頁',homeU:'index.html',lang:'English',goalK:'目標',now:'目前 ',unit:' 家',dash:'重點數字',src:'來源',cta:'我的工廠想被媒合 →',ctaU:'index.html',need:'它需要的台灣工廠'},
+ en:{home:'← Home',homeU:'en.html',lang:'中文',goalK:'GOAL',now:'Now ',unit:'',dash:'KEY NUMBERS',src:'Source',cta:'Find Taiwan factories →',ctaU:'en.html',need:'TAIWAN FACTORIES IT NEEDS'}}[L];
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('home').textContent=T.home;$('home').href=T.homeU;$('lang').textContent=T.lang;
+const G=S.goal,pc=Math.min(100,Math.round(G.current/G.target*100));
+$('goalK').textContent=T.goalK;$('goal').textContent=G[L];$('goalSub').textContent=T.now+G.current+' / '+G.target+T.unit;
+$('arc').setAttribute('stroke-dasharray',pc+' 100');$('pct').textContent=pc+'%';
+$('syl').insertAdjacentHTML('beforeend',S.sections.map(s=>'<div class="col" data-s="'+s.id+'"><h3 data-go="'+s.subs[0].id+'"><em>'+s.id+'</em>'+esc(s[L])+'</h3>'+s.subs.map(u=>'<button class="pill" data-go="'+u.id+'">'+esc(u[L])+'</button>').join('')+'</div>').join(''));
+$('bot').innerHTML=S.bottom.map((b,i)=>'<details><summary><em>'+(i+1)+'</em>'+esc(b[L])+'</summary><ul>'+b.items[L].map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></details>').join('');
+const seen=new Set(JSON.parse(localStorage.getItem('svf-seen')||'[]'));let sub,rec;
+function find(id){for(const s of S.sections)for(const u of s.subs)if(u.id===id)return [s,u];return null}
+function detail(i){rec=i;const r=sub.rec[i],t=r[L];document.querySelectorAll('.tl li').forEach((li,k)=>li.classList.toggle('on',k===i));
+ $('det').innerHTML='<div class="q">'+esc(t[0])+'</div><div class="d">'+esc(t[1])+'</div><div class="src">'+(r.d?esc(r.d)+'・':'')+(r.u?'<a href="'+esc(r.u)+'" target="_blank" rel="noopener">'+esc(r.s)+'</a>':esc(r.s))+'</div><a class="cta" href="'+T.ctaU+'">'+T.cta+'</a>'+needs()}
+function needs(){const st=S.startups.find(x=>x.sec===sub.id);if(!st)return '';return '<div class="need"><h4>'+T.need+'</h4>'+S.factories.map(f=>'<span class="'+(st.needs.includes(f.id)?'on':'')+'">'+esc(f[L])+'</span>').join('')+'<p>'+esc(st[L].buy)+'・'+esc(st[L].how)+'</p></div>'}
+function go(id){const f=find(id)||find('1-1'),[s,u]=f;sub=u;seen.add(u.id);try{localStorage.setItem('svf-seen',JSON.stringify([...seen]))}catch(e){}
+ document.querySelectorAll('.col').forEach(c=>c.classList.toggle('on',c.dataset.s===s.id));
+ document.querySelectorAll('.pill').forEach(p=>{p.classList.toggle('on',p.dataset.go===u.id);p.classList.toggle('seen',seen.has(p.dataset.go))});
+ const col=document.querySelector('.col[data-s="'+s.id+'"]');$('ship').style.left=(col.offsetLeft+8)+'px';
+ $('subTitle').textContent=u[L];
+ $('tl').innerHTML=u.rec.map(r=>'<li tabindex="0"><time>'+esc(r.d)+'</time><p>'+esc(r[L][0])+'</p></li>').join('');
+ $('kpi').innerHTML='<h4>'+T.dash+'</h4>'+u.kpis[L].map(k=>'<div><b>'+esc(k[0])+'</b><span>'+esc(k[1])+'</span></div>').join('');
+ detail(0);const h='#p'+u.id;if(location.hash!==h)history.replaceState(null,'',location.pathname+location.search+h)}
+$('lang').href=(L==='en'?'track.html':'track.html?en')+location.hash;
+$('syl').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){go(b.dataset.go);$('lang').href=(L==='en'?'track.html':'track.html?en')+location.hash}});
+$('tl').addEventListener('click',e=>{const li=e.target.closest('li');if(li)detail([...li.parentNode.children].indexOf(li))});
+addEventListener('hashchange',()=>go(location.hash.replace('#p','')));
+go(location.hash.replace('#p',''));
+})();
+</script>
+<details id="alltext"><summary>全部紀錄文字版 / All records</summary>
+<h3 id="t1-1">工廠影片換收入・Hermai / Factory video → income · Hermai</h3>
+<p>2026-12-15 台灣人在矽谷創辦，請工廠作業員戴雙目相機帽錄下雙手操作，清洗標註後交給矽谷 AI 實驗室。最初做「網頁轉 API」工具，營收未達目標後轉向 AI 訓練資料；台灣工廠是最大的資料來源。產線分析等附加服務目前不收費。 <a href="https://meet.bnext.com.tw/articles/view/53725">數位時代 Meet</a></p>
+<p lang="en">Founded in Silicon Valley by Taiwanese founders; operators wear stereo-camera caps to record hand work, which is cleaned, labeled and delivered to frontier AI labs. It pivoted from a web-to-API tool to AI training data. Taiwan factories are its largest data source; line-analysis add-ons are currently free.</p>
+<h3 id="t1-2">工廠影片換收入・Vision Lab / Factory video → income · Vision Lab</h3>
+<p>2026-06 種子輪 600 萬美元，Race Capital 領投，YC、Foothill、500 Global 參與。在真實產線錄第一人稱與外部影片，搭配 SOP 等級的流程知識，給機器人與 AI 實驗室訓練。 <a href="https://runtimewire.com/article/startup-spotlight-praxis-robotics-robot-training-data">Runtime Wire</a></p>
+<p lang="en">US$6M seed led by Race Capital with YC, Foothill and 500 Global. Records first-person and external video on live lines, paired with SOP-level process knowledge for robotics and AI labs.</p>
+<p>2025 宣稱 27 國、2,000 多家工廠網絡，工廠夥伴可拿資料授權收入。工廠主與作業員在錄製現場一起確認每個步驟、工具與手法，資料才算正確。 <a href="https://www.ycombinator.com/companies/vision-lab">Y Combinator</a></p>
+<p lang="en">Claims a 2,000+ factory network in 27 countries; factory partners earn licensing revenue. Owners and operators take part in capture so each step, tool and technique is recorded correctly.</p>
+<h3 id="t1-3">工廠影片換收入・Allus AI / Factory video → income · Allus AI</h3>
+<p>2026-12 2026 春完成 600 萬美元種子輪（YC、Transpose、Pioneer）。模型在客戶工廠本地執行，客戶可選擇不分享自家資料；正與一家知名實體 AI 公司合作，2027 年要擴大客戶。 <a href="https://www.automate.org/ai/industry-insights/allus-is-building-a-bridge-to-physical-ai">A3 Automate</a></p>
+<p lang="en">Closed a US$6M seed in spring 2026 (YC, Transpose, Pioneer). Models run on-site and customers can opt out of sharing data; working with a prominent physical-AI company, scaling customers in 2027.</p>
+<p>2025 客戶橫跨電子、汽車、食品飲料、快消與高性能材料工廠。用製造業專用的視覺基礎模型看機器、人與流程。 <a href="https://ycombinator.com/companies/allus-ai">Y Combinator</a></p>
+<p lang="en">Customers span electronics, automotive, food &amp; beverage, FMCG and advanced materials. A vision foundation model built for machines, people and processes on the floor.</p>
+<h3 id="t1-4">工廠影片換收入・Praxis・Memories.ai / Factory video → income · Praxis · Memories.ai</h3>
+<p>2026 Praxis Robotics：YC 2026 夏季，3 人，錄第一人稱示範給機器人學。目前只確認 YC 投資，未公布金額與客戶。 <a href="https://runtimewire.com/article/startup-spotlight-praxis-robotics-robot-training-data">Runtime Wire</a></p>
+<p lang="en">Praxis Robotics: YC Summer 2026, three people, records first-person demonstrations. Only YC is confirmed as an investor; no amount or customers disclosed.</p>
+<p>2026-11-10 Memories.ai：付費請一般人戴相機錄做菜、上架、維修，累計募資 1,600 萬美元。首月錄到逾 100 萬小時第一人稱影片，目標 2027 年 3 月前 1,000 萬小時。 <a href="https://fortune.com/2026/11/10/exclusive-in-the-race-for-robot-training-data-ex-meta-researchers-startup-turns-to-gig-workers-with-cameras/">Fortune</a></p>
+<p lang="en">Memories.ai pays people to record cooking, shelving and repairs; US$16M raised. 1M+ hours in its first month; aims for 10M hours by March 2027.</p>
+<h3 id="t2-1">AI 幫買方找工廠・Bloom / AI sourcing · Bloom</h3>
+<p>2026-10 底特律，自稱美國製造版的 AI 阿里巴巴。用 AI 處理需求、媒合、報價與議價，客戶是無人機、機器人、移動載具公司；也提供 BloomPay 融資。 <a href="https://techcrunch.com/?p=3174527">TechCrunch</a></p>
+<p lang="en">Detroit; calls itself an AI-native Alibaba for American manufacturing. AI handles intake, matching, quoting and negotiation for drone, robotics and mobility companies; offers BloomPay financing.</p>
+<h3 id="t2-2">AI 幫買方找工廠・工廠端 AI 業務 / AI sourcing · AI sales for factories</h3>
+<p>2026 Forgepoint 種子輪 980 萬美元，替工廠做 AI 報價與業務。工廠接到詢價常常來不及報價，這是它要解的問題。 <a href="https://hackernoon.com/forgepoint-raises-$98m-from-primary-and-a16z-speedrun-to-give-factories-an-ai-sales-team">HackerNoon</a></p>
+<p lang="en">Forgepoint raised a US$9.8M seed to give factories an AI sales team. Factories often can't quote as fast as requests arrive.</p>
+<p>2026-11-26 Modern Industrials 種子輪 600 萬美元。不換既有系統，直接疊上 AI 處理報價、接單、預測與供應商管理。 <a href="https://theaiinsider.tech/2026/11/26/modern-industrials-announces-6m-in-funding-to-deploy-custom-ai-solutions-to-manufacturers-and-distributors">The AI Insider</a></p>
+<p lang="en">Modern Industrials raised a US$6M seed. Custom AI on top of existing systems for quoting, orders, forecasting and suppliers.</p>
+<p>2026-11 Pedestal AI 種子輪 470 萬美元。AI 直接在企業既有系統上執行供應鏈與物流任務。 <a href="https://www.industrialbriefs.com/pedestal-ai-secures-funding-supply-chain/">Industrial Briefs</a></p>
+<p lang="en">Pedestal AI raised a US$4.7M seed. AI agents run supply-chain tasks inside existing systems.</p>
+<h3 id="t2-3">AI 幫買方找工廠・Atmospheric AI / AI sourcing · Atmospheric AI</h3>
+<p>2026-11 用約 5 萬座工廠模型推算原物料「應該多少錢」。買方用它判斷漲價是否合理；已與 Haleon 合作。賣方報價時也要說得出自己的成本結構。 <a href="https://www.unite.ai/atmospheric-ai-secures-10m-seed-for-procurement-modeling-push/">Unite.AI</a></p>
+<p lang="en">Models ~50,000 factories to estimate what materials should cost. Buyers use it to test price increases; works with Haleon. Sellers need to explain their own cost structure.</p>
+<h3 id="t3-1">工廠數據與品質・SixSense / Factory data &amp; quality · SixSense</h3>
+<p>2025-08 Peak XV 旗下 Surge 領投 850 萬美元。把缺陷影像與機台訊號變成即時良率洞察，資金用於拓展台灣、馬來西亞與美國。 <a href="https://india.entrepreneur.com/?p=84112">Entrepreneur</a></p>
+<p lang="en">US$8.5M led by Peak XV's Surge. Turns defect images and tool signals into real-time yield insight; expanding to Taiwan, Malaysia and the US.</p>
+<h3 id="t3-2">工廠數據與品質・NCredible / Factory data &amp; quality · NCredible</h3>
+<p>2026-11-26 Kakao Ventures 種子輪，做食品廠的生產管理 AI。一套系統處理收料、庫存、生產，並自動產出食品安全與履歷文件。 <a href="https://view.asiae.co.kr/en/article/stock-etc/2026112608283353403">The Asia Business Daily</a></p>
+<p lang="en">Seed from Kakao Ventures for food-plant production AI. One system for receiving, stock and production, with food-safety records generated automatically.</p>
+<h3 id="t3-3">工廠數據與品質・Tristar AI / Factory data &amp; quality · Tristar AI</h3>
+<p>2026-11 A 輪 1,240 萬美元，產線即時抓瑕疵並通知作業員。客戶是 Toyota、Honda、Mercedes 的大型供應商，直接接既有攝影機與生產系統。 <a href="https://www.tristar.ai/press/tristar-ai-raises-12-4m-series-a-to-give-manufacturers-a-quality-inspector-that-never-blinks">Tristar AI</a></p>
+<p lang="en">US$12.4M Series A for real-time defect detection on the line. Serves large suppliers to Toyota, Honda and Mercedes using existing cameras and systems.</p>
+<h3 id="t4-1">工廠怎麼接・錄影前要準備什麼 / How to partner · Before recording</h3>
+<p> 先把每一站的步驟、工具與標準時間寫清楚。買方要的不是隨便錄的影片，而是「每一步在做什麼」都對得上的資料。先把工序拆清楚，錄出來才值錢。 本站整理</p>
+<p lang="en">Write down every station's steps, tools and standard time first. Buyers want footage where every step is labeled correctly. Breaking the process down first is what makes the data valuable.</p>
+<p> 作業員同意、客戶機密與個資要先處理。錄影前取得作業員書面同意、說明用途與報酬；客戶的圖面、商標與臉部先遮蔽。不確定的地方請先問法律專業人士。 本站整理</p>
+<p lang="en">Handle operator consent, client secrets and privacy first. Get written consent from operators and explain use and pay; mask client drawings, logos and faces. Ask a legal professional when unsure.</p>
+<h3 id="t4-2">工廠怎麼接・登記方式 / How to partner · Get listed</h3>
+<p> 工廠：在首頁選工廠類型，按「用 LINE 登記」。我們會用 LINE 回覆，了解你的產線與可錄的工序；有新創在找這一類工廠時優先通知你。 本站</p>
+<p lang="en">Factories: pick your type on the homepage and register on LINE. We reply on LINE to learn your line and processes, and alert you first when a startup needs your kind of factory.</p>
+<p> 海外新創：在英文首頁寫下需要的工廠類型與數量。我們協助找廠、先做工序與 SOP 標準化，再安排錄製或試產。 本站</p>
+<p lang="en">Startups: tell us the factory type and how many you need on the English homepage. We find factories, standardize processes and SOPs first, then arrange capture or pilot runs.</p>
+</details>
+<script>(function(){try{var S='svfindstw',q=location.search;if(/[?&]nt=1/.test(q))localStorage.setItem('vc-nt','1');if(localStorage.getItem('vc-nt'))return;var d=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'}),k='vc-'+S+'-'+d;if(localStorage.getItem(k))return;localStorage.setItem(k,'1');fetch('https://script.google.com/macros/s/AKfycbwaaGDeiywcLvpfQLHhl3dVi9zabM7cCq-796dW2G9WqoSPL6oQMo26179zSe8xPeps/exec',{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({s:S})});}catch(e){}})();</script>
+</body>
+</html>

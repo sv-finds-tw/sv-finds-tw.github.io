@@ -1,0 +1,160 @@
+window.SITE = {
+  updated: "2026-12-16",
+  line: "https://line.me/R/oaMessage/@119czdud/?",
+  mail: "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20request",
+  yt: { zh: "https://www.youtube.com/@svfindstw", en: "" },
+  goal: { zh: "2027-01-31 前 30 家台灣工廠登記想被媒合", en: "30 Taiwan factories ready to partner by Jan 31, 2027", target: 30, current: 0 },
+  factories: [
+    { id: "sew", zh: "車縫・成衣・鞋", en: "Sewing, apparel, footwear" },
+    { id: "metal", zh: "金屬加工・扣件", en: "Metalwork & fasteners" },
+    { id: "elec", zh: "電子組裝", en: "Electronics assembly" },
+    { id: "food", zh: "食品・包裝", en: "Food & packaging" },
+    { id: "plastic", zh: "塑膠・射出", en: "Plastics & molding" },
+    { id: "other", zh: "其他製造", en: "Other manufacturing" }
+  ],
+  // 首頁地圖：每家新創＝矽谷那側的一個點；needs＝它要的工廠類型（連到台灣那側）
+  startups: [
+    { id: "hermai", name: "Hermai", sec: "1-1", x: 14, y: 12, needs: ["sew","elec","metal","food"],
+      zh: { buy: "向台灣工廠買作業員第一人稱的雙手操作影片", money: "未公開", how: "已和數十間台灣工廠合作" },
+      en: { buy: "Buys first-person hands-on footage from Taiwan factory floors", money: "Not disclosed", how: "Already works with dozens of Taiwan factories" } },
+    { id: "visionlab", name: "Vision Lab", sec: "1-2", x: 30, y: 24, needs: ["elec","metal","food","plastic"],
+      zh: { buy: "工廠第一人稱影片＋SOP 等級的流程知識", money: "種子輪 600 萬美元", how: "工廠夥伴可拿資料授權收入" },
+      en: { buy: "First-person factory video paired with SOP-level process knowledge", money: "US$6M seed", how: "Factory partners earn data-licensing revenue" } },
+    { id: "allus", name: "Allus AI", sec: "1-3", x: 12, y: 36, needs: ["elec","food","plastic"],
+      zh: { buy: "用工廠影片抓瑕疵、把人工作業標準化", money: "種子輪 600 萬美元", how: "按每座工廠收月費" },
+      en: { buy: "Factory video for defect checks and task standardization", money: "US$6M seed", how: "Monthly fee per factory" } },
+    { id: "bloom", name: "Bloom", sec: "2-1", x: 30, y: 48, needs: ["metal","elec","plastic"],
+      zh: { buy: "幫無人機、機器人公司找零件供應商", money: "種子輪 360 萬美元", how: "已有 140 多家硬體公司用過" },
+      en: { buy: "Finds part suppliers for drone and robotics companies", money: "US$3.6M seed", how: "Used by 140+ hardware companies" } },
+    { id: "forgepoint", name: "Forgepoint", sec: "2-2", x: 10, y: 60, needs: ["metal","plastic","other"],
+      zh: { buy: "替工廠做 AI 報價與業務", money: "種子輪 980 萬美元", how: "讓工廠更快回覆詢價" },
+      en: { buy: "AI quoting and sales for factories", money: "US$9.8M seed", how: "Helps factories answer RFQs faster" } },
+    { id: "sixsense", name: "SixSense", sec: "3-1", x: 28, y: 72, needs: ["elec"],
+      zh: { buy: "把產線缺陷影像變成良率洞察", money: "850 萬美元", how: "正在拓展台灣市場" },
+      en: { buy: "Turns defect images into yield insight", money: "US$8.5M", how: "Expanding into Taiwan" } }
+  ],
+  numbers: {
+    zh: [ { v: 13, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
+    en: [ { v: 13, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
+  },
+  sections: [
+    { id: "1", zh: "工廠影片換收入", en: "Factory video → income", subs: [
+      { id: "1-1", zh: "Hermai", en: "Hermai",
+        kpis: { zh: [["未公開","募資"],["數十間","合作的台灣工廠"],["2026-05","成立"]], en: [["Not disclosed","Funding"],["Dozens","Taiwan factories"],["May 2026","Founded"]] },
+        rec: [
+          { d: "2026-12-15", u: "https://meet.bnext.com.tw/articles/view/53725", s: "數位時代 Meet",
+            zh: ["台灣人在矽谷創辦，請工廠作業員戴雙目相機帽錄下雙手操作，清洗標註後交給矽谷 AI 實驗室", "最初做「網頁轉 API」工具，營收未達目標後轉向 AI 訓練資料；台灣工廠是最大的資料來源。產線分析等附加服務目前不收費。"],
+            en: ["Founded in Silicon Valley by Taiwanese founders; operators wear stereo-camera caps to record hand work, which is cleaned, labeled and delivered to frontier AI labs", "It pivoted from a web-to-API tool to AI training data. Taiwan factories are its largest data source; line-analysis add-ons are currently free."] }
+        ] },
+      { id: "1-2", zh: "Vision Lab", en: "Vision Lab",
+        kpis: { zh: [["600 萬美元","種子輪"],["8 人","團隊"],["2,000+","宣稱合作工廠"]], en: [["US$6M","Seed"],["8","Team"],["2,000+","Factories claimed"]] },
+        rec: [
+          { d: "2026-06", u: "https://runtimewire.com/article/startup-spotlight-praxis-robotics-robot-training-data", s: "Runtime Wire",
+            zh: ["種子輪 600 萬美元，Race Capital 領投，YC、Foothill、500 Global 參與", "在真實產線錄第一人稱與外部影片，搭配 SOP 等級的流程知識，給機器人與 AI 實驗室訓練。"],
+            en: ["US$6M seed led by Race Capital with YC, Foothill and 500 Global", "Records first-person and external video on live lines, paired with SOP-level process knowledge for robotics and AI labs."] },
+          { d: "2025", u: "https://www.ycombinator.com/companies/vision-lab", s: "Y Combinator",
+            zh: ["宣稱 27 國、2,000 多家工廠網絡，工廠夥伴可拿資料授權收入", "工廠主與作業員在錄製現場一起確認每個步驟、工具與手法，資料才算正確。"],
+            en: ["Claims a 2,000+ factory network in 27 countries; factory partners earn licensing revenue", "Owners and operators take part in capture so each step, tool and technique is recorded correctly."] }
+        ] },
+      { id: "1-3", zh: "Allus AI", en: "Allus AI",
+        kpis: { zh: [["600 萬美元","種子輪"],["2023","成立"],["月費","按工廠收"]], en: [["US$6M","Seed"],["2023","Founded"],["Monthly","Per factory"]] },
+        rec: [
+          { d: "2026-12", u: "https://www.automate.org/ai/industry-insights/allus-is-building-a-bridge-to-physical-ai", s: "A3 Automate",
+            zh: ["2026 春完成 600 萬美元種子輪（YC、Transpose、Pioneer）", "模型在客戶工廠本地執行，客戶可選擇不分享自家資料；正與一家知名實體 AI 公司合作，2027 年要擴大客戶。"],
+            en: ["Closed a US$6M seed in spring 2026 (YC, Transpose, Pioneer)", "Models run on-site and customers can opt out of sharing data; working with a prominent physical-AI company, scaling customers in 2027."] },
+          { d: "2025", u: "https://ycombinator.com/companies/allus-ai", s: "Y Combinator",
+            zh: ["客戶橫跨電子、汽車、食品飲料、快消與高性能材料工廠", "用製造業專用的視覺基礎模型看機器、人與流程。"],
+            en: ["Customers span electronics, automotive, food & beverage, FMCG and advanced materials", "A vision foundation model built for machines, people and processes on the floor."] }
+        ] },
+      { id: "1-4", zh: "Praxis・Memories.ai", en: "Praxis · Memories.ai",
+        kpis: { zh: [["3 人","Praxis 團隊"],["1,600 萬美元","Memories.ai 累計"],["100 萬小時","首月錄到的影片"]], en: [["3","Praxis team"],["US$16M","Memories.ai total"],["1M hours","First-month video"]] },
+        rec: [
+          { d: "2026", u: "https://runtimewire.com/article/startup-spotlight-praxis-robotics-robot-training-data", s: "Runtime Wire",
+            zh: ["Praxis Robotics：YC 2026 夏季，3 人，錄第一人稱示範給機器人學", "目前只確認 YC 投資，未公布金額與客戶。"],
+            en: ["Praxis Robotics: YC Summer 2026, three people, records first-person demonstrations", "Only YC is confirmed as an investor; no amount or customers disclosed."] },
+          { d: "2026-11-10", u: "https://fortune.com/2026/11/10/exclusive-in-the-race-for-robot-training-data-ex-meta-researchers-startup-turns-to-gig-workers-with-cameras/", s: "Fortune",
+            zh: ["Memories.ai：付費請一般人戴相機錄做菜、上架、維修，累計募資 1,600 萬美元", "首月錄到逾 100 萬小時第一人稱影片，目標 2027 年 3 月前 1,000 萬小時。"],
+            en: ["Memories.ai pays people to record cooking, shelving and repairs; US$16M raised", "1M+ hours in its first month; aims for 10M hours by March 2027."] }
+        ] }
+    ] },
+    { id: "2", zh: "AI 幫買方找工廠", en: "AI sourcing", subs: [
+      { id: "2-1", zh: "Bloom", en: "Bloom",
+        kpis: { zh: [["360 萬美元","種子輪"],["140+","用過的硬體公司"],["2,000+","完成媒合"]], en: [["US$3.6M","Seed"],["140+","Hardware companies"],["2,000+","Matches"]] },
+        rec: [
+          { d: "2026-10", u: "https://techcrunch.com/?p=3174527", s: "TechCrunch",
+            zh: ["底特律，自稱美國製造版的 AI 阿里巴巴", "用 AI 處理需求、媒合、報價與議價，客戶是無人機、機器人、移動載具公司；也提供 BloomPay 融資。"],
+            en: ["Detroit; calls itself an AI-native Alibaba for American manufacturing", "AI handles intake, matching, quoting and negotiation for drone, robotics and mobility companies; offers BloomPay financing."] }
+        ] },
+      { id: "2-2", zh: "工廠端 AI 業務", en: "AI sales for factories",
+        kpis: { zh: [["980 萬美元","Forgepoint"],["600 萬美元","Modern Industrials"],["470 萬美元","Pedestal AI"]], en: [["US$9.8M","Forgepoint"],["US$6M","Modern Industrials"],["US$4.7M","Pedestal AI"]] },
+        rec: [
+          { d: "2026", u: "https://hackernoon.com/forgepoint-raises-$98m-from-primary-and-a16z-speedrun-to-give-factories-an-ai-sales-team", s: "HackerNoon",
+            zh: ["Forgepoint 種子輪 980 萬美元，替工廠做 AI 報價與業務", "工廠接到詢價常常來不及報價，這是它要解的問題。"],
+            en: ["Forgepoint raised a US$9.8M seed to give factories an AI sales team", "Factories often can't quote as fast as requests arrive."] },
+          { d: "2026-11-26", u: "https://theaiinsider.tech/2026/11/26/modern-industrials-announces-6m-in-funding-to-deploy-custom-ai-solutions-to-manufacturers-and-distributors", s: "The AI Insider",
+            zh: ["Modern Industrials 種子輪 600 萬美元", "不換既有系統，直接疊上 AI 處理報價、接單、預測與供應商管理。"],
+            en: ["Modern Industrials raised a US$6M seed", "Custom AI on top of existing systems for quoting, orders, forecasting and suppliers."] },
+          { d: "2026-11", u: "https://www.industrialbriefs.com/pedestal-ai-secures-funding-supply-chain/", s: "Industrial Briefs",
+            zh: ["Pedestal AI 種子輪 470 萬美元", "AI 直接在企業既有系統上執行供應鏈與物流任務。"],
+            en: ["Pedestal AI raised a US$4.7M seed", "AI agents run supply-chain tasks inside existing systems."] }
+        ] },
+      { id: "2-3", zh: "Atmospheric AI", en: "Atmospheric AI",
+        kpis: { zh: [["1,000 萬美元","種子輪"],["約 100 家","製造商客戶"],["5 萬座","工廠成本模型"]], en: [["US$10M","Seed"],["~100","Manufacturers"],["50k","Factory cost models"]] },
+        rec: [
+          { d: "2026-11", u: "https://www.unite.ai/atmospheric-ai-secures-10m-seed-for-procurement-modeling-push/", s: "Unite.AI",
+            zh: ["用約 5 萬座工廠模型推算原物料「應該多少錢」", "買方用它判斷漲價是否合理；已與 Haleon 合作。賣方報價時也要說得出自己的成本結構。"],
+            en: ["Models ~50,000 factories to estimate what materials should cost", "Buyers use it to test price increases; works with Haleon. Sellers need to explain their own cost structure."] }
+        ] }
+    ] },
+    { id: "3", zh: "工廠數據與品質", en: "Factory data & quality", subs: [
+      { id: "3-1", zh: "SixSense", en: "SixSense",
+        kpis: { zh: [["850 萬美元","募資"],["新加坡","總部"],["台灣","拓展中"]], en: [["US$8.5M","Raised"],["Singapore","HQ"],["Taiwan","Expanding"]] },
+        rec: [
+          { d: "2025-08", u: "https://india.entrepreneur.com/?p=84112", s: "Entrepreneur",
+            zh: ["Peak XV 旗下 Surge 領投 850 萬美元", "把缺陷影像與機台訊號變成即時良率洞察，資金用於拓展台灣、馬來西亞與美國。"],
+            en: ["US$8.5M led by Peak XV's Surge", "Turns defect images and tool signals into real-time yield insight; expanding to Taiwan, Malaysia and the US."] }
+        ] },
+      { id: "3-2", zh: "NCredible", en: "NCredible",
+        kpis: { zh: [["種子輪","金額未公開"],["韓國","食品廠"],["法規文件","自動產出"]], en: [["Seed","Undisclosed"],["Korea","Food plants"],["Compliance","Auto-generated"]] },
+        rec: [
+          { d: "2026-11-26", u: "https://view.asiae.co.kr/en/article/stock-etc/2026112608283353403", s: "The Asia Business Daily",
+            zh: ["Kakao Ventures 種子輪，做食品廠的生產管理 AI", "一套系統處理收料、庫存、生產，並自動產出食品安全與履歷文件。"],
+            en: ["Seed from Kakao Ventures for food-plant production AI", "One system for receiving, stock and production, with food-safety records generated automatically."] }
+        ] },
+      { id: "3-3", zh: "Tristar AI", en: "Tristar AI",
+        kpis: { zh: [["1,240 萬美元","A 輪"],["車廠供應商","客戶"],["接現有設備","不換系統"]], en: [["US$12.4M","Series A"],["Auto suppliers","Customers"],["Existing gear","No rip-and-replace"]] },
+        rec: [
+          { d: "2026-11", u: "https://www.tristar.ai/press/tristar-ai-raises-12-4m-series-a-to-give-manufacturers-a-quality-inspector-that-never-blinks", s: "Tristar AI",
+            zh: ["A 輪 1,240 萬美元，產線即時抓瑕疵並通知作業員", "客戶是 Toyota、Honda、Mercedes 的大型供應商，直接接既有攝影機與生產系統。"],
+            en: ["US$12.4M Series A for real-time defect detection on the line", "Serves large suppliers to Toyota, Honda and Mercedes using existing cameras and systems."] }
+        ] }
+    ] },
+    { id: "4", zh: "工廠怎麼接", en: "How to partner", subs: [
+      { id: "4-1", zh: "錄影前要準備什麼", en: "Before recording",
+        kpis: { zh: [["SOP","先寫清楚"],["同意書","作業員簽"],["機密","先遮"]], en: [["SOP","Written first"],["Consent","Every operator"],["Secrets","Masked"]] },
+        rec: [
+          { d: "", u: "", s: "本站整理",
+            zh: ["先把每一站的步驟、工具與標準時間寫清楚", "買方要的不是隨便錄的影片，而是「每一步在做什麼」都對得上的資料。先把工序拆清楚，錄出來才值錢。"],
+            en: ["Write down every station's steps, tools and standard time first", "Buyers want footage where every step is labeled correctly. Breaking the process down first is what makes the data valuable."] },
+          { d: "", u: "", s: "本站整理",
+            zh: ["作業員同意、客戶機密與個資要先處理", "錄影前取得作業員書面同意、說明用途與報酬；客戶的圖面、商標與臉部先遮蔽。不確定的地方請先問法律專業人士。"],
+            en: ["Handle operator consent, client secrets and privacy first", "Get written consent from operators and explain use and pay; mask client drawings, logos and faces. Ask a legal professional when unsure."] }
+        ] },
+      { id: "4-2", zh: "登記方式", en: "Get listed",
+        kpis: { zh: [["1 分鐘","登記"],["LINE","工廠"],["Email","海外新創"]], en: [["1 min","To register"],["LINE","Factories"],["Email","Startups"]] },
+        rec: [
+          { d: "", u: "", s: "本站",
+            zh: ["工廠：在首頁選工廠類型，按「用 LINE 登記」", "我們會用 LINE 回覆，了解你的產線與可錄的工序；有新創在找這一類工廠時優先通知你。"],
+            en: ["Factories: pick your type on the homepage and register on LINE", "We reply on LINE to learn your line and processes, and alert you first when a startup needs your kind of factory."] },
+          { d: "", u: "", s: "本站",
+            zh: ["海外新創：在英文首頁寫下需要的工廠類型與數量", "我們協助找廠、先做工序與 SOP 標準化，再安排錄製或試產。"],
+            en: ["Startups: tell us the factory type and how many you need on the English homepage", "We find factories, standardize processes and SOPs first, then arrange capture or pilot runs."] }
+        ] }
+    ] }
+  ],
+  bottom: [
+    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
+    { zh: "常見問題", en: "FAQ", items: { zh: ["登記要錢嗎？不用。", "會公開我的工廠嗎？不會，只有你同意才會介紹給新創。", "大公司的新聞會收嗎？只收規模和台灣中小工廠接近、真的可能合作的新創。"], en: ["Is it free? Yes.", "Will my company be public? No, only shared with your consent.", "Do you cover big companies? No — only startups small enough to actually partner with Taiwan SMEs."] } },
+    { zh: "資料來源與方法", en: "Sources & method", items: { zh: ["每筆紀錄附日期與原始報導連結。", "募資金額照公開報導，未公開就寫未公開，不估算。", "每天更新。"], en: ["Every record links to its original report.", "Funding figures as publicly reported; undisclosed means undisclosed.", "Updated daily."] } }
+  ]
+};
