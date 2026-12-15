@@ -1,18 +1,105 @@
 {
- "goal":{"traffic":"共同規則流量門檻：網站與 YT 每天各 ≥1,000 連續 7 天，或單片 ≥10,000","small":"2027-01-31 前 30 家台灣工廠用 LINE 登記想被媒合","money_ladder":["0 流量","1 工廠登記名單","2 驗證需求（新創願付在地媒合／工序標準化費）","3 第一筆收入","4 穩定金流"]},
- "money_step":0,
- "channel":{"zh":{"name":"矽谷找台廠","handle":"@svfindstw","id":"UCJMBM8MgTb09_CdKzMuQ9Pg"},"en":{"name":"SV Finds Taiwan","handle":"@svfindstaiwan","id":null,"note":"2026-12-16 建立頁已填好，等創辦人按建立頻道"}},
- "site":"https://sv-finds-tw.github.io/","counter":{"zh":"svfindstw","en":"svfindstw-en"},
- "line":"@119czdud（賦展 LINE，工廠登記）","mail":"bin@flowchaintech.com（英文頁新創詢問）",
- "startups_tracked":13,
- "topics_done":["Hermai 向台灣工廠買作業員第一人稱影片"],
- "topics_plan":["Vision Lab 工廠夥伴拿資料授權收入","Allus AI 工廠影片抓瑕疵、按廠收月費","Bloom 幫無人機機器人公司找零件廠","Forgepoint 工廠 AI 報價","錄影前要準備什麼（SOP、同意書、遮機密）","SixSense 良率 AI 進台灣","NCredible 食品廠生管 AI","Atmospheric AI 買方算應有成本"],
- "shorts":[{"d":"2026-12-16","id":"NjXaqe8dFsg","ch":"zh","topic":"Hermai","style":"A","style_note":"問句開頭＋無聊清單變地圖","views_24h":null,"views_7d":null,"music":"Tech Talk (Audionautix, CC BY 4.0，已在說明欄註明出處)"}],
- "articles":[],
- "music_used":[{"d":"2026-12-16","video":"NjXaqe8dFsg","track":"Tech Talk","style":"technology"}],
- "music_missing":0,
- "queue":["zh B 版（數字開頭『數十間台灣工廠已經在賣影片』）還沒上傳：用 ops/video/short.html#zhB 重做","英文頻道還沒建立：建好後換頭像橫幅（brand/avatar-en.png、banner-en.png）、簡介、連結 https://sv-finds-tw.github.io/en.html，上傳 enA、enB","中文頻道頭像橫幅（brand/avatar-zh.png、banner-zh.png）等創辦人看過再換"],
- "metrics":[],"gate":{"passed":false},
- "run":[],
- "log":[{"d":"2026-12-16","done":"開站（首頁、英文頁、追蹤頁 13 家新創）、Search Console 驗證＋sitemap、中文頻道與第 1 支 Shorts＋音樂","stuck":"英文頻道等創辦人按建立","next":"第一篇 SEO 文章、zh B 版、英文頻道","fix":"音樂選『不需註明出處』的歌，避免每支都要加出處"}]
+ "goal": {
+  "traffic": "共同規則流量門檻：網站與 YT 每天各 ≥1,000 連續 7 天，或單片 ≥10,000",
+  "small": "2027-01-31 前 30 家台灣工廠用 LINE 登記想被媒合",
+  "money_ladder": [
+   "0 流量",
+   "1 工廠登記名單",
+   "2 驗證需求（新創願付在地媒合／工序標準化費）",
+   "3 第一筆收入",
+   "4 穩定金流"
+  ]
+ },
+ "money_step": 0,
+ "channel": {
+  "zh": {
+   "name": "矽谷找台廠",
+   "handle": "@svfindstw",
+   "id": "UCJMBM8MgTb09_CdKzMuQ9Pg"
+  },
+  "en": {
+   "name": "SV Finds Taiwan",
+   "handle": "@svfindstaiwan",
+   "id": "UCYImvxKZahvfzMQfoLrxa2w"
+  }
+ },
+ "site": "https://sv-finds-tw.github.io/",
+ "counter": {
+  "zh": "svfindstw",
+  "en": "svfindstw-en"
+ },
+ "line": "@119czdud（賦展 LINE，工廠登記）",
+ "mail": "bin@flowchaintech.com（英文頁新創詢問）",
+ "startups_tracked": 13,
+ "topics_done": [
+  "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）"
+ ],
+ "topics_plan": [
+  "Vision Lab 工廠夥伴拿資料授權收入",
+  "Allus AI 工廠影片抓瑕疵、按廠收月費",
+  "Bloom 幫無人機機器人公司找零件廠",
+  "Forgepoint 工廠 AI 報價",
+  "錄影前要準備什麼（SOP、同意書、遮機密）",
+  "SixSense 良率 AI 進台灣",
+  "NCredible 食品廠生管 AI",
+  "Atmospheric AI 買方算應有成本"
+ ],
+ "shorts": [
+  {
+   "d": "2026-12-16",
+   "id": "NjXaqe8dFsg",
+   "ch": "zh",
+   "topic": "Hermai",
+   "style": "A",
+   "style_note": "問句開頭＋無聊清單變地圖",
+   "views_24h": null,
+   "views_7d": null,
+   "music": "Tech Talk (Audionautix, CC BY 4.0，已在說明欄註明出處)"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "mvs_D4lbkmg",
+   "ch": "en",
+   "topic": "Hermai",
+   "style": "A",
+   "style_note": "question hook + boring list to map",
+   "views_24h": null,
+   "views_7d": null,
+   "music": "Statement (no attribution)"
+  }
+ ],
+ "articles": [],
+ "music_used": [
+  {
+   "d": "2026-12-16",
+   "video": "NjXaqe8dFsg",
+   "track": "Tech Talk",
+   "style": "technology"
+  },
+  {
+   "d": "2026-12-16",
+   "video": "mvs_D4lbkmg",
+   "track": "Statement",
+   "style": "no-attribution library"
+  }
+ ],
+ "music_missing": 0,
+ "queue": [
+  "中英 B 版（數字開頭『數十間台灣工廠已經在賣影片』）還沒上傳：用 brand/short.html#zhB、#enB 重做，各加音樂",
+  "中英頻道頭像與橫幅（brand/avatar-*.png、banner-*.png）等創辦人看過再換"
+ ],
+ "metrics": [],
+ "gate": {
+  "passed": false
+ },
+ "run": [],
+ "log": [
+  {
+   "d": "2026-12-16",
+   "done": "開站（首頁、英文頁、追蹤頁 13 家新創）、Search Console 驗證＋sitemap、中文頻道與第 1 支 Shorts＋音樂",
+   "stuck": "頭像等創辦人確認",
+   "next": "第一篇 SEO 文章、zh B 版、英文頻道",
+   "fix": "音樂選『不需註明出處』的歌，避免每支都要加出處"
+  }
+ ]
 }
