@@ -86,7 +86,7 @@
  "music_missing": 0,
  "queue": [
   "中英 B 版（數字開頭『數十間台灣工廠已經在賣影片』）還沒上傳：用 brand/short.html#zhB、#enB 重做，各加音樂",
-  "中英頻道頭像與橫幅（brand/avatar-*.png、banner-*.png）等創辦人看過再換"
+  "2026-12-16 頭像與橫幅已換上兩個頻道（橫幅 YouTube 處理中）：下一趟確認頻道頁橫幅有顯示，沒有就重傳 brand/banner-*.png"
  ],
  "metrics": [],
  "gate": {
