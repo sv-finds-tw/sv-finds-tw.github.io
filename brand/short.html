@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:720px;height:1280px;overflow:hidden;background:#07080b;font-family:"Noto Sans CJK TC","Noto Sans TC",Inter,sans-serif;color:#fff}
+body:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 46px,#ffffff08 46px 48px),repeating-linear-gradient(90deg,transparent 0 46px,#ffffff08 46px 48px)}
+.hook{position:absolute;top:70px;left:30px;right:30px;text-align:center;font-weight:900;font-size:66px;line-height:1.15;-webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:0 6px 0 #000}
+.hook em,.cap em{font-style:normal;color:#ffd21f}
+.stage{position:absolute;top:320px;left:40px;width:640px;height:560px;border-radius:28px;overflow:hidden}
+.before{position:absolute;inset:0;background:#d9d9dc;color:#333;padding:36px 40px}
+.before h3{font-size:34px;font-weight:900;margin-bottom:18px;color:#222}
+.before li{font-size:28px;margin:14px 0 0 30px;color:#555}
+.after{position:absolute;inset:0;background:radial-gradient(60% 50% at 25% 60%,#38d1c533,transparent),radial-gradient(50% 50% at 85% 30%,#e9b94933,transparent),#0f1218;border:3px solid #e9b949;border-radius:28px}
+.big{position:absolute;left:34px;top:24px;font-weight:900;font-size:104px;color:#e9b949;line-height:1}
+.lab{position:absolute;left:38px;top:140px;font-size:28px;color:#d8d3c4;font-weight:700;right:30px}
+.tw{position:absolute;left:60px;top:230px;width:150px;height:290px}
+.sv{position:absolute;right:46px;top:250px;width:170px;padding:16px 10px;border-radius:18px;background:#e9b949;color:#140f00;text-align:center;font:900 26px Inter,"Noto Sans CJK TC",sans-serif;line-height:1.2}
+.dot{position:absolute;width:22px;height:22px;border-radius:6px;background:#38d1c5;box-shadow:0 0 18px #38d1c5;transform:translate(-50%,-50%)}
+.pkt{position:absolute;width:58px;height:42px;border-radius:8px;background:#fff;border:4px solid #000;transform:translate(-50%,-50%)}
+.pkt:after{content:"";position:absolute;left:20px;top:9px;border-left:16px solid #e11;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.tag{position:absolute;top:900px;left:50%;transform:translateX(-50%);background:#e9b949;color:#140f00;font-weight:900;font-size:26px;padding:8px 20px;border-radius:12px;white-space:nowrap}
+.cap{position:absolute;top:960px;left:24px;right:24px;text-align:center;font-weight:900;font-size:68px;line-height:1.12;-webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:0 6px 0 #000}
+.stk{position:absolute;font-weight:900;font-size:36px;padding:10px 22px;border-radius:14px;transform:rotate(-8deg);border:4px solid #000;white-space:nowrap}
+.red{background:#ff3b3b;top:296px;right:26px}.green{background:#38d1c5;color:#04211e;top:880px;right:26px;transform:rotate(6deg)}
+.ask{position:absolute;left:44px;right:44px;top:1100px;background:#000;border:3px solid #e9b949;border-radius:22px;padding:16px 20px;text-align:center;font-weight:900;font-size:34px;line-height:1.25}
+.ask small{display:block;font-size:26px;color:#38d1c5;margin-top:8px}
+.av{display:inline-block;width:40px;height:40px;border-radius:50%;vertical-align:middle;margin-right:8px;background:url(../brand/avatar-zh.png) center/cover;border:2px solid #e9b949}
+.hand{display:inline-block;width:26px;height:26px;border-radius:50%;background:#fff;vertical-align:middle;margin-left:6px;box-shadow:0 0 0 6px #ffffff44}
+</style></head><body>
+<div class="hook" id="hook"></div>
+<div class="stage">
+ <div class="before" id="before"></div>
+ <div class="after" id="after"><div class="big" id="big"></div><div class="lab" id="lab"></div>
+  <svg class="tw" viewBox="0 0 50 100" preserveAspectRatio="none"><path d="M33 2 C38 3 42 6 43 11 C44 20 42 32 40 44 C38 56 34 68 30 78 C27 86 24 93 21 99 C19 95 17 89 15 83 C11 73 8 62 8 52 C8 40 12 28 18 18 C23 10 28 4 33 2 Z" fill="#38d1c51a" stroke="#38d1c5" stroke-width="1.6"/></svg>
+  <div id="dots"></div><div class="sv" id="sv"></div><div id="pk"></div></div>
+</div>
+<div class="stk red" id="red"></div><div class="stk green" id="green"></div>
+<div class="tag" id="tag"></div>
+<div class="cap" id="cap"></div>
+<div class="ask" id="ask"></div>
+<script>
+const V={
+ zhA:{hook:'矽谷在<em>買</em><br>台灣工廠的影片？',before:['工廠每天的動作',['取料、車縫、檢查','一天做幾千次','沒有人記錄','也沒有人付錢']],big:'數十間',lab:'台灣工廠已經在供影片',sv:'矽谷<br>AI 實驗室',
+  caps:[[0,'作業員的<em>雙手</em>'],[1.3,'正在被<em>買</em>'],[2.5,'矽谷新創'],[3.4,'<em>Hermai</em>'],[4.4,'戴<em>相機帽</em>'],[5.5,'錄下第一人稱'],[6.6,'雙手怎麼做'],[7.7,'賣給 <em>AI 實驗室</em>'],[9,'教機器人'],[10,'做工廠的事'],[11.2,'你的工廠'],[12.3,'<em>也能接</em>']],
+  red:['沒人付錢',0,2.4],green:['變收入',6,9.5],tag:'矽谷找台廠',ask:['你的工廠哪一站<br>最難教新人？','點頭像，首頁有連結'],sec:15},
+ zhB:{hook:'<em>數十間</em>台灣工廠<br>已經在賣影片',before:['你以為的工廠影片',['監視器畫面','錄完就刪','只拿來查責任','沒有價值']],big:'第一人稱',lab:'作業員戴相機錄雙手動作',sv:'矽谷<br>AI 實驗室',
+  caps:[[0,'監視器錄的'],[1.2,'<em>不值錢</em>'],[2.4,'值錢的是'],[3.4,'<em>第一人稱</em>'],[4.5,'雙手怎麼做'],[5.6,'Hermai'],[6.5,'向<em>數十間</em>台廠買'],[7.8,'清洗、標註'],[8.9,'交給<em>矽谷</em>'],[10,'先把工序'],[11,'<em>寫清楚</em>'],[12.2,'錄的才值錢']],
+  red:['錄完就刪',0,2.4],green:['有人買',6.5,9.5],tag:'矽谷找台廠',ask:['你的工廠<br>有 SOP 嗎？','點頭像，首頁有連結'],sec:15},
+ enA:{hook:'Silicon Valley is<br><em>buying</em> factory video',before:['A factory day',['Pick, sew, inspect','Thousands of times','Nobody records it','Nobody pays']],big:'Dozens',lab:'of Taiwan factories already supply footage',sv:'AI labs<br>in the Valley',
+  caps:[[0,'Workers\' <em>hands</em>'],[1.3,'are now <em>data</em>'],[2.5,'Startup'],[3.4,'<em>Hermai</em>'],[4.4,'camera caps'],[5.5,'first-person video'],[6.6,'of real hand work'],[7.7,'sold to <em>AI labs</em>'],[9,'to train robots'],[10,'for factory jobs'],[11.2,'Need Taiwan'],[12.3,'<em>factories?</em>']],
+  red:['Unpaid',0,2.4],green:['Paid data',6,9.5],tag:'SV Finds Taiwan',ask:['Which factory task<br>is hardest to teach?','Tap our profile — link on the channel page'],sec:15},
+ enB:{hook:'<em>Dozens</em> of Taiwan<br>factories sell video',before:['What you think it is',['CCTV footage','Deleted weekly','Only for blame','Worthless']],big:'POV',lab:'operators record their hands with stereo caps',sv:'AI labs<br>in the Valley',
+  caps:[[0,'CCTV footage'],[1.2,'is <em>worthless</em>'],[2.4,'what sells is'],[3.4,'<em>first-person</em>'],[4.5,'hand work'],[5.6,'Hermai buys'],[6.5,'from <em>dozens</em>'],[7.8,'cleans, labels'],[8.9,'ships to <em>labs</em>'],[10,'Write the steps'],[11,'<em>first</em>'],[12.2,'then record']],
+  red:['Deleted',0,2.4],green:['Sold',6.5,9.5],tag:'SV Finds Taiwan',ask:['Does your line<br>have written SOPs?','Tap our profile — link on the channel page'],sec:15}
+};
+const C=V[location.hash.slice(1)||'zhA'];
+if(location.hash.startsWith('#en')){document.querySelectorAll('.av').forEach(a=>a.style.backgroundImage='url(../brand/avatar-en.png)');document.body.style.fontFamily='Inter,"Noto Sans CJK TC",sans-serif'}
+const $=id=>document.getElementById(id),ease=k=>1-Math.pow(1-Math.max(0,Math.min(1,k)),3);
+$('hook').innerHTML=C.hook;$('tag').textContent=C.tag;$('big').textContent=C.big;$('lab').textContent=C.lab;$('sv').innerHTML=C.sv;
+$('before').innerHTML='<h3>'+C.before[0]+'</h3><ul>'+C.before[1].map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+$('red').textContent=C.red[0];$('green').textContent=C.green[0];
+$('ask').innerHTML=C.ask[0]+'<small><span class="av"></span>'+C.ask[1]+'<span class="hand"></span></small>';
+const D=[[108,270],[140,310],[95,350],[128,390],[112,440],[96,300]];
+$('dots').innerHTML=D.map(d=>'<div class="dot" style="left:'+d[0]+'px;top:'+d[1]+'px"></div>').join('');
+$('pk').innerHTML=[0,1,2].map(()=>'<div class="pkt"></div>').join('');
+const dots=[...document.querySelectorAll('.dot')],pk=[...document.querySelectorAll('.pkt')];
+window.setT=function(t){
+ const m=ease((t-1.1)/0.8);
+ $('before').style.opacity=1-m;$('before').style.transform='scale('+(1-0.15*m)+') rotate('+(-4*m)+'deg)';
+ $('after').style.opacity=m;$('after').style.transform='scale('+(0.85+0.15*m)+')';
+ dots.forEach((d,i)=>{const k=ease((t-1.6-i*0.2)/0.3);d.style.opacity=k;d.style.transform='translate(-50%,-50%) scale('+(0.5+0.5*k+0.1*Math.sin(t*6+i))+')'});
+ pk.forEach((p,i)=>{let k=((t-2.6-i*0.9)%2.7)/2.7;if(t<2.6+i*0.9)k=-1;const on=k>=0;const x=120+(470-120)*k,y=340-110*Math.sin(Math.PI*k);p.style.left=x+'px';p.style.top=y+'px';p.style.opacity=on?(k<.9?1:(1-k)*10):0});
+ const ask=ease((t-11.6)/0.4);$('ask').style.opacity=ask;$('ask').style.transform='translateY('+(40*(1-ask))+'px)';
+ let c='';for(const [s,x] of C.caps)if(t>=s)c=x;$('cap').innerHTML=c;
+ const pop=(el,a,b)=>{const on=t>=a&&t<b;el.style.opacity=on?1:0;el.style.scale=on?String(1+0.25*Math.max(0,1-(t-a)*4)):'1'};
+ pop($('red'),C.red[1],C.red[2]);pop($('green'),C.green[1],C.green[2]);
+ $('hook').style.transform='scale('+(1+0.04*Math.sin(t*3))+')';
+ const h=document.querySelector('.hand');if(h)h.style.transform='scale('+(1+0.3*Math.abs(Math.sin(t*4)))+')';
+};
+setT(0);
+</script></body></html>
