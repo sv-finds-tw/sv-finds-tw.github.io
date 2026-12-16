@@ -54,7 +54,7 @@
    "style_note": "問句開頭＋無聊清單變地圖",
    "views_24h": null,
    "views_7d": null,
-   "music": "Tech Talk (Audionautix, CC BY 4.0，已在說明欄註明出處)",
+   "music": "Beat Your Competition（不需註明出處；12/16 12:50 重加，Tech Talk 當初沒存成功，說明欄出處已刪）",
    "views_now": {
     "2026-12-16 12:11": 6
    }
@@ -68,7 +68,7 @@
    "style_note": "question hook + boring list to map",
    "views_24h": null,
    "views_7d": null,
-   "music": "Statement (no attribution)",
+   "music": "Spring In My Step（不需註明出處；12/16 12:55 重加，Statement 當初沒存成功）",
    "views_now": {
     "2026-12-16 12:21": 90
    }
@@ -119,18 +119,19 @@
   {
    "d": "2026-12-16",
    "video": "NjXaqe8dFsg",
-   "track": "Tech Talk",
-   "style": "technology"
+   "track": "Beat Your Competition",
+   "style": "no-attribution library"
   },
   {
    "d": "2026-12-16",
    "video": "mvs_D4lbkmg",
-   "track": "Statement",
+   "track": "Spring In My Step",
    "style": "no-attribution library"
   }
  ],
- "music_missing": 0,
+ "music_missing": 1,
  "queue": [
+  "音樂驗收（12/16 13:00 發現兩支 A 版其實沒聲音）：重開 studio.youtube.com/video/NjXaqe8dFsg/editor 與 mvs_D4lbkmg/editor，音訊列（ytve-audioswap-timeline）要看得到歌名、不再顯示「處理中」才算完成；g-O9htNov58 編輯器 12:58 還打不開（影片可能還在處理），下一趟補",
   "待加音樂：中文 g-O9htNov58（編輯器：studio.youtube.com/video/g-O9htNov58/editor）",
   "待上傳：中文 B（#zhB，標題：賣影片的工廠，一家約賺 500 美元｜先問三件事）",
   "待上傳：英文 A（#enA，標題：Can a factory sell its video? 2,000 factories already do）、英文 B（#enB，標題：Factory video pays about $500 each. Ask these 3 things first）。12/16 12:20 YouTube 顯示『已達每日上傳數量上限』，等創辦人做一次性驗證或滿 24 小時；先確認沒有重複上傳再傳",
@@ -197,6 +198,14 @@
    "stuck": "英文頻道『已達每日上傳數量上限』；12 點多個排程同時切換同一個 YouTube 帳號，頻道一直被切走；內建瀏覽器視窗數量滿了",
    "next": "補音樂、中文 B、英文 A/B",
    "fix": "登記 LINE 連結修好（原本訊息前面會多出 text= 字樣；改前造訪 24、登記數看不到）；旁觀建議採用：文章第一段加『錄之前確認畫面沒有客戶名、圖面和機台設定』。不收：Aktoria（約 50 人）、RMFG（累計逾 1,000 萬美元）超過條件"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "13:00",
+   "done": "使用者反映影片沒聲音：查出兩支 A 版音樂當初沒存成功，已重加並看到「編輯的影片正在處理中」",
+   "stuck": "g-O9htNov58 編輯器打不開",
+   "next": "驗收三支音樂",
+   "fix": "加音樂後要看到「編輯的影片正在處理中」，下一趟重開編輯器看到歌名才記完成；沒看到不得寫進 music"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
