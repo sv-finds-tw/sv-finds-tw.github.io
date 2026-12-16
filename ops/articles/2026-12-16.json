@@ -1,0 +1,390 @@
+{
+ "slug": "factory-video-licensing-income",
+ "date": "2026-12-16",
+ "zh": {
+  "title": "工廠作業影片授權給 AI 公司，能賺多少？｜矽谷找台廠",
+  "desc": "Vision Lab 的 2,000 多家合作工廠，合計賺了逾 100 萬美元的影片授權收入，平均一家約 500 美元。誰在買、錄之前要問什麼，一次看懂。",
+  "eyebrow": "工廠影片換收入",
+  "h1": "工廠作業影片授權給 AI 公司，能賺多少？",
+  "cta": "用 LINE 問問看",
+  "cta_url": "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%83%B3%E7%9F%A5%E9%81%93%E6%88%91%E7%9A%84%E5%B7%A5%E5%BB%A0%E9%81%A9%E4%B8%8D%E9%81%A9%E5%90%88%E9%8C%84%E4%BD%9C%E6%A5%AD%E5%BD%B1%E7%89%87%E3%80%82%E5%B7%A5%E5%BB%A0%E9%A1%9E%E5%9E%8B%EF%BC%9A%E3%80%80%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%E3%80%80%E5%8F%AF%E4%BB%A5%E9%8C%84%E5%BD%B1%E7%9A%84%E5%B7%A5%E5%BA%8F%EF%BC%9A",
+  "rail": [
+   "答案",
+   "誰在買",
+   "怎麼開始",
+   "常問",
+   "下一步"
+  ],
+  "answer": "目前查得到的公開數字，平均一家約 500 美元。矽谷新創 Vision Lab 有 2,000 多家合作工廠，合計賺了逾 100 萬美元的影片授權收入。先當成小額試做，錄之前確認畫面沒有客戶名、圖面和機台設定。",
+  "big": [
+   [
+    "逾 100 萬",
+    "美元，合作工廠合計收入"
+   ],
+   [
+    "2,000 多",
+    "家合作工廠"
+   ],
+   [
+    "約 500",
+    "美元，平均一家"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "看誰在買"
+   ],
+   [
+    2,
+    "錄之前要問什麼"
+   ],
+   [
+    3,
+    "台灣工廠能加入嗎"
+   ]
+  ],
+  "answer_src": "「約 500 美元」是本站用 100 萬 ÷ 2,000 算出的平均，報導沒有寫期間，也沒有公布每家實際金額。來源：<a href=\"https://www.backscoop.com/newsletter-posts/vision-labs-raises-6m-to-teach-robots\" target=\"_blank\" rel=\"noopener\">BackScoop</a>（2026-06-16）、<a href=\"https://www.thestorythailand.com/en/vision-lab/\" target=\"_blank\" rel=\"noopener\">The Story Thailand</a>。查閱日 2026-12-16。",
+  "who": [
+   {
+    "t": "Vision Lab：合作工廠有授權收入",
+    "dl": [
+     [
+      "要什麼",
+      "產線上的第一人稱影片，加上每一步怎麼做的說明"
+     ],
+     [
+      "錢怎麼走",
+      "合作工廠拿影片授權收入，合計逾 100 萬美元"
+     ],
+     [
+      "在哪裡",
+      "工廠主要在中國、印度，正往東南亞擴張"
+     ],
+     [
+      "募資",
+      "種子輪 600 萬美元"
+     ]
+    ],
+    "src": "來源：<a href=\"https://thevisionlab.ai/articles/seed-2026\" target=\"_blank\" rel=\"noopener\">Vision Lab</a>、<a href=\"https://www.thestorythailand.com/en/vision-lab/\" target=\"_blank\" rel=\"noopener\">The Story Thailand</a>。查閱日 2026-12-16。"
+   },
+   {
+    "t": "Hermai：已經在和台灣工廠合作",
+    "dl": [
+     [
+      "要什麼",
+      "作業員戴相機帽，錄下雙手怎麼做"
+     ],
+     [
+      "錢怎麼走",
+      "給工廠的價格未公開"
+     ],
+     [
+      "在哪裡",
+      "台灣工廠是它最大的資料來源，已有數十間"
+     ],
+     [
+      "募資",
+      "未公開"
+     ]
+    ],
+    "src": "來源：<a href=\"https://meet.bnext.com.tw/articles/view/53725\" target=\"_blank\" rel=\"noopener\">數位時代 Meet</a>（2026-12-15）。"
+   },
+   {
+    "t": "Memories.ai：付錢給個人，不是工廠",
+    "dl": [
+     [
+      "要什麼",
+      "一般人戴相機錄做菜、上架、維修"
+     ],
+     [
+      "錢怎麼走",
+      "付給錄影的人"
+     ],
+     [
+      "規模",
+      "第一個月錄到逾 100 萬小時"
+     ],
+     [
+      "募資",
+      "累計 1,600 萬美元"
+     ]
+    ],
+    "src": "來源：<a href=\"https://fortune.com/2026/11/10/exclusive-in-the-race-for-robot-training-data-ex-meta-researchers-startup-turns-to-gig-workers-with-cameras/\" target=\"_blank\" rel=\"noopener\">Fortune</a>（2026-11-10）。"
+   },
+   {
+    "t": "Allus AI：方向相反，是工廠付費",
+    "dl": [
+     [
+      "做什麼",
+      "用工廠影片抓瑕疵、把作業標準化"
+     ],
+     [
+      "錢怎麼走",
+      "工廠按座付月費"
+     ],
+     [
+      "資料",
+      "客戶可以選擇不分享自家資料"
+     ],
+     [
+      "募資",
+      "種子輪 600 萬美元"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.automate.org/ai/industry-insights/allus-is-building-a-bridge-to-physical-ai\" target=\"_blank\" rel=\"noopener\">A3 Automate</a>（2026-12）。"
+   }
+  ],
+  "steps": [
+   {
+    "t": "先把一站的動作寫清楚",
+    "p": "挑一站，寫下每一步做什麼、用什麼工具、做多久。買方要的是「每一步都對得上」的影片，不是隨便錄的畫面。"
+   },
+   {
+    "t": "作業員同意、客戶機密先處理",
+    "p": "先向作業員說明用途和報酬，拿到書面同意。客戶的圖面、商標和臉部先遮起來。合約有保密條款的產品先不要錄。"
+   },
+   {
+    "t": "開錄前問買方四件事",
+    "p": "一，按小時、按支還是按授權次數計價？二，是不是獨家？三，影片會給誰、用在哪裡？四，以後能不能要求刪除？答案要寫進合約。"
+   },
+   {
+    "t": "先錄一站試做，再談全廠",
+    "p": "算一下停線、說明和整理要花多少工時，再和拿到的錢比。一站划算，才談第二站。"
+   }
+  ],
+  "faq": [
+   {
+    "t": "台灣工廠可以加入 Vision Lab 嗎？",
+    "p": "公開資料沒有提到台灣。它的合作工廠主要在中國、印度，正往東南亞擴張。我們沒有找到工廠報名頁，官網只有聯絡頁。",
+    "src": "來源：<a href=\"https://www.thestorythailand.com/en/vision-lab/\" target=\"_blank\" rel=\"noopener\">The Story Thailand</a>、<a href=\"https://thevisionlab.ai/contact\" target=\"_blank\" rel=\"noopener\">Vision Lab 聯絡頁</a>。查閱日 2026-12-16。"
+   },
+   {
+    "t": "監視器錄的畫面可以賣嗎？",
+    "p": "這些新創要的多半是第一人稱、看得到雙手的影片，還要配上步驟說明。一般監視器畫面看不清手部動作，通常不符合。"
+   },
+   {
+    "t": "錄了影片，機器人會不會取代我的員工？",
+    "p": "買方確實是拿影片去訓練機器人，這點要老實告訴作業員。要不要錄、錄哪一站、拿多少報酬，應該先和他們談好。"
+   },
+   {
+    "t": "一家只有約 500 美元，值得做嗎？",
+    "p": "單看錢不一定值得。如果你本來就要寫作業標準、教新人，順便錄一站，影片自己也用得到，比較划算。"
+   }
+  ],
+  "next_h": "想知道你的工廠適不適合？",
+  "next_p": "用 LINE 告訴我們工廠類型和可以錄的工序。免費，沒有你同意不會公開你的工廠。有新創在找這一類工廠時，我們會通知你。",
+  "next": [
+   [
+    "用 LINE 問問看",
+    "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%83%B3%E7%9F%A5%E9%81%93%E6%88%91%E7%9A%84%E5%B7%A5%E5%BB%A0%E9%81%A9%E4%B8%8D%E9%81%A9%E5%90%88%E9%8C%84%E4%BD%9C%E6%A5%AD%E5%BD%B1%E7%89%87%E3%80%82%E5%B7%A5%E5%BB%A0%E9%A1%9E%E5%9E%8B%EF%BC%9A%E3%80%80%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%E3%80%80%E5%8F%AF%E4%BB%A5%E9%8C%84%E5%BD%B1%E7%9A%84%E5%B7%A5%E5%BA%8F%EF%BC%9A"
+   ],
+   [
+    "看 Vision Lab 完整紀錄",
+    "../track.html#p1-2"
+   ],
+   [
+    "看其他在找工廠的新創",
+    "../index.html"
+   ],
+   [
+    "更多文章",
+    "index.html"
+   ]
+  ],
+  "next_src": "本頁整理公開資料，不是法律或投資建議。合約和個資問題請先問專業人士。"
+ },
+ "en": {
+  "title": "How much do factories earn licensing video to AI labs? | SV Finds Taiwan",
+  "desc": "Vision Lab's 2,000+ partner factories have earned over US$1M combined from data licensing: about US$500 each on average. Who buys, and what to settle first.",
+  "eyebrow": "Factory video → income",
+  "h1": "How much do factories earn licensing video to AI labs?",
+  "cta": "Find Taiwan factories",
+  "cta_url": "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20video%20request&body=Hi%20B2BWorks%2C%0A%0AWe%20need%20factory%20video%20from%20Taiwan.%0AFactory%20type%3A%0AHow%20many%20factories%3A%0ATasks%20to%20record%3A%0ATimeline%3A%0A",
+  "rail": [
+   "Answer",
+   "Who buys",
+   "How to start",
+   "Questions",
+   "Next"
+  ],
+  "answer": "About US$500 per factory on average, going by the one public figure we found. Vision Lab works with more than 2,000 factories, and together they have earned over US$1 million in data licensing revenue. If you need factory footage, expect owners to ask what makes it worth their time.",
+  "big": [
+   [
+    "$1M+",
+    "earned by partner factories, combined"
+   ],
+   [
+    "2,000+",
+    "partner factories"
+   ],
+   [
+    "~$500",
+    "average per factory"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "See who buys"
+   ],
+   [
+    2,
+    "What to settle first"
+   ],
+   [
+    3,
+    "Is Taiwan covered?"
+   ]
+  ],
+  "answer_src": "The US$500 average is our own arithmetic (1M ÷ 2,000). The reports give no time period and no per-factory figures. Sources: <a href=\"https://www.backscoop.com/newsletter-posts/vision-labs-raises-6m-to-teach-robots\" target=\"_blank\" rel=\"noopener\">BackScoop</a> (Jun 16, 2026), <a href=\"https://www.thestorythailand.com/en/vision-lab/\" target=\"_blank\" rel=\"noopener\">The Story Thailand</a>. Checked Dec 16, 2026.",
+  "who": [
+   {
+    "t": "Vision Lab: partner factories earn licensing revenue",
+    "dl": [
+     [
+      "Wants",
+      "First-person line footage plus how each step is done"
+     ],
+     [
+      "Money",
+      "Factories earn licensing revenue, over US$1M combined"
+     ],
+     [
+      "Where",
+      "Mainly China and India, expanding into Southeast Asia"
+     ],
+     [
+      "Raised",
+      "US$6M seed"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://thevisionlab.ai/articles/seed-2026\" target=\"_blank\" rel=\"noopener\">Vision Lab</a>, <a href=\"https://www.thestorythailand.com/en/vision-lab/\" target=\"_blank\" rel=\"noopener\">The Story Thailand</a>. Checked Dec 16, 2026."
+   },
+   {
+    "t": "Hermai: already working with Taiwan factories",
+    "dl": [
+     [
+      "Wants",
+      "Operators wearing camera caps that record their hands"
+     ],
+     [
+      "Money",
+      "Price paid to factories not disclosed"
+     ],
+     [
+      "Where",
+      "Dozens of Taiwan factories, its largest data source"
+     ],
+     [
+      "Raised",
+      "Not disclosed"
+     ]
+    ],
+    "src": "Source: <a href=\"https://meet.bnext.com.tw/articles/view/53725\" target=\"_blank\" rel=\"noopener\">BNext Meet</a> (Dec 15, 2026)."
+   },
+   {
+    "t": "Memories.ai: pays individuals, not factories",
+    "dl": [
+     [
+      "Wants",
+      "People recording cooking, shelving and repairs"
+     ],
+     [
+      "Money",
+      "Paid to the person recording"
+     ],
+     [
+      "Scale",
+      "Over 1M hours in the first month"
+     ],
+     [
+      "Raised",
+      "US$16M in total"
+     ]
+    ],
+    "src": "Source: <a href=\"https://fortune.com/2026/11/10/exclusive-in-the-race-for-robot-training-data-ex-meta-researchers-startup-turns-to-gig-workers-with-cameras/\" target=\"_blank\" rel=\"noopener\">Fortune</a> (Nov 10, 2026)."
+   },
+   {
+    "t": "Allus AI: the other way round, factories pay",
+    "dl": [
+     [
+      "Does",
+      "Uses factory video to catch defects and standardize work"
+     ],
+     [
+      "Money",
+      "Factories pay a monthly fee per site"
+     ],
+     [
+      "Data",
+      "Customers can opt out of sharing their data"
+     ],
+     [
+      "Raised",
+      "US$6M seed"
+     ]
+    ],
+    "src": "Source: <a href=\"https://www.automate.org/ai/industry-insights/allus-is-building-a-bridge-to-physical-ai\" target=\"_blank\" rel=\"noopener\">A3 Automate</a> (Dec 2026)."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Pick one station and write down the steps",
+    "p": "Agree on each step, the tool used and the time it takes before filming. Footage is only useful when every step can be matched to a description."
+   },
+   {
+    "t": "Clear consent and client secrets first",
+    "p": "Explain the use and the pay to operators and get written consent. Mask client drawings, logos and faces. Skip products covered by a confidentiality clause."
+   },
+   {
+    "t": "Put four terms in writing",
+    "p": "One, is it priced by hour, by clip or by license? Two, is it exclusive? Three, who receives the video and for what use? Four, can the factory ask for deletion later?"
+   },
+   {
+    "t": "Pilot one station before the whole plant",
+    "p": "Count the hours lost to stopping, explaining and cleaning up, then compare them with the payment. Add a second station only if the first one was worth it."
+   }
+  ],
+  "faq": [
+   {
+    "t": "Does Vision Lab cover Taiwan?",
+    "p": "Public sources do not mention Taiwan. Its partner factories are mainly in China and India, and it is expanding into Southeast Asia. We found no factory sign-up page, only a contact page.",
+    "src": "Sources: <a href=\"https://www.thestorythailand.com/en/vision-lab/\" target=\"_blank\" rel=\"noopener\">The Story Thailand</a>, <a href=\"https://thevisionlab.ai/contact\" target=\"_blank\" rel=\"noopener\">Vision Lab contact page</a>. Checked Dec 16, 2026."
+   },
+   {
+    "t": "Can security camera footage be used?",
+    "p": "Usually not. These startups mostly want first-person video that shows the hands, paired with a description of each step. Security cameras rarely show hand work clearly."
+   },
+   {
+    "t": "What will operators worry about?",
+    "p": "Being replaced. The footage does train robots, so tell them plainly. Agree with them on whether to record, which station, and what they are paid."
+   },
+   {
+    "t": "Why would a factory say yes to US$500?",
+    "p": "The money alone may not be enough. It is easier when the factory already needs written work standards or training clips, because it can use the same footage itself."
+   }
+  ],
+  "next_h": "Need footage from Taiwan factories?",
+  "next_p": "Tell us the factory type, the tasks and how many sites you need. We look for factories, write up the steps with them, then set up a pilot recording. Asking is free.",
+  "next": [
+   [
+    "Email us your request",
+    "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20video%20request&body=Hi%20B2BWorks%2C%0A%0AWe%20need%20factory%20video%20from%20Taiwan.%0AFactory%20type%3A%0AHow%20many%20factories%3A%0ATasks%20to%20record%3A%0ATimeline%3A%0A"
+   ],
+   [
+    "Vision Lab: full record",
+    "../track.html?en#p1-2"
+   ],
+   [
+    "Other startups looking for factories",
+    "../en.html"
+   ],
+   [
+    "More articles",
+    "index.html#en"
+   ]
+  ],
+  "next_src": "This page summarizes public information. It is not legal or investment advice."
+ }
+}
