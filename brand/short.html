@@ -13,7 +13,7 @@ body:before{content:"";position:absolute;inset:0;background:repeating-linear-gra
 .after{position:absolute;inset:0;background:radial-gradient(60% 50% at 25% 60%,#38d1c533,transparent),radial-gradient(50% 50% at 85% 30%,#e9b94933,transparent),#0f1218;border:3px solid #e9b949;border-radius:28px}
 .big{position:absolute;left:34px;top:24px;font-weight:900;font-size:104px;color:#e9b949;line-height:1}
 .lab{position:absolute;left:38px;top:140px;font-size:28px;color:#d8d3c4;font-weight:700;right:30px}
-.tw{position:absolute;left:60px;top:230px;width:150px;height:290px}
+.tw{position:absolute;left:36px;top:250px;width:260px;height:260px}
 .sv{position:absolute;right:46px;top:250px;width:170px;padding:16px 10px;border-radius:18px;background:#e9b949;color:#140f00;text-align:center;font:900 26px Inter,"Noto Sans CJK TC",sans-serif;line-height:1.2}
 .dot{position:absolute;width:22px;height:22px;border-radius:6px;background:#38d1c5;box-shadow:0 0 18px #38d1c5;transform:translate(-50%,-50%)}
 .pkt{position:absolute;width:58px;height:42px;border-radius:8px;background:#fff;border:4px solid #000;transform:translate(-50%,-50%)}
@@ -31,7 +31,7 @@ body:before{content:"";position:absolute;inset:0;background:repeating-linear-gra
 <div class="stage">
  <div class="before" id="before"></div>
  <div class="after" id="after"><div class="big" id="big"></div><div class="lab" id="lab"></div>
-  <svg class="tw" viewBox="0 0 50 100" preserveAspectRatio="none"><path d="M33 2 C38 3 42 6 43 11 C44 20 42 32 40 44 C38 56 34 68 30 78 C27 86 24 93 21 99 C19 95 17 89 15 83 C11 73 8 62 8 52 C8 40 12 28 18 18 C23 10 28 4 33 2 Z" fill="#38d1c51a" stroke="#38d1c5" stroke-width="1.6"/></svg>
+  <svg class="tw" viewBox="0 0 100 100"><path d="M6 94 V44 L30 28 V44 L54 28 V44 L70 34 V8 H84 V34 H94 V94 Z" fill="#38d1c51a" stroke="#38d1c5" stroke-width="2.5" stroke-linejoin="round"/></svg>
   <div id="dots"></div><div class="sv" id="sv"></div><div id="pk"></div></div>
 </div>
 <div class="stk red" id="red"></div><div class="stk green" id="green"></div>
@@ -40,18 +40,18 @@ body:before{content:"";position:absolute;inset:0;background:repeating-linear-gra
 <div class="ask" id="ask"></div>
 <script>
 const V={
- zhA:{hook:'矽谷在<em>買</em><br>台灣工廠的影片？',before:['工廠每天的動作',['取料、車縫、檢查','一天做幾千次','沒有人記錄','也沒有人付錢']],big:'數十間',lab:'台灣工廠已經在供影片',sv:'矽谷<br>AI 實驗室',
-  caps:[[0,'作業員的<em>雙手</em>'],[1.3,'正在被<em>買</em>'],[2.5,'矽谷新創'],[3.4,'<em>Hermai</em>'],[4.4,'戴<em>相機帽</em>'],[5.5,'錄下第一人稱'],[6.6,'雙手怎麼做'],[7.7,'賣給 <em>AI 實驗室</em>'],[9,'教機器人'],[10,'做工廠的事'],[11.2,'你的工廠'],[12.3,'<em>也能接</em>']],
-  red:['沒人付錢',0,2.4],green:['變收入',6,9.5],tag:'矽谷找台廠',ask:['你的工廠哪一站<br>最難教新人？','點頭像，首頁有連結'],sec:15},
- zhB:{hook:'<em>數十間</em>台灣工廠<br>已經在賣影片',before:['你以為的工廠影片',['監視器畫面','錄完就刪','只拿來查責任','沒有價值']],big:'第一人稱',lab:'作業員戴相機錄雙手動作',sv:'矽谷<br>AI 實驗室',
-  caps:[[0,'監視器錄的'],[1.2,'<em>不值錢</em>'],[2.4,'值錢的是'],[3.4,'<em>第一人稱</em>'],[4.5,'雙手怎麼做'],[5.6,'Hermai'],[6.5,'向<em>數十間</em>台廠買'],[7.8,'清洗、標註'],[8.9,'交給<em>矽谷</em>'],[10,'先把工序'],[11,'<em>寫清楚</em>'],[12.2,'錄的才值錢']],
-  red:['錄完就刪',0,2.4],green:['有人買',6.5,9.5],tag:'矽谷找台廠',ask:['你的工廠<br>有 SOP 嗎？','點頭像，首頁有連結'],sec:15},
- enA:{hook:'Silicon Valley is<br><em>buying</em> factory video',before:['A factory day',['Pick, sew, inspect','Thousands of times','Nobody records it','Nobody pays']],big:'Dozens',lab:'of Taiwan factories already supply footage',sv:'AI labs<br>in the Valley',
-  caps:[[0,'Workers\' <em>hands</em>'],[1.3,'are now <em>data</em>'],[2.5,'Startup'],[3.4,'<em>Hermai</em>'],[4.4,'camera caps'],[5.5,'first-person video'],[6.6,'of real hand work'],[7.7,'sold to <em>AI labs</em>'],[9,'to train robots'],[10,'for factory jobs'],[11.2,'Need Taiwan'],[12.3,'<em>factories?</em>']],
-  red:['Unpaid',0,2.4],green:['Paid data',6,9.5],tag:'SV Finds Taiwan',ask:['Which factory task<br>is hardest to teach?','Tap our profile — link on the channel page'],sec:15},
- enB:{hook:'<em>Dozens</em> of Taiwan<br>factories sell video',before:['What you think it is',['CCTV footage','Deleted weekly','Only for blame','Worthless']],big:'POV',lab:'operators record their hands with stereo caps',sv:'AI labs<br>in the Valley',
-  caps:[[0,'CCTV footage'],[1.2,'is <em>worthless</em>'],[2.4,'what sells is'],[3.4,'<em>first-person</em>'],[4.5,'hand work'],[5.6,'Hermai buys'],[6.5,'from <em>dozens</em>'],[7.8,'cleans, labels'],[8.9,'ships to <em>labs</em>'],[10,'Write the steps'],[11,'<em>first</em>'],[12.2,'then record']],
-  red:['Deleted',0,2.4],green:['Sold',6.5,9.5],tag:'SV Finds Taiwan',ask:['Does your line<br>have written SOPs?','Tap our profile — link on the channel page'],sec:15}
+ zhA:{hook:'工廠作業影片<br><em>賣得掉</em>嗎？',before:['工廠每天的動作',['取料、組裝、檢查','一天做幾千次','沒有人記錄','也沒有人付錢']],big:'逾 100 萬',lab:'美元：合作工廠合計的影片授權收入',sv:'矽谷<br>AI 公司',
+  caps:[[0,'工廠影片'],[1.2,'<em>賣得掉</em>嗎？'],[2.4,'矽谷新創'],[3.3,'<em>Vision Lab</em>'],[4.4,'合作 <em>2,000 多家</em>'],[5.6,'工廠合計賺'],[6.6,'<em>逾 100 萬美元</em>'],[7.9,'平均一家'],[8.9,'約 <em>500 美元</em>'],[10,'多在中國、印度'],[11.2,'台灣工廠'],[12.3,'<em>要不要試？</em>']],
+  red:['沒人付錢',0,2.4],green:['有人付費',6,9.5],tag:'矽谷找台廠',ask:['你的工廠哪一站<br>最值得錄？','點頭像，首頁有連結'],sec:15},
+ zhB:{hook:'賣影片的工廠<br>一家約賺 <em>500 美元</em>',before:['你以為賣影片會',['一支賣很貴','馬上有收入','錄了就能賣','不用問條件']],big:'約 500',lab:'美元：平均一家（100 萬 ÷ 2,000 家）',sv:'矽谷<br>AI 公司',
+  caps:[[0,'賣工廠影片'],[1.2,'<em>賺多少？</em>'],[2.4,'2,000 多家工廠'],[3.6,'合計逾 <em>100 萬美元</em>'],[4.8,'一家約 <em>500 美元</em>'],[6,'還不是大錢'],[7,'先問三件事'],[8.1,'<em>怎麼計價</em>'],[9.2,'<em>用在哪裡</em>'],[10.3,'<em>能不能刪</em>'],[11.4,'問清楚'],[12.3,'<em>再開錄</em>']],
+  red:['想太好',0,2.4],green:['先問清楚',7,9.5],tag:'矽谷找台廠',ask:['多少錢<br>你才願意錄？','點頭像，首頁有連結'],sec:15},
+ enA:{hook:'Can a factory<br><em>sell</em> its video?',before:['A factory day',['Pick, assemble, inspect','Thousands of times','Nobody records it','Nobody pays']],big:'$1M+',lab:'earned by partner factories, combined',sv:'AI labs<br>in the Valley',
+  caps:[[0,'Factory video'],[1.2,'can it <em>sell?</em>'],[2.4,'SF startup'],[3.3,'<em>Vision Lab</em>'],[4.4,'<em>2,000+</em> factories'],[5.6,'together earned'],[6.6,'<em>over $1M</em>'],[7.9,'on average'],[8.9,'about <em>$500</em> each'],[10,'China and India'],[11.2,'Next up:'],[12.3,'<em>Taiwan?</em>']],
+  red:['Unpaid',0,2.4],green:['Paid data',6,9.5],tag:'SV Finds Taiwan',ask:['Which factory task<br>would you record?','Tap our profile — link on the channel page'],sec:15},
+ enB:{hook:'Factory video pays<br>about <em>$500</em> each',before:['What people expect',['Big checks','Instant income','Any clip sells','No questions asked']],big:'~$500',lab:'average per factory ($1M ÷ 2,000)',sv:'AI labs<br>in the Valley',
+  caps:[[0,'Selling video'],[1.2,'<em>pays what?</em>'],[2.4,'2,000+ factories'],[3.6,'<em>$1M+</em> in total'],[4.8,'about <em>$500</em> each'],[6,'Not big money'],[7,'So ask first'],[8.1,'<em>What price?</em>'],[9.2,'<em>What use?</em>'],[10.3,'<em>Can we delete?</em>'],[11.4,'Get answers'],[12.3,'<em>then record</em>']],
+  red:['Too rosy',0,2.4],green:['Ask first',7,9.5],tag:'SV Finds Taiwan',ask:['What price would<br>make it worth it?','Tap our profile — link on the channel page'],sec:15}
 };
 const C=V[location.hash.slice(1)||'zhA'];
 if(location.hash.startsWith('#en')){document.querySelectorAll('.av').forEach(a=>a.style.backgroundImage='url(../brand/avatar-en.png)');document.body.style.fontFamily='Inter,"Noto Sans CJK TC",sans-serif'}
@@ -60,7 +60,7 @@ $('hook').innerHTML=C.hook;$('tag').textContent=C.tag;$('big').textContent=C.big
 $('before').innerHTML='<h3>'+C.before[0]+'</h3><ul>'+C.before[1].map(x=>'<li>'+x+'</li>').join('')+'</ul>';
 $('red').textContent=C.red[0];$('green').textContent=C.green[0];
 $('ask').innerHTML=C.ask[0]+'<small><span class="av"></span>'+C.ask[1]+'<span class="hand"></span></small>';
-const D=[[108,270],[140,310],[95,350],[128,390],[112,440],[96,300]];
+const D=[[90,400],[140,400],[190,400],[240,400],[90,455],[140,455],[190,455],[240,455]];
 $('dots').innerHTML=D.map(d=>'<div class="dot" style="left:'+d[0]+'px;top:'+d[1]+'px"></div>').join('');
 $('pk').innerHTML=[0,1,2].map(()=>'<div class="pkt"></div>').join('');
 const dots=[...document.querySelectorAll('.dot')],pk=[...document.querySelectorAll('.pkt')];
@@ -69,7 +69,7 @@ window.setT=function(t){
  $('before').style.opacity=1-m;$('before').style.transform='scale('+(1-0.15*m)+') rotate('+(-4*m)+'deg)';
  $('after').style.opacity=m;$('after').style.transform='scale('+(0.85+0.15*m)+')';
  dots.forEach((d,i)=>{const k=ease((t-1.6-i*0.2)/0.3);d.style.opacity=k;d.style.transform='translate(-50%,-50%) scale('+(0.5+0.5*k+0.1*Math.sin(t*6+i))+')'});
- pk.forEach((p,i)=>{let k=((t-2.6-i*0.9)%2.7)/2.7;if(t<2.6+i*0.9)k=-1;const on=k>=0;const x=120+(470-120)*k,y=340-110*Math.sin(Math.PI*k);p.style.left=x+'px';p.style.top=y+'px';p.style.opacity=on?(k<.9?1:(1-k)*10):0});
+ pk.forEach((p,i)=>{let k=((t-2.6-i*0.9)%2.7)/2.7;if(t<2.6+i*0.9)k=-1;const on=k>=0;const x=270+(455-270)*k,y=330-80*Math.sin(Math.PI*k);p.style.left=x+'px';p.style.top=y+'px';p.style.opacity=on?(k<.9?1:(1-k)*10):0});
  const ask=ease((t-11.6)/0.4);$('ask').style.opacity=ask;$('ask').style.transform='translateY('+(40*(1-ask))+'px)';
  let c='';for(const [s,x] of C.caps)if(t>=s)c=x;$('cap').innerHTML=c;
  const pop=(el,a,b)=>{const on=t>=a&&t<b;el.style.opacity=on?1:0;el.style.scale=on?String(1+0.25*Math.max(0,1-(t-a)*4)):'1'};
@@ -77,5 +77,6 @@ window.setT=function(t){
  $('hook').style.transform='scale('+(1+0.04*Math.sin(t*3))+')';
  const h=document.querySelector('.hand');if(h)h.style.transform='scale('+(1+0.3*Math.abs(Math.sin(t*4)))+')';
 };
+if(location.hash.startsWith('#en'))document.querySelector('.ask small').style.cssText='font-size:22px;white-space:nowrap;margin-left:-14px;margin-right:-14px',document.querySelectorAll('.av').forEach(a=>a.style.backgroundImage='url(../brand/avatar-en.png)');
 setT(0);
 </script></body></html>
