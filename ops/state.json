@@ -30,12 +30,12 @@
  },
  "line": "@119czdud（賦展 LINE，工廠登記）",
  "mail": "bin@flowchaintech.com（英文頁新創詢問）",
- "startups_tracked": 13,
+ "startups_tracked": 14,
  "topics_done": [
-  "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）"
+  "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
+  "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）"
  ],
  "topics_plan": [
-  "Vision Lab 工廠夥伴拿資料授權收入",
   "Allus AI 工廠影片抓瑕疵、按廠收月費",
   "Bloom 幫無人機機器人公司找零件廠",
   "Forgepoint 工廠 AI 報價",
@@ -54,7 +54,10 @@
    "style_note": "問句開頭＋無聊清單變地圖",
    "views_24h": null,
    "views_7d": null,
-   "music": "Tech Talk (Audionautix, CC BY 4.0，已在說明欄註明出處)"
+   "music": "Tech Talk (Audionautix, CC BY 4.0，已在說明欄註明出處)",
+   "views_now": {
+    "2026-12-16 12:11": 6
+   }
   },
   {
    "d": "2026-12-16",
@@ -65,10 +68,53 @@
    "style_note": "question hook + boring list to map",
    "views_24h": null,
    "views_7d": null,
-   "music": "Statement (no attribution)"
+   "music": "Statement (no attribution)",
+   "views_now": {
+    "2026-12-16 12:21": 90
+   }
+  },
+  {
+   "d": "2026-12-16",
+   "id": "g-O9htNov58",
+   "ch": "zh",
+   "topic": "Vision Lab 授權收入",
+   "style": "A",
+   "style_note": "問句開頭＋數字揭曉",
+   "views_24h": null,
+   "views_7d": null,
+   "music": null
   }
  ],
- "articles": [],
+ "articles": [
+  {
+   "d": "2026-12-16",
+   "lang": "zh",
+   "url": "https://sv-finds-tw.github.io/a/factory-video-licensing-income.html",
+   "title": "工廠作業影片授權給 AI 公司，能賺多少？",
+   "keyword": "工廠影片 授權 收入",
+   "shorts": [
+    "g-O9htNov58"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "2026-12-16（當天剛上線）"
+  },
+  {
+   "d": "2026-12-16",
+   "lang": "en",
+   "url": "https://sv-finds-tw.github.io/a/en-factory-video-licensing-income.html",
+   "title": "How much do factories earn licensing video to AI labs?",
+   "keyword": "factory video data licensing income",
+   "shorts": [],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "2026-12-16（當天剛上線）"
+  }
+ ],
  "music_used": [
   {
    "d": "2026-12-16",
@@ -85,14 +131,57 @@
  ],
  "music_missing": 0,
  "queue": [
-  "中英 B 版（數字開頭『數十間台灣工廠已經在賣影片』）還沒上傳：用 brand/short.html#zhB、#enB 重做，各加音樂",
-  "2026-12-16 頭像與橫幅已換上兩個頻道（橫幅 YouTube 處理中）：下一趟確認頻道頁橫幅有顯示，沒有就重傳 brand/banner-*.png"
+  "待加音樂：中文 g-O9htNov58（編輯器：studio.youtube.com/video/g-O9htNov58/editor）",
+  "待上傳：中文 B（#zhB，標題：賣影片的工廠，一家約賺 500 美元｜先問三件事）",
+  "待上傳：英文 A（#enA，標題：Can a factory sell its video? 2,000 factories already do）、英文 B（#enB，標題：Factory video pays about $500 each. Ask these 3 things first）。12/16 12:20 YouTube 顯示『已達每日上傳數量上限』，等創辦人做一次性驗證或滿 24 小時；先確認沒有重複上傳再傳",
+  "Hermai 中英 B 版：範本已換成 Vision Lab 版；舊文字在 git 紀錄 3671ef1 的 brand/short.html，有上傳額度時再補",
+  "頻道橫幅：12/16 中文頻道頁截圖時還沒載入完，下一趟再確認中英橫幅"
  ],
- "metrics": [],
+ "metrics": [
+  {
+   "d": "2026-12-16",
+   "read_at": "12:10",
+   "site": {
+    "svfindstw": 24,
+    "svfindstw-en": 6
+   },
+   "subs": {
+    "zh": 1,
+    "en": 1
+   },
+   "yt_total": {
+    "zh": 6,
+    "en": 90
+   },
+   "yt_daily": "讀不到（開台第一天，以累計代替）",
+   "top_video": {
+    "id": "mvs_D4lbkmg",
+    "views": 90
+   },
+   "gsc": {
+    "impr": 0,
+    "clicks": 0,
+    "sitemap": "無法擷取（今天剛送出）"
+   },
+   "line": "看不到",
+   "email_inquiry": 0
+  }
+ ],
  "gate": {
-  "passed": false
+  "passed": false,
+  "site_days_over_1000": 0,
+  "yt_days_over_1000": 0,
+  "best_single_video": 90,
+  "target": "各 ≥1,000 連續 7 天，或單片 ≥10,000"
  },
- "run": [],
+ "run": [
+  {
+   "d": "2026-12-16",
+   "t": "12:00",
+   "ok": false,
+   "why": "英文頻道被 YouTube 每日上傳上限擋住；中文 A 已公開、B 與音樂待補"
+  }
+ ],
  "log": [
   {
    "d": "2026-12-16",
@@ -100,6 +189,15 @@
    "stuck": "頭像等創辦人確認",
    "next": "第一篇 SEO 文章、zh B 版、英文頻道",
    "fix": "音樂選『不需註明出處』的歌，避免每支都要加出處"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "12:00",
+   "done": "中英第一篇 SEO 文章、文章目錄、首頁頁尾連結；新增 JISHIN（14 家）；Vision Lab 團隊 8→25 人並補上合作工廠收入；中文 Shorts A 公開；影片範本台灣圖改成工廠圖（Vision Lab 工廠主要在中國、印度，避免誤會）",
+   "stuck": "英文頻道『已達每日上傳數量上限』；12 點多個排程同時切換同一個 YouTube 帳號，頻道一直被切走；內建瀏覽器視窗數量滿了",
+   "next": "補音樂、中文 B、英文 A/B",
+   "fix": "登記 LINE 連結修好（原本訊息前面會多出 text= 字樣；改前造訪 24、登記數看不到）；旁觀建議採用：文章第一段加『錄之前確認畫面沒有客戶名、圖面和機台設定』。不收：Aktoria（約 50 人）、RMFG（累計逾 1,000 萬美元）超過條件"
   }
- ]
+ ],
+ "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
 }
