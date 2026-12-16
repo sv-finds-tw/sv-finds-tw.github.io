@@ -1,6 +1,6 @@
 window.SITE = {
   updated: "2026-12-16",
-  line: "https://line.me/R/oaMessage/@119czdud/?",
+  line: "https://line.me/R/oaMessage/%40119czdud/?",
   mail: "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20request",
   yt: { zh: "https://www.youtube.com/@svfindstw", en: "https://www.youtube.com/@svfindstaiwan" },
   goal: { zh: "2027-01-31 前 30 家台灣工廠登記想被媒合", en: "30 Taiwan factories ready to partner by Jan 31, 2027", target: 30, current: 0 },
@@ -18,8 +18,8 @@ window.SITE = {
       zh: { buy: "向台灣工廠買作業員第一人稱的雙手操作影片", money: "未公開", how: "已和數十間台灣工廠合作" },
       en: { buy: "Buys first-person hands-on footage from Taiwan factory floors", money: "Not disclosed", how: "Already works with dozens of Taiwan factories" } },
     { id: "visionlab", name: "Vision Lab", sec: "1-2", x: 30, y: 24, needs: ["elec","metal","food","plastic"],
-      zh: { buy: "工廠第一人稱影片＋SOP 等級的流程知識", money: "種子輪 600 萬美元", how: "工廠夥伴可拿資料授權收入" },
-      en: { buy: "First-person factory video paired with SOP-level process knowledge", money: "US$6M seed", how: "Factory partners earn data-licensing revenue" } },
+      zh: { buy: "工廠第一人稱影片＋SOP 等級的流程知識", money: "種子輪 600 萬美元", how: "合作工廠合計已賺逾 100 萬美元授權收入" },
+      en: { buy: "First-person factory video paired with SOP-level process knowledge", money: "US$6M seed", how: "Partner factories have earned over US$1M combined" } },
     { id: "allus", name: "Allus AI", sec: "1-3", x: 12, y: 36, needs: ["elec","food","plastic"],
       zh: { buy: "用工廠影片抓瑕疵、把人工作業標準化", money: "種子輪 600 萬美元", how: "按每座工廠收月費" },
       en: { buy: "Factory video for defect checks and task standardization", money: "US$6M seed", how: "Monthly fee per factory" } },
@@ -34,8 +34,8 @@ window.SITE = {
       en: { buy: "Turns defect images into yield insight", money: "US$8.5M", how: "Expanding into Taiwan" } }
   ],
   numbers: {
-    zh: [ { v: 13, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
-    en: [ { v: 13, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
+    zh: [ { v: 14, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
+    en: [ { v: 14, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
   },
   sections: [
     { id: "1", zh: "工廠影片換收入", en: "Factory video → income", subs: [
@@ -47,8 +47,11 @@ window.SITE = {
             en: ["Founded in Silicon Valley by Taiwanese founders; operators wear stereo-camera caps to record hand work, which is cleaned, labeled and delivered to frontier AI labs", "It pivoted from a web-to-API tool to AI training data. Taiwan factories are its largest data source; line-analysis add-ons are currently free."] }
         ] },
       { id: "1-2", zh: "Vision Lab", en: "Vision Lab",
-        kpis: { zh: [["600 萬美元","種子輪"],["8 人","團隊"],["2,000+","宣稱合作工廠"]], en: [["US$6M","Seed"],["8","Team"],["2,000+","Factories claimed"]] },
+        kpis: { zh: [["600 萬美元","種子輪"],["25 人","團隊"],["逾 100 萬美元","合作工廠合計收入"]], en: [["US$6M","Seed"],["25","Team"],["US$1M+","Earned by factories, combined"]] },
         rec: [
+          { d: "2026-06-16", u: "https://www.backscoop.com/newsletter-posts/vision-labs-raises-6m-to-teach-robots", s: "BackScoop",
+            zh: ["2,000 多家合作工廠，合計賺了逾 100 萬美元的影片授權收入", "平均一家約 500 美元（本站換算，報導沒有寫期間與每家金額）。工廠主要在中國、印度，正往東南亞擴張，沒有提到台灣。"],
+            en: ["2,000+ partner factories have earned over US$1M combined in data licensing", "That averages about US$500 each (our arithmetic; no time period or per-factory figures given). Factories are mainly in China and India, expanding into Southeast Asia; Taiwan is not mentioned."] },
           { d: "2026-06", u: "https://runtimewire.com/article/startup-spotlight-praxis-robotics-robot-training-data", s: "Runtime Wire",
             zh: ["種子輪 600 萬美元，Race Capital 領投，YC、Foothill、500 Global 參與", "在真實產線錄第一人稱與外部影片，搭配 SOP 等級的流程知識，給機器人與 AI 實驗室訓練。"],
             en: ["US$6M seed led by Race Capital with YC, Foothill and 500 Global", "Records first-person and external video on live lines, paired with SOP-level process knowledge for robotics and AI labs."] },
@@ -127,6 +130,13 @@ window.SITE = {
           { d: "2026-11", u: "https://www.tristar.ai/press/tristar-ai-raises-12-4m-series-a-to-give-manufacturers-a-quality-inspector-that-never-blinks", s: "Tristar AI",
             zh: ["A 輪 1,240 萬美元，產線即時抓瑕疵並通知作業員", "客戶是 Toyota、Honda、Mercedes 的大型供應商，直接接既有攝影機與生產系統。"],
             en: ["US$12.4M Series A for real-time defect detection on the line", "Serves large suppliers to Toyota, Honda and Mercedes using existing cameras and systems."] }
+        ] },
+      { id: "3-4", zh: "JISHIN", en: "JISHIN",
+        kpis: { zh: [["約 160 萬美元","累計募資"],["韓國","總部"],["2025","成立"]], en: [["~US$1.6M","Total raised"],["Korea","HQ"],["2025","Founded"]] },
+        rec: [
+          { d: "2026-12-10", u: "https://platum.kr/archives/300696", s: "Platum",
+            zh: ["韓國新創，A 輪前募到約 150 萬美元，Gravity Ventures 領投", "用 AI 排生產計畫和訂料，減少換模損失；接在工廠原本的 ERP、MES 和倉儲系統上。客戶是汽車零件廠，名稱未公開，團隊人數未公開。"],
+            en: ["Korean startup raised about US$1.5M pre-Series A led by Gravity Ventures", "AI plans production and material orders to cut mold-change losses, on top of a factory's existing ERP, MES and warehouse systems. Customers are auto-parts makers (unnamed); team size not disclosed."] }
         ] }
     ] },
     { id: "4", zh: "工廠怎麼接", en: "How to partner", subs: [
@@ -153,7 +163,7 @@ window.SITE = {
     ] }
   ],
   bottom: [
-    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
+    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
     { zh: "常見問題", en: "FAQ", items: { zh: ["登記要錢嗎？不用。", "會公開我的工廠嗎？不會，只有你同意才會介紹給新創。", "大公司的新聞會收嗎？只收規模和台灣中小工廠接近、真的可能合作的新創。"], en: ["Is it free? Yes.", "Will my company be public? No, only shared with your consent.", "Do you cover big companies? No — only startups small enough to actually partner with Taiwan SMEs."] } },
     { zh: "資料來源與方法", en: "Sources & method", items: { zh: ["每筆紀錄附日期與原始報導連結。", "募資金額照公開報導，未公開就寫未公開，不估算。", "每天更新。"], en: ["Every record links to its original report.", "Funding figures as publicly reported; undisclosed means undisclosed.", "Updated daily."] } }
   ]

@@ -120,7 +120,7 @@ footer a{color:var(--mut)}
   <div class="card" id="card"></div>
  </section>
 </main>
-<footer><span id="foot"></span><span><a href="privacy.html" id="fPriv"></a> · <a href="track.html" id="fTrack"></a> · <a href="https://b2bworks.ai/" target="_blank" rel="noopener">B2BWorks</a></span></footer>
+<footer><span id="foot"></span><span><a href="a/index.html#en">Articles</a> · <a href="privacy.html" id="fPriv"></a> · <a href="track.html" id="fTrack"></a> · <a href="https://b2bworks.ai/" target="_blank" rel="noopener">B2BWorks</a></span></footer>
 <script>
 (function(){
 const L='en',S=window.SITE,$=i=>document.getElementById(i);
@@ -148,7 +148,7 @@ let pick=null;
 $('chips').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;pick=c.dataset.f;
  document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));
  const name=F.find(f=>f.id===pick)[L];
- $('go').href=L==='zh'?S.line+'text='+encodeURIComponent(T.msg(name)):S.mail+'&body='+T.msg(name);
+ $('go').href=L==='zh'?S.line+encodeURIComponent(T.msg(name)):S.mail+'&body='+T.msg(name);
  $('go').setAttribute('aria-disabled','false');
  document.querySelectorAll('.fac').forEach(x=>x.classList.toggle('lit',x.id==='f-'+pick));});
 // startups

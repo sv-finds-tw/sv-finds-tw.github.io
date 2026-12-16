@@ -6,3 +6,6 @@
 - [English](https://sv-finds-tw.github.io/en.html)：for startups that need Taiwan factories for video data capture, pilot runs or parts.
 - [完整追蹤](https://sv-finds-tw.github.io/track.html)：四個主題——工廠影片換收入、AI 幫買方找工廠、工廠數據與品質、工廠怎麼接；每家新創的募資、投資人、客戶與來源。
 - [隱私說明](https://sv-finds-tw.github.io/privacy.html)
+- [文章目錄](https://sv-finds-tw.github.io/a/)
+- [工廠作業影片授權給 AI 公司，能賺多少？](https://sv-finds-tw.github.io/a/factory-video-licensing-income.html)：Vision Lab 的 2,000 多家合作工廠合計賺逾 100 萬美元，平均一家約 500 美元（本站換算）；誰在買、錄之前要問什麼。
+- [How much do factories earn licensing video to AI labs?](https://sv-finds-tw.github.io/a/en-factory-video-licensing-income.html)
