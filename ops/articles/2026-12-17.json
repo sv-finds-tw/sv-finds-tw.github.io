@@ -1,0 +1,390 @@
+{
+ "slug": "custom-wire-harness-cost-lead-time",
+ "date": "2026-12-17",
+ "zh": {
+  "title": "線束打樣要多久、多少錢？美國新創公開報價給你比｜矽谷找台廠",
+  "desc": "美國新創 Loombotic 公開報價：6 芯線束打樣一條 50.74 美元、最快 3–6 個工作天，100 條時一條 23.74 美元。它不接哪些線？台灣線束廠怎麼接，一次看懂。",
+  "eyebrow": "工廠怎麼接・線束",
+  "h1": "線束打樣要多久、多少錢？",
+  "cta": "用 LINE 登記",
+  "cta_url": "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%E7%B7%9A%E6%9D%9F%EF%BC%8F%E9%9B%BB%E5%AD%90%E7%B5%84%E8%A3%9D%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E6%8E%A5%E6%B5%B7%E5%A4%96%E6%96%B0%E5%89%B5%E7%9A%84%E8%A8%82%E5%96%AE%E3%80%82%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%E3%80%80%E8%83%BD%E5%81%9A%E7%9A%84%E7%B7%9A%E6%9D%90%EF%BC%88%E9%9A%94%E9%9B%A2%E7%B7%9A%E3%80%81%E9%9B%99%E7%B5%9E%E7%B7%9A%E3%80%81%E5%A4%9A%E8%8A%AF%E7%B7%9A%EF%BC%89%EF%BC%9A%E3%80%80%E6%89%93%E6%A8%A3%E6%9C%80%E5%BF%AB%E5%B9%BE%E5%A4%A9%EF%BC%9A",
+  "rail": [
+   "答案",
+   "對手報價",
+   "怎麼接",
+   "常問",
+   "下一步"
+  ],
+  "answer": "以美國新創 Loombotic 的公開報價來看，6 芯線束打樣一條約 51 美元，最快 3–6 個工作天；做到 100 條，一條約 24 美元。它不做隔離線、雙絞線和多芯線，也承認單價比不過海外工廠。這兩塊，台灣線束廠可以主動去接。",
+  "big": [
+   [
+    "50.74",
+    "美元，打樣 1 條"
+   ],
+   [
+    "23.74",
+    "美元，做 100 條的單價"
+   ],
+   [
+    "3–6 天",
+    "最急件，工作天"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "看它不接哪些線"
+   ],
+   [
+    2,
+    "台灣工廠怎麼接"
+   ],
+   [
+    3,
+    "它會跟台灣買嗎"
+   ]
+  ],
+  "answer_src": "規格是 6 芯、Molex Mini-Fit Jr. 接頭，未含運費和稅。來源：<a href=\"https://www.loombotic.com\" target=\"_blank\" rel=\"noopener\">Loombotic 官網</a>、<a href=\"https://runtimewire.com/article/loombotic-raises-5-million-to-cut-the-cost-of-making-each-wire-harness\" target=\"_blank\" rel=\"noopener\">Runtime Wire</a>（2026-12-10）。查閱日 2026-12-17。",
+  "who": [
+   {
+    "t": "Loombotic 是誰",
+    "dl": [
+     [
+      "做什麼",
+      "客戶在網頁上畫好線束，馬上看到價格，直接下單"
+     ],
+     [
+      "在哪裡",
+      "總部在美國奧斯汀，創立於多倫多"
+     ],
+     [
+      "募資",
+      "種子輪 500 萬美元，累計 620 萬美元"
+     ],
+     [
+      "團隊",
+      "25 人"
+     ]
+    ],
+    "src": "來源：<a href=\"https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/\" target=\"_blank\" rel=\"noopener\">BetaKit</a>（2026-12-08）。查閱日 2026-12-17。"
+   },
+   {
+    "t": "價格和交期全部公開",
+    "dl": [
+     [
+      "6 芯",
+      "1 條 50.74、10 條 26.20、100 條 23.74 美元"
+     ],
+     [
+      "15 芯四分支",
+      "1 條 114.07、100 條 65.47 美元"
+     ],
+     [
+      "最急件",
+      "3–6 個工作天"
+     ],
+     [
+      "最慢件",
+      "30 個工作天以上"
+     ]
+    ],
+    "src": "未含運費和稅。來源：<a href=\"https://www.loombotic.com\" target=\"_blank\" rel=\"noopener\">Loombotic 官網</a>。查閱日 2026-12-17。"
+   },
+   {
+    "t": "它目前不接的",
+    "dl": [
+     [
+      "線材",
+      "雙絞線、多芯線、隔離線"
+     ],
+     [
+      "長度",
+      "短於 20 公分、長於 3 公尺"
+     ],
+     [
+      "線徑",
+      "24 到 12 AWG 以外"
+     ],
+     [
+      "認證",
+      "線束成品還沒有 UL 認證標誌"
+     ]
+    ],
+    "src": "標準品以外的圖面，它說可以個別審圖。來源：<a href=\"https://www.loombotic.com\" target=\"_blank\" rel=\"noopener\">Loombotic 官網</a>。查閱日 2026-12-17。"
+   },
+   {
+    "t": "誰在跟它買",
+    "dl": [
+     [
+      "最大宗",
+      "資料中心的硬體零件"
+     ],
+     [
+      "其他",
+      "人形機器人、工程機器人、醫療器材、自駕車"
+     ],
+     [
+      "地區",
+      "美國和加拿大"
+     ],
+     [
+      "名稱",
+      "沒有公開客戶名稱"
+     ]
+    ],
+    "src": "來源：<a href=\"https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/\" target=\"_blank\" rel=\"noopener\">BetaKit</a>（2026-12-08）。"
+   }
+  ],
+  "steps": [
+   {
+    "t": "先接它不做的線",
+    "p": "把隔離線、雙絞線、多芯線放在網站和型錄第一行，附照片和可做的長度、線徑。需要這幾種線的買家，在快速打樣網站上不一定買得到。"
+   },
+   {
+    "t": "把打樣天數和起訂量寫出來",
+    "p": "買家會拿你和「3–6 個工作天」比。寫清楚打樣幾天、量產幾週、最少幾條。台灣已有線束廠這樣做：<a href=\"https://www.telewiretech.com/pages/lighting-led-wire-harnesses-cable-assemblies\" target=\"_blank\" rel=\"noopener\">TeleWire</a> 在照明線束頁寫明樣品第 1 週、量產 3 週、起訂 50 條。"
+   },
+   {
+    "t": "用「打樣在美國、量產在台灣」去談",
+    "p": "Loombotic 的執行長說，目前單價還比不過海外工廠。你可以請買家先在當地打樣，設計定案後，把幾百條以上的單交給你，用它的 100 條單價當比較基準。"
+   },
+   {
+    "t": "附上買家會要的文件",
+    "p": "至少準備三樣：照 IPC/WHMA-A-620 哪一級檢驗、每條都做導通和短路測試的紀錄、RoHS 與 REACH 證明。這三樣 Loombotic 都提供，少一樣就容易被刷掉。"
+   }
+  ],
+  "faq": [
+   {
+    "t": "Loombotic 會跟台灣工廠買東西嗎？",
+    "p": "公開資料沒有提到。它自己生產，沒有公布供應商，也沒有說在找海外代工。現在比較適合把它當成報價的比較對象，不要當成已經在找你的買家。",
+    "src": "來源：<a href=\"https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/\" target=\"_blank\" rel=\"noopener\">BetaKit</a>、<a href=\"https://runtimewire.com/article/loombotic-raises-5-million-to-cut-the-cost-of-making-each-wire-harness\" target=\"_blank\" rel=\"noopener\">Runtime Wire</a>。查閱日 2026-12-17。"
+   },
+   {
+    "t": "它真的全部自動化了嗎？",
+    "p": "兩篇報導說法不同。BetaKit 寫目前有一部分還是手工做；Runtime Wire 寫已經改在自動產線生產。能確定的是，它把募來的錢用在自動化、擴產和增加接頭種類。"
+   },
+   {
+    "t": "小工廠沒有線上報價系統，怎麼辦？",
+    "p": "先不用做系統。挑 3 種最常做的線束，把 1 條、10 條、100 條的價格列成一張表放在網站上，買家就能先判斷要不要問你。"
+   },
+   {
+    "t": "材料交期怎麼抓？",
+    "p": "線束慢，常常是在等接頭和端子，不是在等組裝。報價時把有庫存的接頭系列列出來，缺料的另外寫到貨時間，買家比較願意等。"
+   }
+  ],
+  "next_h": "你做隔離線、雙絞線或多芯線嗎？",
+  "next_p": "用 LINE 告訴我們你能做的線材和打樣天數。免費，沒有你同意不會公開你的工廠。有海外新創在找線束或電子組裝廠時，我們會通知你。",
+  "next": [
+   [
+    "用 LINE 登記",
+    "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%E7%B7%9A%E6%9D%9F%EF%BC%8F%E9%9B%BB%E5%AD%90%E7%B5%84%E8%A3%9D%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E6%8E%A5%E6%B5%B7%E5%A4%96%E6%96%B0%E5%89%B5%E7%9A%84%E8%A8%82%E5%96%AE%E3%80%82%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%E3%80%80%E8%83%BD%E5%81%9A%E7%9A%84%E7%B7%9A%E6%9D%90%EF%BC%88%E9%9A%94%E9%9B%A2%E7%B7%9A%E3%80%81%E9%9B%99%E7%B5%9E%E7%B7%9A%E3%80%81%E5%A4%9A%E8%8A%AF%E7%B7%9A%EF%BC%89%EF%BC%9A%E3%80%80%E6%89%93%E6%A8%A3%E6%9C%80%E5%BF%AB%E5%B9%BE%E5%A4%A9%EF%BC%9A"
+   ],
+   [
+    "看 Loombotic 完整紀錄",
+    "../track.html#p2-4"
+   ],
+   [
+    "看其他在找工廠的新創",
+    "../index.html"
+   ],
+   [
+    "更多文章",
+    "index.html"
+   ]
+  ],
+  "next_src": "價格會變動，下單前請以官網即時報價為準。本頁整理公開資料，和 Loombotic、TeleWire 沒有合作關係。"
+ },
+ "en": {
+  "title": "How much does a custom wire harness cost, and how fast? | SV Finds Taiwan",
+  "desc": "Loombotic's public prices: US$50.74 for one 6-wire harness, US$23.74 each at 100, in 3-6 business days on its fastest tier. See what it won't build and when Taiwan fits.",
+  "eyebrow": "Sourcing wire harnesses",
+  "h1": "How much does a custom wire harness cost, and how fast?",
+  "cta": "Find Taiwan factories",
+  "cta_url": "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20wire%20harness%20request&body=Hi%20B2BWorks%2C%0A%0AWe%20need%20wire%20harnesses%20made%20in%20Taiwan.%0ACable%20type%20%28shielded%2C%20twisted%2C%20multi-conductor%29%3A%0AQuantity%3A%0AConnectors%3A%0ATimeline%3A%0A",
+  "rail": [
+   "Answer",
+   "Prices",
+   "Choose",
+   "Questions",
+   "Next"
+  ],
+  "answer": "About US$51 for a single 6-wire prototype and about US$24 each at 100 pieces, going by the public prices of Austin startup Loombotic. Its fastest tier takes 3–6 business days. It does not build shielded, twisted-pair or multi-conductor cable, or claim the lowest price at volume. If you need either, send us the spec and we will look for a Taiwan factory.",
+  "big": [
+   [
+    "$50.74",
+    "one 6-wire prototype"
+   ],
+   [
+    "$23.74",
+    "each, at 100 pieces"
+   ],
+   [
+    "3–6 days",
+    "fastest tier, business days"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "What it skips"
+   ],
+   [
+    2,
+    "US or Taiwan?"
+   ],
+   [
+    3,
+    "Taiwan lead times"
+   ]
+  ],
+  "answer_src": "For a 6-wire Molex Mini-Fit Jr. harness, before shipping and tax. Sources: <a href=\"https://www.loombotic.com\" target=\"_blank\" rel=\"noopener\">Loombotic</a>, <a href=\"https://runtimewire.com/article/loombotic-raises-5-million-to-cut-the-cost-of-making-each-wire-harness\" target=\"_blank\" rel=\"noopener\">Runtime Wire</a> (Dec 10, 2026). Checked Dec 17, 2026.",
+  "who": [
+   {
+    "t": "Public prices, by quantity",
+    "dl": [
+     [
+      "6-wire",
+      "$50.74 for 1, $26.20 at 10, $23.74 at 100"
+     ],
+     [
+      "15-wire, 4 branches",
+      "$114.07 for 1, $65.47 at 100"
+     ],
+     [
+      "Fastest",
+      "3–6 business days"
+     ],
+     [
+      "Slowest",
+      "30+ business days"
+     ]
+    ],
+    "src": "Per harness, before shipping and tax. Source: <a href=\"https://www.loombotic.com\" target=\"_blank\" rel=\"noopener\">Loombotic</a>. Checked Dec 17, 2026."
+   },
+   {
+    "t": "What it does not build today",
+    "dl": [
+     [
+      "Cable",
+      "Twisted pair, multi-conductor, shielded"
+     ],
+     [
+      "Length",
+      "Under 8 inches or over 10 feet"
+     ],
+     [
+      "Gauge",
+      "Outside 24 to 12 AWG"
+     ],
+     [
+      "Marks",
+      "No UL Recognized mark on finished harnesses yet"
+     ]
+    ],
+    "src": "It says it can review drawings outside its standard library. Source: <a href=\"https://www.loombotic.com\" target=\"_blank\" rel=\"noopener\">Loombotic</a>. Checked Dec 17, 2026."
+   },
+   {
+    "t": "Who runs it",
+    "dl": [
+     [
+      "Company",
+      "Founded in Toronto, based in Austin"
+     ],
+     [
+      "Raised",
+      "US$5M seed, US$6.2M in total"
+     ],
+     [
+      "Team",
+      "25 people"
+     ],
+     [
+      "Lead investor",
+      "Root Ventures"
+     ]
+    ],
+    "src": "Source: <a href=\"https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/\" target=\"_blank\" rel=\"noopener\">BetaKit</a> (Dec 8, 2026)."
+   },
+   {
+    "t": "Who buys from it",
+    "dl": [
+     [
+      "Biggest",
+      "Data-center hardware"
+     ],
+     [
+      "Also",
+      "Humanoid and construction robots, medical devices, autonomous vehicles"
+     ],
+     [
+      "Where",
+      "US and Canada"
+     ],
+     [
+      "Names",
+      "No customers named"
+     ]
+    ],
+    "src": "Source: <a href=\"https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/\" target=\"_blank\" rel=\"noopener\">BetaKit</a> (Dec 8, 2026)."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Need a few standard harnesses this week",
+    "p": "Use a local quick-turn shop. Paying US$50 for one harness is cheaper than losing a week of engineering time."
+   },
+   {
+    "t": "Need shielded, twisted or multi-conductor cable",
+    "p": "Go straight to a cable assembly factory. Send the drawing, the cable type, the length and the connector part numbers in the first email to avoid a round of questions."
+   },
+   {
+    "t": "Design frozen, ordering hundreds or more",
+    "p": "Get a Taiwan quote next to the US one. Loombotic's CEO says it can't yet match overseas makers on unit price. Compare landed cost, including freight, duty and the weeks in transit."
+   },
+   {
+    "t": "Ask every supplier for the same three things",
+    "p": "Which class of IPC/WHMA-A-620 they inspect to, continuity and short test records for every unit, and RoHS and REACH certificates. If you need a UL mark, ask about it before you send a drawing."
+   }
+  ],
+  "faq": [
+   {
+    "t": "How fast can a Taiwan factory make samples?",
+    "p": "It varies by factory. One Taiwan maker, TeleWire, lists samples in week 1, production in 3 weeks and a 50-piece minimum for lighting harnesses. Add shipping time.",
+    "src": "Source: <a href=\"https://www.telewiretech.com/pages/lighting-led-wire-harnesses-cable-assemblies\" target=\"_blank\" rel=\"noopener\">TeleWire</a>. Checked Dec 17, 2026. We have no business relationship with them."
+   },
+   {
+    "t": "Is Loombotic fully automated?",
+    "p": "Reports differ. BetaKit says some harnesses are still made partly by hand. Runtime Wire says production now runs on automated lines. Both say the new money goes into capacity and more connector types."
+   },
+   {
+    "t": "Why do harnesses take so long?",
+    "p": "Often because of parts, not assembly. A single connector or terminal that is out of stock can hold up the whole order. Ask which connector families the factory keeps in stock and design around them."
+   },
+   {
+    "t": "Does Loombotic buy from Taiwan?",
+    "p": "Nothing public says so. It builds in-house and has not named its suppliers. We track it because its public prices are a useful benchmark for buyers and factories."
+   }
+  ],
+  "next_h": "Need harnesses a quick-turn shop won't build?",
+  "next_p": "Tell us the cable type, connectors, quantity and timeline. We look for Taiwan factories that fit and help you get a sample made. Asking is free.",
+  "next": [
+   [
+    "Email us your request",
+    "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20wire%20harness%20request&body=Hi%20B2BWorks%2C%0A%0AWe%20need%20wire%20harnesses%20made%20in%20Taiwan.%0ACable%20type%20%28shielded%2C%20twisted%2C%20multi-conductor%29%3A%0AQuantity%3A%0AConnectors%3A%0ATimeline%3A%0A"
+   ],
+   [
+    "Loombotic: full record",
+    "../track.html?en#p2-4"
+   ],
+   [
+    "Other startups we track",
+    "../en.html"
+   ],
+   [
+    "More articles",
+    "index.html#en"
+   ]
+  ],
+  "next_src": "Prices change, so check the live quote before ordering. This page summarizes public information and is not affiliated with Loombotic or TeleWire."
+ }
+}
