@@ -1,5 +1,5 @@
 window.SITE = {
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   line: "https://line.me/R/oaMessage/%40119czdud/?",
   mail: "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20request",
   yt: { zh: "https://www.youtube.com/@svfindstw", en: "https://www.youtube.com/@svfindstaiwan" },
@@ -34,8 +34,8 @@ window.SITE = {
       en: { buy: "Turns defect images into yield insight", money: "US$8.5M", how: "Expanding into Taiwan" } }
   ],
   numbers: {
-    zh: [ { v: 14, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
-    en: [ { v: 14, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
+    zh: [ { v: 15, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
+    en: [ { v: 15, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
   },
   sections: [
     { id: "1", zh: "工廠影片換收入", en: "Factory video → income", subs: [
@@ -107,6 +107,13 @@ window.SITE = {
           { d: "2026-11", u: "https://www.unite.ai/atmospheric-ai-secures-10m-seed-for-procurement-modeling-push/", s: "Unite.AI",
             zh: ["用約 5 萬座工廠模型推算原物料「應該多少錢」", "買方用它判斷漲價是否合理；已與 Haleon 合作。賣方報價時也要說得出自己的成本結構。"],
             en: ["Models ~50,000 factories to estimate what materials should cost", "Buyers use it to test price increases; works with Haleon. Sellers need to explain their own cost structure."] }
+        ] },
+      { id: "2-4", zh: "Loombotic", en: "Loombotic",
+        kpis: { zh: [["620 萬美元","累計募資"],["25 人","團隊"],["3–6 工作天","最急件"]], en: [["US$6.2M","Total raised"],["25","Team"],["3–6 days","Fastest tier"]] },
+        rec: [
+          { d: "2026-12-08", u: "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/", s: "BetaKit",
+            zh: ["線上報價的線束廠，種子輪 500 萬美元，Root Ventures 領投", "總部在美國奧斯汀，客戶是資料中心、機器人、醫療器材公司，名稱未公開。執行長說單價還比不過海外工廠；官網寫明不做隔離線、雙絞線、多芯線。沒有提到向台灣採購。"],
+            en: ["Wire harness maker with instant online quotes; US$5M seed led by Root Ventures", "Based in Austin; sells to data-center, robotics and medical-device companies (unnamed). Its CEO says it can't yet beat overseas makers on unit price, and its site rules out shielded, twisted-pair and multi-conductor cable. No mention of sourcing from Taiwan."] }
         ] }
     ] },
     { id: "3", zh: "工廠數據與品質", en: "Factory data & quality", subs: [
@@ -163,7 +170,7 @@ window.SITE = {
     ] }
   ],
   bottom: [
-    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
+    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
     { zh: "常見問題", en: "FAQ", items: { zh: ["登記要錢嗎？不用。", "會公開我的工廠嗎？不會，只有你同意才會介紹給新創。", "大公司的新聞會收嗎？只收規模和台灣中小工廠接近、真的可能合作的新創。"], en: ["Is it free? Yes.", "Will my company be public? No, only shared with your consent.", "Do you cover big companies? No — only startups small enough to actually partner with Taiwan SMEs."] } },
     { zh: "資料來源與方法", en: "Sources & method", items: { zh: ["每筆紀錄附日期與原始報導連結。", "募資金額照公開報導，未公開就寫未公開，不估算。", "每天更新。"], en: ["Every record links to its original report.", "Funding figures as publicly reported; undisclosed means undisclosed.", "Updated daily."] } }
   ]
