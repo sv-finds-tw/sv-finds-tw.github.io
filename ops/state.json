@@ -56,7 +56,8 @@
    "views_7d": null,
    "music": "Tech Talk (Audionautix, CC BY 4.0，已在說明欄註明出處)",
    "views_now": {
-    "2026-12-16 12:11": 6
+    "2026-12-16 12:11": 6,
+    "2026-12-17 09:15": 11
    }
   },
   {
@@ -70,7 +71,8 @@
    "views_7d": null,
    "music": "Statement (no attribution)",
    "views_now": {
-    "2026-12-16 12:21": 90
+    "2026-12-16 12:21": 90,
+    "2026-12-17 09:15": 97
    }
   },
   {
@@ -82,7 +84,10 @@
    "style_note": "問句開頭＋數字揭曉",
    "views_24h": null,
    "views_7d": null,
-   "music": "Beat Your Competition（不需註明出處）"
+   "music": "Beat Your Competition（不需註明出處）",
+   "views_now": {
+    "2026-12-17 09:15": 11
+   }
   }
  ],
  "articles": [
@@ -99,7 +104,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-16（當天剛上線）"
+   "read_at": "2026-12-17（曝光 0、點擊 0，Search Console 仍無資料）"
   },
   {
    "d": "2026-12-16",
@@ -112,7 +117,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-16（當天剛上線）"
+   "read_at": "2026-12-17（曝光 0、點擊 0，Search Console 仍無資料）"
   }
  ],
  "music_used": [
@@ -138,7 +143,7 @@
  "music_missing": 0,
  "queue": [
   "待上傳：中文 B（#zhB，標題：賣影片的工廠，一家約賺 500 美元｜先問三件事）",
-  "待上傳：英文 A（#enA，標題：Can a factory sell its video? 2,000 factories already do）、英文 B（#enB，標題：Factory video pays about $500 each. Ask these 3 things first）。12/16 12:20 YouTube 顯示『已達每日上傳數量上限』，中文頻道 12:43 也跳同樣訊息；等創辦人做一次性驗證或滿 24 小時；先確認沒有重複上傳再傳",
+  "待上傳：英文 A（#enA，標題：Can a factory sell its video? 2,000 factories already do）、英文 B（#enB，標題：Factory video pays about $500 each. Ask these 3 things first）。2026-12-17 09:13 中文、09:15 英文各再試一次，仍顯示『已達每日上傳數量上限』（距上次被擋未滿 24 小時）；兩個頻道都沒有重複上傳。12/17 約 12:45 後再試，或等創辦人做一次性驗證。有額度時先補這 3 支再發新題。影片用 ops/make_short.sh 重新產生即可（範本未改）",
   "Hermai 中英 B 版：範本已換成 Vision Lab 版；舊文字在 git 紀錄 3671ef1 的 brand/short.html，有上傳額度時再補"
  ],
  "metrics": [
@@ -146,7 +151,7 @@
    "d": "2026-12-16",
    "read_at": "12:10",
    "site": {
-    "svfindstw": 24,
+    "svfindstw": 27,
     "svfindstw-en": 6
    },
    "subs": {
@@ -168,6 +173,36 @@
     "sitemap": "無法擷取（今天剛送出）"
    },
    "line": "看不到",
+   "email_inquiry": 0,
+   "site_note": "全日數字，12/17 09:15 讀（12/16 12:10 當時為 24／6）"
+  },
+  {
+   "d": "2026-12-17",
+   "read_at": "09:15",
+   "site": {
+    "svfindstw": null,
+    "svfindstw-en": null
+   },
+   "site_note": "讀取當下尚無當日紀錄，中午那趟覆蓋",
+   "subs": {
+    "zh": 1,
+    "en": 1
+   },
+   "yt_total": {
+    "zh": 22,
+    "en": 97
+   },
+   "yt_daily": "讀不到（以累計代替）",
+   "top_video": {
+    "id": "mvs_D4lbkmg",
+    "views": 97
+   },
+   "gsc": {
+    "impr": 0,
+    "clicks": 0,
+    "sitemap": "無法擷取（12/16 送出；12/19 仍如此就重送）"
+   },
+   "line": "看不到",
    "email_inquiry": 0
   }
  ],
@@ -175,7 +210,7 @@
   "passed": false,
   "site_days_over_1000": 0,
   "yt_days_over_1000": 0,
-  "best_single_video": 90,
+  "best_single_video": 97,
   "target": "各 ≥1,000 連續 7 天，或單片 ≥10,000"
  },
  "run": [
@@ -184,6 +219,12 @@
    "t": "12:00",
    "ok": false,
    "why": "中文 1 支已公開＋音樂；中文 B、英文 A/B 被 YouTube『已達每日上傳數量上限』擋住"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "22:00（延到 12/17 09:09 才啟動）",
+   "ok": false,
+   "why": "文章中英已上線；中文 B、英文 A/B 重試仍被 YouTube 每日上傳上限擋住"
   }
  ],
  "log": [
@@ -201,6 +242,14 @@
    "stuck": "英文頻道『已達每日上傳數量上限』；12 點多個排程同時切換同一個 YouTube 帳號，頻道一直被切走；內建瀏覽器視窗數量滿了",
    "next": "有上傳額度後補中文 B、英文 A/B（都要加音樂）",
    "fix": "登記 LINE 連結修好（原本訊息前面會多出 text= 字樣；改前造訪 24、登記數看不到）；旁觀建議採用：文章第一段加『錄之前確認畫面沒有客戶名、圖面和機台設定』。不收：Aktoria（約 50 人）、RMFG（累計逾 1,000 萬美元）超過條件"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "22:00（12/17 09:09 補跑）",
+   "done": "重新產生並自檢中文 B、英文 A/B 三支影片；兩個頻道各試傳 1 次；讀回造訪、觀看、Search Console、詢問信",
+   "stuck": "兩個頻道仍在每日上傳上限內；22:00 排程晚了約 11 小時啟動",
+   "next": "12/17 約 12:45 後先補 3 支（各加音樂），再做當天新題",
+   "fix": "做新題改範本前先把這三支傳完，避免舊版被蓋掉"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
