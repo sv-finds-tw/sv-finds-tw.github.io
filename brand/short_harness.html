@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:720px;height:1280px;overflow:hidden;background:#07080b;font-family:"Noto Sans CJK TC","Noto Sans TC",Inter,sans-serif;color:#fff}
+body:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 46px,#ffffff08 46px 48px),repeating-linear-gradient(90deg,transparent 0 46px,#ffffff08 46px 48px)}
+.hook{position:absolute;top:70px;left:30px;right:30px;text-align:center;font-weight:900;font-size:66px;line-height:1.15;-webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:0 6px 0 #000}
+.hook em,.cap em{font-style:normal;color:#ffd21f}
+.stage{position:absolute;top:320px;left:40px;width:640px;height:560px;border-radius:28px;overflow:hidden}
+.before{position:absolute;inset:0;background:#d9d9dc;color:#333;padding:36px 40px}
+.before h3{font-size:34px;font-weight:900;margin-bottom:18px;color:#222}
+.before li{font-size:28px;margin:14px 0 0 30px;color:#555}
+.after{position:absolute;inset:0;background:radial-gradient(60% 50% at 25% 60%,#38d1c533,transparent),radial-gradient(50% 50% at 85% 30%,#e9b94933,transparent),#0f1218;border:3px solid #e9b949;border-radius:28px}
+.big{position:absolute;left:34px;top:24px;font-weight:900;font-size:96px;color:#e9b949;line-height:1}
+.lab{position:absolute;left:38px;top:140px;font-size:28px;color:#d8d3c4;font-weight:700;right:30px}
+.tw{position:absolute;left:36px;top:250px;width:260px;height:260px}
+.sv{position:absolute;right:46px;top:250px;width:170px;padding:16px 10px;border-radius:18px;background:#e9b949;color:#140f00;text-align:center;font:900 26px Inter,"Noto Sans CJK TC",sans-serif;line-height:1.2}
+.dot{position:absolute;width:22px;height:22px;border-radius:6px;background:#38d1c5;box-shadow:0 0 18px #38d1c5;transform:translate(-50%,-50%)}
+.pkt{position:absolute;width:58px;height:42px;border-radius:8px;background:#fff;border:4px solid #000;transform:translate(-50%,-50%)}
+.pkt:after{content:"";position:absolute;left:20px;top:9px;border-left:16px solid #e11;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.tag{position:absolute;top:900px;left:50%;transform:translateX(-50%);background:#e9b949;color:#140f00;font-weight:900;font-size:26px;padding:8px 20px;border-radius:12px;white-space:nowrap}
+.cap{position:absolute;top:960px;left:24px;right:24px;text-align:center;font-weight:900;font-size:68px;line-height:1.12;-webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:0 6px 0 #000}
+.stk{position:absolute;font-weight:900;font-size:36px;padding:10px 22px;border-radius:14px;transform:rotate(-8deg);border:4px solid #000;white-space:nowrap}
+.red{background:#ff3b3b;top:296px;right:26px}.green{background:#38d1c5;color:#04211e;top:296px;right:26px;transform:rotate(6deg)}
+.ask{position:absolute;left:44px;right:44px;top:1100px;background:#000;border:3px solid #e9b949;border-radius:22px;padding:16px 20px;text-align:center;font-weight:900;font-size:34px;line-height:1.25}
+.ask small{display:block;font-size:26px;color:#38d1c5;margin-top:8px}
+.av{display:inline-block;width:40px;height:40px;border-radius:50%;vertical-align:middle;margin-right:8px;background:url(../brand/avatar-zh.png) center/cover;border:2px solid #e9b949}
+.hand{display:inline-block;width:26px;height:26px;border-radius:50%;background:#fff;vertical-align:middle;margin-left:6px;box-shadow:0 0 0 6px #ffffff44}
+</style></head><body>
+<div class="hook" id="hook"></div>
+<div class="stage">
+ <div class="before" id="before"></div>
+ <div class="after" id="after"><div class="big" id="big"></div><div class="lab" id="lab"></div>
+  <svg id="fig" style="position:absolute;left:0;top:190px;width:640px;height:365px" viewBox="0 0 640 365"></svg></div>
+</div>
+<div class="stk red" id="red"></div><div class="stk green" id="green"></div>
+<div class="tag" id="tag"></div>
+<div class="cap" id="cap"></div>
+<div class="ask" id="ask"></div>
+<script>
+const V={
+ zhA:{type:'price',hook:'線束打樣一條<br><em>要多少錢？</em>',before:['一般的線束詢價',['寄圖面，等報價','一等好幾週','先問起訂量','交期再說']],big:'$50.74',lab:'美元：6 芯打樣 1 條，未含運費和稅',unit:['1 條','10 條','100 條'],
+  caps:[[0,'線束打樣'],[1.2,'<em>一條多少？</em>'],[2.4,'美國新創'],[3.3,'<em>Loombotic</em>'],[4.4,'價格全公開'],[5.4,'1 條 <em>51 美元</em>'],[6.6,'10 條 <em>26 美元</em>'],[7.8,'100 條 <em>24 美元</em>'],[9,'最急 3–6 工作天'],[10.2,'你的工廠'],[11.2,'<em>報得出來嗎？</em>']],
+  red:['等報價中',0,2.4],green:['上網就看得到',5.4,9],tag:'矽谷找台廠',ask:['你打樣一條<br>收多少錢？','點頭像，首頁有連結']},
+ zhB:{type:'no',hook:'美國線束新創<br><em>不做這 3 種線</em>',before:['你以為對手什麼都做',['全自動產線','線上馬上報價','一週就到貨','我們沒機會？']],big:'3 種線',lab:'Loombotic 官網寫明目前不做',rows:['隔離線','雙絞線','多芯線'],ok:'機會',
+  caps:[[0,'這 3 種線'],[1.2,'<em>它不做</em>'],[2.4,'美國新創'],[3.3,'<em>Loombotic</em>'],[4.4,'<em>隔離線</em> 不做'],[5.6,'<em>雙絞線</em> 不做'],[6.8,'<em>多芯線</em> 不做'],[8,'執行長也承認'],[9,'單價比不過海外'],[10.2,'台灣線束廠'],[11.2,'<em>可以去接</em>']],
+  red:['沒機會？',0,2.4],green:['換你接',8,11],tag:'矽谷找台廠',ask:['你做哪一種線？<br>留言告訴我們','點頭像，首頁有連結']},
+ enA:{type:'price',hook:'One wire harness<br><em>costs how much?</em>',before:['The usual way',['Email a drawing','Wait weeks for a quote','Ask about minimums','Hope for a date']],big:'$50.74',lab:'1 pc, 6 wires, before shipping',unit:['1 pc','10 pcs','100 pcs'],
+  caps:[[0,'One harness'],[1.2,'<em>how much?</em>'],[2.4,'Austin startup'],[3.3,'<em>Loombotic</em>'],[4.4,'posts its prices'],[5.4,'1 pc: <em>$50.74</em>'],[6.6,'10: <em>$26.20</em> each'],[7.8,'100: <em>$23.74</em> each'],[9,'3–6 business days'],[10.2,'Is your quote'],[11.2,'<em>better?</em>']],
+  red:['Still waiting',0,2.4],green:['Price online',5.4,9],tag:'SV Finds Taiwan',ask:['What did you pay<br>for your last one?','Tap our profile — link on the channel page']},
+ enB:{type:'no',hook:'3 cables this fast<br>startup <em>won\'t build</em>',before:['You need a cable fast',['Upload the drawing','Get an instant price','Ships in days','Then you read the limits']],big:'3 cables',lab:'not supported today, per its website',rows:['Shielded','Twisted pair','Multi-conductor'],ok:'Taiwan',
+  caps:[[0,'3 cables'],[1.2,'it <em>won\'t build</em>'],[2.4,'Austin startup'],[3.3,'<em>Loombotic</em>'],[4.4,'<em>Shielded:</em> no'],[5.6,'<em>Twisted:</em> no'],[6.8,'<em>Multi-core:</em> no'],[8,'CEO: can\'t beat'],[9,'overseas price yet'],[10.2,'Need those?'],[11.2,'<em>Ask Taiwan</em>']],
+  red:['Not so fast',0,2.4],green:['Another way',8,11],tag:'SV Finds Taiwan',ask:['Which one do you need?<br>Send us the spec','Tap our profile — link on the channel page']}
+};
+const C=V[location.hash.slice(1)||'zhA'];
+if(location.hash.startsWith('#en')){document.querySelectorAll('.av').forEach(a=>a.style.backgroundImage='url(../brand/avatar-en.png)');document.body.style.fontFamily='Inter,"Noto Sans CJK TC",sans-serif'}
+const $=id=>document.getElementById(id),ease=k=>1-Math.pow(1-Math.max(0,Math.min(1,k)),3);
+$('hook').innerHTML=C.hook;$('tag').textContent=C.tag;$('big').textContent=C.big;$('lab').textContent=C.lab;
+$('before').innerHTML='<h3>'+C.before[0]+'</h3><ul>'+C.before[1].map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+$('red').textContent=C.red[0];$('green').textContent=C.green[0];
+$('ask').innerHTML=C.ask[0]+'<small><span class="av"></span>'+C.ask[1]+'<span class="hand"></span></small>';
+const W=['#ff5a4f','#ffd21f','#38d1c5','#fff','#5aa2ff','#e9b949'],F="font-family:Inter,\'Noto Sans CJK TC\',sans-serif;font-weight:900";
+const fig=$('fig'),P=[50.74,26.20,23.74];
+if(C.type==='price'){let h='<rect x="36" y="14" width="46" height="92" rx="8" fill="#e8e4d8"/><rect x="558" y="14" width="46" height="92" rx="8" fill="#e8e4d8"/>';
+ W.forEach((c,i)=>{const y=24+i*14.4;h+='<path class="w" d="M82 '+y+' C200 '+y+' 220 '+(54+i*3)+' 320 '+(54+i*3)+' S440 '+y+' 558 '+y+'" fill="none" stroke="'+c+'" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1"/>'});
+ P.forEach((v,i)=>{const y=138+i*76;h+='<g class="b"><text x="36" y="'+(y+40)+'" fill="#fff" style="'+F+';font-size:30px">'+C.unit[i]+'</text><rect class="r" data-w="'+(v/50.74*330)+'" x="160" y="'+y+'" width="0" height="56" rx="10" fill="'+(i?'#38d1c5':'#e9b949')+'"/><text class="v" x="176" y="'+(y+40)+'" fill="#0b0d11" style="'+F+';font-size:32px">$'+v.toFixed(2)+'</text></g>'});fig.innerHTML=h}
+else{let h='';C.rows.forEach((r,i)=>{const y=8+i*120;let g='';
+ if(i===0)g='<rect x="30" y="'+(y+30)+'" width="170" height="40" rx="20" fill="#8d95a3"/><path d="M40 '+(y+30)+'l40 40m-10-40l40 40m-10-40l40 40m-10-40l40 40M80 '+(y+30)+'l-40 40m70-40l-40 40m70-40l-40 40m70-40l-40 40" stroke="#dfe4ec" stroke-width="4"/><rect x="195" y="'+(y+42)+'" width="34" height="16" fill="#e9b949"/>';
+ if(i===1){let p='M30 '+(y+50),q=p;for(let k=0;k<5;k++){const x=30+k*40;p+=' Q'+(x+20)+' '+(y+50+(k%2?34:-34))+' '+(x+40)+' '+(y+50);q+=' Q'+(x+20)+' '+(y+50+(k%2?-34:34))+' '+(x+40)+' '+(y+50)}g='<path d="'+p+'" fill="none" stroke="#ff5a4f" stroke-width="11"/><path d="'+q+'" fill="none" stroke="#5aa2ff" stroke-width="11"/>'}
+ if(i===2)g=W.slice(0,5).map((c,k)=>'<path d="M150 '+(y+50)+' L229 '+(y+18+k*16)+'" stroke="'+c+'" stroke-width="9" stroke-linecap="round"/>').join('')+'<rect x="30" y="'+(y+26)+'" width="130" height="48" rx="14" fill="#333a47" stroke="#8d95a3" stroke-width="3"/>';
+ h+='<g class="b"><rect x="18" y="'+y+'" width="604" height="104" rx="16" fill="#ffffff10"/>'+g+'<text x="252" y="'+(y+64)+'" fill="#fff" style="'+F+';font-size:'+(r.length>10?32:38)+'px">'+r+'</text><g class="x" style="transform-origin:566px '+(y+52)+'px;transform-box:view-box"><path d="M544 '+(y+30)+'l44 44m0-44l-44 44" stroke="#ff3b3b" stroke-width="13" stroke-linecap="round"/></g><g class="o"><rect x="'+(C.ok.length>3?502:508)+'" y="'+(y+22)+'" width="'+(C.ok.length>3?112:104)+'" height="60" rx="12" fill="#38d1c5"/><text x="'+(C.ok.length>3?558:560)+'" y="'+(y+62)+'" text-anchor="middle" fill="#04211e" style="'+F+';font-size:26px">'+C.ok+'</text></g></g>'});fig.innerHTML=h}
+const $$=q=>[...fig.querySelectorAll(q)];
+window.setT=function(t){
+ const m=ease((t-1.1)/0.8);
+ $('before').style.opacity=1-m;$('before').style.transform='scale('+(1-0.15*m)+') rotate('+(-4*m)+'deg)';
+ $('after').style.opacity=m;$('after').style.transform='scale('+(0.85+0.15*m)+')';
+ $$('.w').forEach((w,i)=>w.setAttribute('stroke-dashoffset',1-ease((t-1.5-i*.18)/.9)));
+ if(C.type==='price')$$('.b').forEach((b,i)=>{const k=ease((t-(5.4+i*1.2))/.6),pre=ease((t-2.2-i*.3)/.4);b.style.opacity=.35*pre+.65*k;const r=b.querySelector('.r');r.setAttribute('width',Math.max(0,60*pre+(+r.dataset.w-60)*k));b.querySelector('.v').style.opacity=k});
+ else $$('.b').forEach((b,i)=>{b.style.opacity=ease((t-1.5-i*.25)/.4);const k=ease((t-(4.4+i*1.2))/.25),o=ease((t-(10.2+i*.3))/.3),x=b.querySelector('.x');x.style.opacity=k*(1-o);x.style.transform='scale('+(2-k)+')';b.querySelector('.o').style.opacity=o});
+ const ask=ease((t-11.6)/0.4);$('ask').style.opacity=ask;$('ask').style.transform='translateY('+(40*(1-ask))+'px)';
+ let c='';for(const [s,x] of C.caps)if(t>=s)c=x;$('cap').innerHTML=c;
+ const pop=(el,a,b)=>{const on=t>=a&&t<b;el.style.opacity=on?1:0;el.style.scale=on?String(1+0.25*Math.max(0,1-(t-a)*4)):'1'};
+ pop($('red'),C.red[1],C.red[2]);pop($('green'),C.green[1],C.green[2]);
+ $('hook').style.transform='scale('+(1+0.04*Math.sin(t*3))+')';
+ const h=document.querySelector('.hand');if(h)h.style.transform='scale('+(1+0.3*Math.abs(Math.sin(t*4)))+')';
+};
+if(location.hash.startsWith('#en'))document.querySelector('.ask small').style.cssText='font-size:22px;white-space:nowrap;margin-left:-14px;margin-right:-14px',document.querySelectorAll('.av').forEach(a=>a.style.backgroundImage='url(../brand/avatar-en.png)');
+setT(0);
+</script></body></html>
