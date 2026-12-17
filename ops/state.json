@@ -30,10 +30,11 @@
  },
  "line": "@119czdud（賦展 LINE，工廠登記）",
  "mail": "bin@flowchaintech.com（英文頁新創詢問）",
- "startups_tracked": 14,
+ "startups_tracked": 17,
  "topics_done": [
   "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
-  "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）"
+  "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）",
+  "線束打樣多久多少錢：Loombotic 公開報價、它不做的 3 種線（中英文章；Shorts A 價格版、B 不做的線版）"
  ],
  "topics_plan": [
   "Allus AI 工廠影片抓瑕疵、按廠收月費",
@@ -42,7 +43,9 @@
   "錄影前要準備什麼（SOP、同意書、遮機密）",
   "SixSense 良率 AI 進台灣",
   "NCredible 食品廠生管 AI",
-  "Atmospheric AI 買方算應有成本"
+  "Atmospheric AI 買方算應有成本",
+  "Rapidflare：型錄要讓買方的 AI 查得到",
+  "Flexxbotics：CNC 機台和機器人怎麼接在一起"
  ],
  "shorts": [
   {
@@ -52,12 +55,13 @@
    "topic": "Hermai",
    "style": "A",
    "style_note": "問句開頭＋無聊清單變地圖",
-   "views_24h": null,
+   "views_24h": 11,
    "views_7d": null,
    "music": "Tech Talk (Audionautix, CC BY 4.0，已在說明欄註明出處)",
    "views_now": {
     "2026-12-16 12:11": 6,
-    "2026-12-17 09:15": 11
+    "2026-12-17 09:15": 11,
+    "2026-12-17 12:10": 11
    }
   },
   {
@@ -67,12 +71,13 @@
    "topic": "Hermai",
    "style": "A",
    "style_note": "question hook + boring list to map",
-   "views_24h": null,
+   "views_24h": 97,
    "views_7d": null,
    "music": "Statement (no attribution)",
    "views_now": {
     "2026-12-16 12:21": 90,
-    "2026-12-17 09:15": 97
+    "2026-12-17 09:15": 97,
+    "2026-12-17 12:10": 97
    }
   },
   {
@@ -86,8 +91,57 @@
    "views_7d": null,
    "music": "Beat Your Competition（不需註明出處）",
    "views_now": {
-    "2026-12-17 09:15": 11
+    "2026-12-17 09:15": 11,
+    "2026-12-17 12:10": 11
    }
+  },
+  {
+   "d": "2026-12-17",
+   "id": "bZTPQ_fY58w",
+   "ch": "zh",
+   "topic": "Vision Lab 授權收入",
+   "style": "B",
+   "style_note": "數字開頭＋先問三件事",
+   "views_24h": null,
+   "views_7d": null,
+   "music": "Invisible（不需註明出處）",
+   "views_now": {}
+  },
+  {
+   "d": "2026-12-17",
+   "id": "t0OyIPImHAs",
+   "ch": "zh",
+   "topic": "線束 Loombotic",
+   "style": "A",
+   "style_note": "問句開頭＋價格長條",
+   "views_24h": null,
+   "views_7d": null,
+   "music": "Universal（不需註明出處）",
+   "views_now": {}
+  },
+  {
+   "d": "2026-12-17",
+   "id": "l3Mkgr8Vbuc",
+   "ch": "en",
+   "topic": "Vision Lab 授權收入",
+   "style": "A",
+   "style_note": "question hook + number reveal",
+   "views_24h": null,
+   "views_7d": null,
+   "music": "Alternate（不需註明出處）",
+   "views_now": {}
+  },
+  {
+   "d": "2026-12-17",
+   "id": "s82J7wRspJo",
+   "ch": "en",
+   "topic": "線束 Loombotic",
+   "style": "A",
+   "style_note": "question hook + price bars",
+   "views_24h": null,
+   "views_7d": null,
+   "music": "Subway Dreams（不需註明出處）",
+   "views_now": {}
   }
  ],
  "articles": [
@@ -98,7 +152,8 @@
    "title": "工廠作業影片授權給 AI 公司，能賺多少？",
    "keyword": "工廠影片 授權 收入",
    "shorts": [
-    "g-O9htNov58"
+    "g-O9htNov58",
+    "bZTPQ_fY58w"
    ],
    "impr": 0,
    "clicks": 0,
@@ -112,12 +167,44 @@
    "url": "https://sv-finds-tw.github.io/a/en-factory-video-licensing-income.html",
    "title": "How much do factories earn licensing video to AI labs?",
    "keyword": "factory video data licensing income",
-   "shorts": [],
+   "shorts": [
+    "l3Mkgr8Vbuc"
+   ],
    "impr": 0,
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
    "read_at": "2026-12-17（曝光 0、點擊 0，Search Console 仍無資料）"
+  },
+  {
+   "d": "2026-12-17",
+   "lang": "zh",
+   "url": "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html",
+   "title": "線束打樣要多久、多少錢？",
+   "keyword": "線束打樣 價格 交期",
+   "shorts": [
+    "t0OyIPImHAs"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "今天剛上線"
+  },
+  {
+   "d": "2026-12-17",
+   "lang": "en",
+   "url": "https://sv-finds-tw.github.io/a/en-custom-wire-harness-cost-lead-time.html",
+   "title": "How much does a custom wire harness cost, and how fast?",
+   "keyword": "custom wire harness cost lead time",
+   "shorts": [
+    "s82J7wRspJo"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "今天剛上線"
   }
  ],
  "music_used": [
@@ -138,13 +225,36 @@
    "video": "g-O9htNov58",
    "track": "Beat Your Competition",
    "style": "舞曲和電音（不需註明出處）"
+  },
+  {
+   "d": "2026-12-17",
+   "video": "bZTPQ_fY58w",
+   "track": "Invisible",
+   "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
+  },
+  {
+   "d": "2026-12-17",
+   "video": "t0OyIPImHAs",
+   "track": "Universal",
+   "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
+  },
+  {
+   "d": "2026-12-17",
+   "video": "l3Mkgr8Vbuc",
+   "track": "Alternate",
+   "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
+  },
+  {
+   "d": "2026-12-17",
+   "video": "s82J7wRspJo",
+   "track": "Subway Dreams",
+   "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
   }
  ],
  "music_missing": 0,
  "queue": [
-  "待上傳：中文 B（#zhB，標題：賣影片的工廠，一家約賺 500 美元｜先問三件事）",
-  "待上傳：英文 A（#enA，標題：Can a factory sell its video? 2,000 factories already do）、英文 B（#enB，標題：Factory video pays about $500 each. Ask these 3 things first）。2026-12-17 09:13 中文、09:15 英文各再試一次，仍顯示『已達每日上傳數量上限』（距上次被擋未滿 24 小時）；兩個頻道都沒有重複上傳。12/17 約 12:45 後再試，或等創辦人做一次性驗證。有額度時先補這 3 支再發新題。影片用 ops/make_short.sh 重新產生即可（範本未改）",
-  "Hermai 中英 B 版：範本已換成 Vision Lab 版；舊文字在 git 紀錄 3671ef1 的 brand/short.html，有上傳額度時再補"
+  "待上傳（12/17 13:20 後，和 A 版隔 1 小時）：中文線束 B（short_harness.html #zhB）、英文線束 B（#enB）、英文 Vision Lab B（short.html #enB，標題 Factory video pays about $500 each. Ask these 3 things first）；都要加音樂",
+  "Hermai 中英 B 版：舊文字在 git 紀錄 3671ef1 的 brand/short.html，有上傳額度時再補"
  ],
  "metrics": [
   {
@@ -178,12 +288,12 @@
   },
   {
    "d": "2026-12-17",
-   "read_at": "09:15",
+   "read_at": "12:10",
    "site": {
-    "svfindstw": null,
-    "svfindstw-en": null
+    "svfindstw": 1,
+    "svfindstw-en": 0
    },
-   "site_note": "讀取當下尚無當日紀錄，中午那趟覆蓋",
+   "site_note": "中午 12:06 讀，當天還沒過完；英文站當天尚無紀錄",
    "subs": {
     "zh": 1,
     "en": 1
@@ -225,6 +335,12 @@
    "t": "22:00（延到 12/17 09:09 才啟動）",
    "ok": false,
    "why": "文章中英已上線；中文 B、英文 A/B 重試仍被 YouTube 每日上傳上限擋住"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "12:00",
+   "ok": false,
+   "why": "進行中：文章中英已上線，中文 2 支、英文 2 支已公開並加音樂；B 版等隔 1 小時後上傳"
   }
  ],
  "log": [
@@ -250,6 +366,14 @@
    "stuck": "兩個頻道仍在每日上傳上限內；22:00 排程晚了約 11 小時啟動",
    "next": "12/17 約 12:45 後先補 3 支（各加音樂），再做當天新題",
    "fix": "做新題改範本前先把這三支傳完，避免舊版被蓋掉"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "12:00",
+   "done": "中英文章（線束打樣價格與交期）；新增 Loombotic、Rapidflare、Flexxbotics（17 家）；補上 12/16 欠的中文 B、英文 A",
+   "stuck": "內建瀏覽器切換頻道時頁面載入慢，切了 3 次才到英文頻道",
+   "next": "12/19 看文章與 sitemap 是否被收錄，沒有就要求建立索引、重送",
+   "fix": "旁觀建議採用：英文第一段加「把規格寄來，我們幫忙找台灣工廠」；影片開頭試「對手不做什麼」（改前中文每支約 11 次、英文 97 次）。不收：Aktoria（約 50 人）、assemblean（35 人且 A 輪 1,750 萬歐元，德國，對標為主）。加音樂可以不用篩選：歌曲列的授權標示寫「YouTube 音樂庫授權」就不需註明出處"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
