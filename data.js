@@ -34,8 +34,8 @@ window.SITE = {
       en: { buy: "Turns defect images into yield insight", money: "US$8.5M", how: "Expanding into Taiwan" } }
   ],
   numbers: {
-    zh: [ { v: 15, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
-    en: [ { v: 15, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
+    zh: [ { v: 17, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
+    en: [ { v: 17, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
   },
   sections: [
     { id: "1", zh: "工廠影片換收入", en: "Factory video → income", subs: [
@@ -114,6 +114,13 @@ window.SITE = {
           { d: "2026-12-08", u: "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/", s: "BetaKit",
             zh: ["線上報價的線束廠，種子輪 500 萬美元，Root Ventures 領投", "總部在美國奧斯汀，客戶是資料中心、機器人、醫療器材公司，名稱未公開。執行長說單價還比不過海外工廠；官網寫明不做隔離線、雙絞線、多芯線。沒有提到向台灣採購。"],
             en: ["Wire harness maker with instant online quotes; US$5M seed led by Root Ventures", "Based in Austin; sells to data-center, robotics and medical-device companies (unnamed). Its CEO says it can't yet beat overseas makers on unit price, and its site rules out shielded, twisted-pair and multi-conductor cable. No mention of sourcing from Taiwan."] }
+        ] },
+      { id: "2-5", zh: "Rapidflare", en: "Rapidflare",
+        kpis: { zh: [["820 萬美元","累計募資"],["28 家","客戶"],["2023","成立"]], en: [["US$8.2M","Total raised"],["28","Customers"],["2023","Founded"]] },
+        rec: [
+          { d: "2026-12-16", u: "https://www.prnewswire.com/news-releases/rapidflare-raises-5-7-million-to-build-the-product-intelligence-network-for-the-electronics-industry-302969045.html", s: "PR Newswire",
+            zh: ["種子輪 570 萬美元，把電子零件規格書整理成 AI 答得對的資料", "總部在美國聖荷西，Mucker Capital 領投，客戶有 AMD、Amphenol、Qorvo；團隊人數未公開，沒有提到台灣。工廠可以先做一件事：把型錄從圖片改成文字規格表，買方的 AI 才查得到你。"],
+            en: ["US$5.7M seed to turn electronics datasheets into answers AI can get right", "San Jose; led by Mucker Capital, with AMD, Amphenol and Qorvo as customers. Team size not disclosed; Taiwan not mentioned. A first step for factories: publish specs as text tables, not images, so a buyer's AI can find them."] }
         ] }
     ] },
     { id: "3", zh: "工廠數據與品質", en: "Factory data & quality", subs: [
@@ -144,6 +151,13 @@ window.SITE = {
           { d: "2026-12-10", u: "https://platum.kr/archives/300696", s: "Platum",
             zh: ["韓國新創，A 輪前募到約 150 萬美元，Gravity Ventures 領投", "用 AI 排生產計畫和訂料，減少換模損失；接在工廠原本的 ERP、MES 和倉儲系統上。客戶是汽車零件廠，名稱未公開，團隊人數未公開。"],
             en: ["Korean startup raised about US$1.5M pre-Series A led by Gravity Ventures", "AI plans production and material orders to cut mold-change losses, on top of a factory's existing ERP, MES and warehouse systems. Customers are auto-parts makers (unnamed); team size not disclosed."] }
+        ] },
+      { id: "3-5", zh: "Flexxbotics", en: "Flexxbotics",
+        kpis: { zh: [["600 萬美元","種子輪"],["波士頓","美國"],["機台＋機器人","接在一起"]], en: [["US$6M","Seed"],["Boston","US"],["Machines + robots","Connected"]] },
+        rec: [
+          { d: "2026-12-16", u: "https://finance.yahoo.com/technology/ai/articles/flexxbotics-announces-investment-round-led-140000417.html", s: "Yahoo Finance",
+            zh: ["種子輪 600 萬美元，Momenta 領投，讓不同廠牌的機台和機器人互通", "客戶有 Miba、Orizon Aerostructures、SITES Medical；新聞稿沒有寫累計募資和團隊人數，也沒有提到台灣。CNC 廠可以先列出自己的機台廠牌、控制器和量測點，談導入時用得到。"],
+            en: ["US$6M seed led by Momenta to connect machines and robots from different brands", "Customers include Miba, Orizon Aerostructures and SITES Medical. The release gives no total funding or team size and does not mention Taiwan. CNC shops can start by listing machine brands, controllers and inspection points."] }
         ] }
     ] },
     { id: "4", zh: "工廠怎麼接", en: "How to partner", subs: [
@@ -170,7 +184,7 @@ window.SITE = {
     ] }
   ],
   bottom: [
-    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
+    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-17 新增 Rapidflare、Flexxbotics：兩家都在 12/16 宣布種子輪", "2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 17, 2026: added Rapidflare and Flexxbotics, both with seed rounds announced Dec 16", "Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
     { zh: "常見問題", en: "FAQ", items: { zh: ["登記要錢嗎？不用。", "會公開我的工廠嗎？不會，只有你同意才會介紹給新創。", "大公司的新聞會收嗎？只收規模和台灣中小工廠接近、真的可能合作的新創。"], en: ["Is it free? Yes.", "Will my company be public? No, only shared with your consent.", "Do you cover big companies? No — only startups small enough to actually partner with Taiwan SMEs."] } },
     { zh: "資料來源與方法", en: "Sources & method", items: { zh: ["每筆紀錄附日期與原始報導連結。", "募資金額照公開報導，未公開就寫未公開，不估算。", "每天更新。"], en: ["Every record links to its original report.", "Funding figures as publicly reported; undisclosed means undisclosed.", "Updated daily."] } }
   ]
