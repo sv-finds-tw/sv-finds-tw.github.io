@@ -1,5 +1,5 @@
 window.SITE = {
-  updated: "2026-12-17",
+  updated: "2026-12-18",
   line: "https://line.me/R/oaMessage/%40119czdud/?",
   mail: "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20request",
   yt: { zh: "https://www.youtube.com/@svfindstw", en: "https://www.youtube.com/@svfindstaiwan" },
@@ -34,8 +34,8 @@ window.SITE = {
       en: { buy: "Turns defect images into yield insight", money: "US$8.5M", how: "Expanding into Taiwan" } }
   ],
   numbers: {
-    zh: [ { v: 17, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
-    en: [ { v: 17, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
+    zh: [ { v: 19, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
+    en: [ { v: 19, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
   },
   sections: [
     { id: "1", zh: "工廠影片換收入", en: "Factory video → income", subs: [
@@ -121,6 +121,13 @@ window.SITE = {
           { d: "2026-12-16", u: "https://www.prnewswire.com/news-releases/rapidflare-raises-5-7-million-to-build-the-product-intelligence-network-for-the-electronics-industry-302969045.html", s: "PR Newswire",
             zh: ["種子輪 570 萬美元，把電子零件規格書整理成 AI 答得對的資料", "總部在美國聖荷西，Mucker Capital 領投，客戶有 AMD、Amphenol、Qorvo；團隊人數未公開，沒有提到台灣。工廠可以先做一件事：把型錄從圖片改成文字規格表，買方的 AI 才查得到你。"],
             en: ["US$5.7M seed to turn electronics datasheets into answers AI can get right", "San Jose; led by Mucker Capital, with AMD, Amphenol and Qorvo as customers. Team size not disclosed; Taiwan not mentioned. A first step for factories: publish specs as text tables, not images, so a buyer's AI can find them."] }
+        ] },
+      { id: "2-6", zh: "Uptool", en: "Uptool",
+        kpis: { zh: [["600 萬美元","種子輪"],["2024","成立"],["約 1.5 分鐘","每個零件報價"]], en: [["US$6M","Seed"],["2024","Founded"],["~1.5 min","Quote per part"]] },
+        rec: [
+          { d: "2026-12-02", u: "https://www.webull.com/news/16024502337299456", s: "PR Newswire",
+            zh: ["美國小型加工廠的 AI 報價，五軸與車銑複合也能自動算", "總部在矽谷 San Mateo，種子輪 600 萬美元（Khosla、Eclipse、Bessemer、Kleiner Perkins），團隊人數未公開。客戶是美國本地加工廠，沒有提到台灣。它讓美國工廠報價變快，台灣工廠要在收到當天回，才不會落後。"],
+            en: ["AI quoting for small US machine shops, now including 5-axis and mill-turn", "Based in San Mateo; US$6M seed from Khosla, Eclipse, Bessemer and Kleiner Perkins; team size not disclosed. It serves US shops and does not mention Taiwan. Faster US quotes raise the bar for Taiwan shops to answer the same day."] }
         ] }
     ] },
     { id: "3", zh: "工廠數據與品質", en: "Factory data & quality", subs: [
@@ -158,6 +165,13 @@ window.SITE = {
           { d: "2026-12-16", u: "https://finance.yahoo.com/technology/ai/articles/flexxbotics-announces-investment-round-led-140000417.html", s: "Yahoo Finance",
             zh: ["種子輪 600 萬美元，Momenta 領投，讓不同廠牌的機台和機器人互通", "客戶有 Miba、Orizon Aerostructures、SITES Medical；新聞稿沒有寫累計募資和團隊人數，也沒有提到台灣。CNC 廠可以先列出自己的機台廠牌、控制器和量測點，談導入時用得到。"],
             en: ["US$6M seed led by Momenta to connect machines and robots from different brands", "Customers include Miba, Orizon Aerostructures and SITES Medical. The release gives no total funding or team size and does not mention Taiwan. CNC shops can start by listing machine brands, controllers and inspection points."] }
+        ] },
+      { id: "3-6", zh: "Nexus Additive", en: "Nexus Additive",
+        kpis: { zh: [["460 萬美元","種子輪"],["倫敦","英國"],["30–50%","檢驗占零件成本"]], en: [["US$4.6M","Seed"],["London","UK"],["30–50%","QA share of part cost"]] },
+        rec: [
+          { d: "2026-12-08", u: "https://www.businesswire.com/news/home/20261208973276/en/Nexus-Additive-Closes-$4.6-Million-to-Accelerate-Digital-Inspection-of-Metal-3D-Printing", s: "Business Wire",
+            zh: ["金屬 3D 列印時邊印邊抓瑕疵，種子輪 460 萬美元，Empirical Ventures 領投", "2024 年從倫敦帝國學院成立，正在和英國航太國防大廠試用（名稱未公開），預計 2027 年量產導入；團隊人數未公開，沒有提到台灣。它說安全關鍵零件的檢驗費最高占成本 30–50%。做金屬列印的工廠，可以先把每次列印的感測紀錄存下來。"],
+            en: ["Flags defects while metal parts are being 3D-printed; US$4.6M seed led by Empirical Ventures", "Spun out of Imperial College London in 2024; piloting with UK aerospace and defense primes (unnamed), aiming for production use in 2027. Team size not disclosed; no mention of Taiwan. It says QA can reach 30–50% of a safety-critical part's cost. Metal AM shops can start by keeping each build's sensor logs."] }
         ] }
     ] },
     { id: "4", zh: "工廠怎麼接", en: "How to partner", subs: [
@@ -184,7 +198,7 @@ window.SITE = {
     ] }
   ],
   bottom: [
-    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-17 新增 Rapidflare、Flexxbotics：兩家都在 12/16 宣布種子輪", "2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 17, 2026: added Rapidflare and Flexxbotics, both with seed rounds announced Dec 16", "Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
+    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-18 新增 Uptool：幫美國加工廠用 AI 幾分鐘報價；台灣工廠要多快回，看今天的文章", "2026-12-18 新增 Nexus Additive：金屬 3D 列印邊印邊抓瑕疵，種子輪 460 萬美元", "2026-12-17 新增 Rapidflare、Flexxbotics：兩家都在 12/16 宣布種子輪", "2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 18, 2026: added Uptool, AI quoting for US machine shops; see how fast Taiwan shops answer RFQs", "Dec 18, 2026: added Nexus Additive, in-process defect detection for metal 3D printing (US$4.6M seed)", "Dec 17, 2026: added Rapidflare and Flexxbotics, both with seed rounds announced Dec 16", "Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
     { zh: "常見問題", en: "FAQ", items: { zh: ["登記要錢嗎？不用。", "會公開我的工廠嗎？不會，只有你同意才會介紹給新創。", "大公司的新聞會收嗎？只收規模和台灣中小工廠接近、真的可能合作的新創。"], en: ["Is it free? Yes.", "Will my company be public? No, only shared with your consent.", "Do you cover big companies? No — only startups small enough to actually partner with Taiwan SMEs."] } },
     { zh: "資料來源與方法", en: "Sources & method", items: { zh: ["每筆紀錄附日期與原始報導連結。", "募資金額照公開報導，未公開就寫未公開，不估算。", "每天更新。"], en: ["Every record links to its original report.", "Funding figures as publicly reported; undisclosed means undisclosed.", "Updated daily."] } }
   ]

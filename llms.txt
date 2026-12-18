@@ -11,3 +11,5 @@
 - [How much do factories earn licensing video to AI labs?](https://sv-finds-tw.github.io/a/en-factory-video-licensing-income.html)
 - [線束打樣要多久、多少錢？](https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html)：美國新創 Loombotic 公開報價，6 芯線束 1 條 50.74 美元、100 條時一條 23.74 美元，最急件 3–6 個工作天；它不做的線與台灣線束廠怎麼接。
 - [How much does a custom wire harness cost, and how fast?](https://sv-finds-tw.github.io/a/en-custom-wire-harness-cost-lead-time.html)
+- [美國客戶寄來詢價，要多快回才不會丟單？](https://sv-finds-tw.github.io/a/us-rfq-quote-response-time.html)：美國上班時間寄來的詢價，台灣工廠收到當天 17:00 前回，美國是當地凌晨 1–5 點寄達、買家一上班就看到（本站換算）；第一封回信怎麼寫。
+- [How fast will a Taiwan factory quote your RFQ?](https://sv-finds-tw.github.io/a/en-us-rfq-quote-response-time.html)
