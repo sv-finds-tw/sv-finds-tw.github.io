@@ -30,14 +30,15 @@
  },
  "line": "@119czdud（賦展 LINE，工廠登記）",
  "mail": "bin@flowchaintech.com（英文頁新創詢問）",
- "startups_tracked": 17,
+ "startups_tracked": 19,
  "topics_done": [
   "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
   "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）",
-  "線束打樣多久多少錢：Loombotic 公開報價、它不做的 3 種線（中英文章；Shorts A 價格版、B 不做的線版）"
+  "線束打樣多久多少錢：Loombotic 公開報價、它不做的 3 種線（中英文章；Shorts A 價格版、B 不做的線版）",
+  "美國詢價要多快回：台灣下班前回、美國上班前到（Uptool；中英文章）"
  ],
  "topics_plan": [
-  "照線束 A 的做法：換一種零件問「打樣多少錢、多久」（CNC 或鈑金，要先找到公開報價）",
+  "CNC／鈑金打樣多少錢、多久（要先找到公開報價）",
   "Allus AI 工廠影片抓瑕疵、按廠收月費",
   "Bloom 幫無人機機器人公司找零件廠",
   "Forgepoint 工廠 AI 報價",
@@ -199,7 +200,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-17（曝光 0、點擊 0，Search Console 仍無資料）"
+   "read_at": "2026-12-18（曝光 0、點擊 0；未編入索引，已要求建立索引）"
   },
   {
    "d": "2026-12-16",
@@ -215,7 +216,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-17（曝光 0、點擊 0，Search Console 仍無資料）"
+   "read_at": "2026-12-18（曝光 0、點擊 0；未編入索引，已要求建立索引）"
   },
   {
    "d": "2026-12-17",
@@ -230,7 +231,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "今天剛上線"
+   "read_at": "2026-12-18（曝光 0、點擊 0；Search Console 資料到 12/16）"
   },
   {
    "d": "2026-12-17",
@@ -246,7 +247,103 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "今天剛上線"
+   "read_at": "2026-12-18（曝光 0、點擊 0；Search Console 資料到 12/16）"
+  },
+  {
+   "d": "2026-12-18",
+   "lang": "zh",
+   "url": "https://sv-finds-tw.github.io/a/us-rfq-quote-response-time.html",
+   "title": "美國客戶寄來詢價，要多快回才不會丟單？",
+   "keyword": "美國 詢價 多久 回 報價",
+   "shorts": [],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "今天剛上線",
+   "debate": {
+    "d": "2026-12-18",
+    "ais": [
+     "ChatGPT",
+     "Gemini"
+    ],
+    "missing": "Grok（x.com/i/grok 顯示 Free tier limit reached）",
+    "rounds": 3,
+    "idea": "台灣下班前回、美國上班前到：美國上班時間寄的詢價，台灣收到當天 17:00 前回，美國當地凌晨 1–5 點寄達（8–20 小時）；第一封回信分兩軌，一次列完缺件",
+    "killed": [
+     {
+      "idea": "24 小時內先做可報價性判定（ChatGPT）",
+      "why": "本質仍是快速確認，不夠原創；併入做法"
+     },
+     {
+      "idea": "可鎖交期＋DFM 風險雙軌報價（Gemini）",
+      "why": "交期要看產能與材料，承諾過頭；DFM 部分併入做法"
+     }
+    ],
+    "score": {
+     "ChatGPT": {
+      "原創": 8,
+      "可查證": 7,
+      "有人搜": 8,
+      "能追蹤": 9
+     },
+     "Gemini": {
+      "原創": 6,
+      "可查證": 7,
+      "有人搜": 8,
+      "能追蹤": 6
+     }
+    },
+    "claude_check": "時差用程式算過（美西冬 16／夏 15、美東冬 13／夏 12 小時）；Gemini 說「週五詢價會到週一晚間」「常超過 24 小時」經計算不成立，未採用；採用 ChatGPT 建議：不說「任何時區」、改說可能錯過下一個上班日的第一輪比價、註明 67% 是 2020 年調查"
+   }
+  },
+  {
+   "d": "2026-12-18",
+   "lang": "en",
+   "url": "https://sv-finds-tw.github.io/a/en-us-rfq-quote-response-time.html",
+   "title": "How fast will a Taiwan factory quote your RFQ?",
+   "keyword": "Taiwan factory RFQ quote time",
+   "shorts": [],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "今天剛上線",
+   "debate": {
+    "d": "2026-12-18",
+    "ais": [
+     "ChatGPT",
+     "Gemini"
+    ],
+    "missing": "Grok（x.com/i/grok 顯示 Free tier limit reached）",
+    "rounds": 3,
+    "idea": "台灣下班前回、美國上班前到：美國上班時間寄的詢價，台灣收到當天 17:00 前回，美國當地凌晨 1–5 點寄達（8–20 小時）；第一封回信分兩軌，一次列完缺件",
+    "killed": [
+     {
+      "idea": "24 小時內先做可報價性判定（ChatGPT）",
+      "why": "本質仍是快速確認，不夠原創；併入做法"
+     },
+     {
+      "idea": "可鎖交期＋DFM 風險雙軌報價（Gemini）",
+      "why": "交期要看產能與材料，承諾過頭；DFM 部分併入做法"
+     }
+    ],
+    "score": {
+     "ChatGPT": {
+      "原創": 8,
+      "可查證": 7,
+      "有人搜": 8,
+      "能追蹤": 9
+     },
+     "Gemini": {
+      "原創": 6,
+      "可查證": 7,
+      "有人搜": 8,
+      "能追蹤": 6
+     }
+    },
+    "claude_check": "時差用程式算過（美西冬 16／夏 15、美東冬 13／夏 12 小時）；Gemini 說「週五詢價會到週一晚間」「常超過 24 小時」經計算不成立，未採用；採用 ChatGPT 建議：不說「任何時區」、改說可能錯過下一個上班日的第一輪比價、註明 67% 是 2020 年調查"
+   }
   }
  ],
  "music_used": [
@@ -306,10 +403,7 @@
   }
  ],
  "music_missing": 0,
- "queue": [
-  "待上傳：中文線束 B（bash ../ops/make_short.sh zhB short_harness.html；標題「美國線束新創不做這 3 種線，台灣工廠可以接」，說明第一行放線束文章網址；要加音樂，備用歌 Event Departure）。12/17 13:27 試傳顯示「已達每日上傳數量上限」，沒有留下影片或草稿；22:00 那趟再試",
-  "Hermai 中英 B 版：舊文字在 git 紀錄 3671ef1 的 brand/short.html，有上傳額度時再補"
- ],
+ "queue": [],
  "metrics": [
   {
    "d": "2026-12-16",
@@ -347,7 +441,7 @@
     "svfindstw": 2,
     "svfindstw-en": 8
    },
-   "site_note": "13:33 讀，當天還沒過完",
+   "site_note": "13:33 讀，當天還沒過完；全日數字 12/18 12:05 讀：中文 3、英文 9",
    "subs": {
     "zh": 1,
     "en": 1
@@ -367,15 +461,52 @@
     "sitemap": "無法擷取（12/16 送出；12/19 仍如此就重送）"
    },
    "line": "看不到",
-   "email_inquiry": 0
+   "email_inquiry": 0,
+   "site_final": {
+    "svfindstw": 3,
+    "svfindstw-en": 9
+   }
+  },
+  {
+   "d": "2026-12-18",
+   "read_at": "12:05",
+   "site": {
+    "svfindstw": "今天還沒有造訪紀錄（12:05 讀）",
+    "svfindstw-en": "同左"
+   },
+   "site_prev_day": {
+    "svfindstw": 3,
+    "svfindstw-en": 9
+   },
+   "yt": "停更（不讀）",
+   "gsc": {
+    "impr": 1,
+    "clicks": 0,
+    "pos": 10,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0
+     }
+    },
+    "asof": "資料到 2026-12-16",
+    "sitemap": "無法擷取（12/16 送出；12/19 仍如此就重送）",
+    "index_request": [
+     "a/factory-video-licensing-income.html",
+     "a/en-factory-video-licensing-income.html"
+    ],
+    "index_status": "兩篇 12/16 文章都是「網址不在 Google 服務中」，12/18 已要求建立索引"
+   },
+   "line": "看不到",
+   "email_inquiry": "未查"
   }
  ],
  "gate": {
   "passed": false,
   "site_days_over_1000": 0,
-  "yt_days_over_1000": 0,
-  "best_single_video": 159,
-  "target": "各 ≥1,000 連續 7 天，或單片 ≥10,000"
+  "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
+  "best_site_day": 27,
+  "note": "2026-12-18 起只看網站"
  },
  "run": [
   {
@@ -395,6 +526,12 @@
    "t": "12:00",
    "ok": false,
    "why": "只缺中文線束 B 版：中文頻道當天已發 2 支新片，第 3 支被「已達每日上傳數量上限」擋住。其餘都完成：中英文章、中文 2 支、英文 4 支，6 支都已加音樂並重開編輯器確認"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "12:00",
+   "ok": true,
+   "why": "中英新文章上線（美國詢價要多快回）；YT 停更不算"
   }
  ],
  "log": [
@@ -428,6 +565,14 @@
    "stuck": "中文頻道每日上傳上限（今天傳 2 支就滿）；切換頻道要用真的滑鼠點，頁面程式點常常沒切成",
    "next": "22:00 補中文線束 B；12/18 比線束 A 和 B；12/19 看文章與 sitemap 是否被收錄，沒有就要求建立索引、重送",
    "fix": "旁觀建議採用：英文第一段加「把規格寄來，我們幫忙找台灣工廠」；影片開頭試「對手不做什麼」（改前中文每支約 11 次、英文 97 次）。不收：Aktoria（約 50 人）、assemblean（35 人且 A 輪 1,750 萬歐元，德國，對標為主）。加音樂可以不用篩選：歌曲列的授權標示寫「YouTube 音樂庫授權」就不需註明出處。早期訊號：英文線束 A（問價錢＋價格長條）約 75 分鐘 159 次，超過昨天那支 24 小時的 97 次；下一題優先做「多少錢、多久」這種問句"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "12:00",
+   "done": "YT 停更後第一趟：清掉 queue 的影片項目；量造訪與 Search Console；12/16 兩篇要求建立索引；新增 Uptool、Nexus Additive（19 家）；ChatGPT＋Gemini 辯論 3 輪後寫中英文章；首頁頁尾加最新文章連結（改前 12/17 造訪中文 3、英文 9）",
+   "stuck": "Grok 免費額度用完（Free tier limit reached），辯論只有兩家；sitemap 仍「無法擷取」",
+   "next": "12/19 看 sitemap，仍無法擷取就重送；12/19 比首頁頁尾改動前後造訪；12/20 線束兩篇滿 3 天，0 曝光就要求建立索引",
+   "fix": "旁觀建議採用：中文第一步加「指定一個人每天 14:00 看美國信、17:00 前回完」；英文第一段講清楚隔天早上拿到的是價格或缺件清單。不收：Persim Labs、Reflection Robotics（種子輪 1,200 萬美元，超過累計 1,000 萬）"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
