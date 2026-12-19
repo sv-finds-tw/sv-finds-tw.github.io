@@ -13,3 +13,5 @@
 - [How much does a custom wire harness cost, and how fast?](https://sv-finds-tw.github.io/a/en-custom-wire-harness-cost-lead-time.html)
 - [美國客戶寄來詢價，要多快回才不會丟單？](https://sv-finds-tw.github.io/a/us-rfq-quote-response-time.html)：美國上班時間寄來的詢價，台灣工廠收到當天 17:00 前回，美國是當地凌晨 1–5 點寄達、買家一上班就看到（本站換算）；第一封回信怎麼寫。
 - [How fast will a Taiwan factory quote your RFQ?](https://sv-finds-tw.github.io/a/en-us-rfq-quote-response-time.html)
+- [美國新創自己蓋管路工廠，台灣彎管廠還能接什麼單？](https://sv-finds-tw.github.io/a/fluid-line-tube-assembly-inspection.html)：美國新創 Autofac 種子前輪 450 萬美元，要在華盛頓州 Kent 自動化做金屬油管、冷卻管，說檢驗占一半以上工時、2027 年開工；台灣彎管廠出貨附每條管的壓力、洩漏與清潔度紀錄。
+- [Where can a hardware startup get metal fluid lines made?](https://sv-finds-tw.github.io/a/en-fluid-line-tube-assembly-inspection.html)

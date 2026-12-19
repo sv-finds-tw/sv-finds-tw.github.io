@@ -1,5 +1,5 @@
 window.SITE = {
-  updated: "2026-12-18",
+  updated: "2026-12-19",
   line: "https://line.me/R/oaMessage/%40119czdud/?",
   mail: "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20request",
   yt: { zh: "https://www.youtube.com/@svfindstw", en: "https://www.youtube.com/@svfindstaiwan" },
@@ -31,11 +31,14 @@ window.SITE = {
       en: { buy: "AI quoting and sales for factories", money: "US$9.8M seed", how: "Helps factories answer RFQs faster" } },
     { id: "sixsense", name: "SixSense", sec: "3-1", x: 28, y: 72, needs: ["elec"],
       zh: { buy: "把產線缺陷影像變成良率洞察", money: "850 萬美元", how: "正在拓展台灣市場" },
-      en: { buy: "Turns defect images into yield insight", money: "US$8.5M", how: "Expanding into Taiwan" } }
+      en: { buy: "Turns defect images into yield insight", money: "US$8.5M", how: "Expanding into Taiwan" } },
+    { id: "autofac", name: "Autofac", sec: "3-7", x: 16, y: 84, needs: ["metal"],
+      zh: { buy: "自動化做金屬油管、冷卻管，檢驗是瓶頸", money: "種子前輪 450 萬美元", how: "2027 年開工；台灣彎管廠出貨附檢驗紀錄" },
+      en: { buy: "Automates metal fuel and coolant lines; inspection is the bottleneck", money: "US$4.5M pre-seed", how: "Starts 2027; Taiwan tube shops can ship with test records" } }
   ],
   numbers: {
-    zh: [ { v: 19, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
-    en: [ { v: 19, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
+    zh: [ { v: 20, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
+    en: [ { v: 20, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
   },
   sections: [
     { id: "1", zh: "工廠影片換收入", en: "Factory video → income", subs: [
@@ -172,6 +175,13 @@ window.SITE = {
           { d: "2026-12-08", u: "https://www.businesswire.com/news/home/20261208973276/en/Nexus-Additive-Closes-$4.6-Million-to-Accelerate-Digital-Inspection-of-Metal-3D-Printing", s: "Business Wire",
             zh: ["金屬 3D 列印時邊印邊抓瑕疵，種子輪 460 萬美元，Empirical Ventures 領投", "2024 年從倫敦帝國學院成立，正在和英國航太國防大廠試用（名稱未公開），預計 2027 年量產導入；團隊人數未公開，沒有提到台灣。它說安全關鍵零件的檢驗費最高占成本 30–50%。做金屬列印的工廠，可以先把每次列印的感測紀錄存下來。"],
             en: ["Flags defects while metal parts are being 3D-printed; US$4.6M seed led by Empirical Ventures", "Spun out of Imperial College London in 2024; piloting with UK aerospace and defense primes (unnamed), aiming for production use in 2027. Team size not disclosed; no mention of Taiwan. It says QA can reach 30–50% of a safety-critical part's cost. Metal AM shops can start by keeping each build's sensor logs."] }
+        ] },
+      { id: "3-7", zh: "Autofac", en: "Autofac",
+        kpis: { zh: [["450 萬美元","種子前輪"],["3 人","團隊"],["一半以上","檢驗占生產時間"]], en: [["US$4.5M","Pre-seed"],["3","Team"],["50%+","Cycle spent on inspection"]] },
+        rec: [
+          { d: "2026-12-17", u: "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/", s: "GeekWire",
+            zh: ["自動化生產金屬油管、冷卻管、氣體管，種子前輪 450 萬美元，Root Ventures 領投", "總部在美國華盛頓州 Kent，2026 年夏天成立、3 人，執行長曾是 SpaceX 焊工。說檢驗占管路生產一半以上時間、交期可縮短 60%，2027 年開工；客戶未公開，沒有提到台灣。台灣彎管廠可以先做一件事：每條管附上壓力、洩漏與清潔度紀錄。"],
+            en: ["Automated production of metal fuel, coolant and gas lines; US$4.5M pre-seed led by Root Ventures", "Kent, Washington; founded summer 2026, three people, CEO a former SpaceX welder. Says inspection is over half the cycle and lead times can drop 60%; production starts 2027. No named customers; no mention of Taiwan. Taiwan tube shops can start shipping per-line pressure, leak and cleanliness records."] }
         ] }
     ] },
     { id: "4", zh: "工廠怎麼接", en: "How to partner", subs: [
@@ -198,7 +208,7 @@ window.SITE = {
     ] }
   ],
   bottom: [
-    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-18 新增 Uptool：幫美國加工廠用 AI 幾分鐘報價；台灣工廠要多快回，看今天的文章", "2026-12-18 新增 Nexus Additive：金屬 3D 列印邊印邊抓瑕疵，種子輪 460 萬美元", "2026-12-17 新增 Rapidflare、Flexxbotics：兩家都在 12/16 宣布種子輪", "2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 18, 2026: added Uptool, AI quoting for US machine shops; see how fast Taiwan shops answer RFQs", "Dec 18, 2026: added Nexus Additive, in-process defect detection for metal 3D printing (US$4.6M seed)", "Dec 17, 2026: added Rapidflare and Flexxbotics, both with seed rounds announced Dec 16", "Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
+    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-19 新增 Autofac：美國管路新創，說檢驗占一半以上工時；台灣彎管廠怎麼接，看今天的文章", "2026-12-18 新增 Uptool：幫美國加工廠用 AI 幾分鐘報價；台灣工廠要多快回，看今天的文章", "2026-12-18 新增 Nexus Additive：金屬 3D 列印邊印邊抓瑕疵，種子輪 460 萬美元", "2026-12-17 新增 Rapidflare、Flexxbotics：兩家都在 12/16 宣布種子輪", "2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 19, 2026: added Autofac, a US fluid-line startup that says inspection is over half the work; see where to get fluid lines made", "Dec 18, 2026: added Uptool, AI quoting for US machine shops; see how fast Taiwan shops answer RFQs", "Dec 18, 2026: added Nexus Additive, in-process defect detection for metal 3D printing (US$4.6M seed)", "Dec 17, 2026: added Rapidflare and Flexxbotics, both with seed rounds announced Dec 16", "Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
     { zh: "常見問題", en: "FAQ", items: { zh: ["登記要錢嗎？不用。", "會公開我的工廠嗎？不會，只有你同意才會介紹給新創。", "大公司的新聞會收嗎？只收規模和台灣中小工廠接近、真的可能合作的新創。"], en: ["Is it free? Yes.", "Will my company be public? No, only shared with your consent.", "Do you cover big companies? No — only startups small enough to actually partner with Taiwan SMEs."] } },
     { zh: "資料來源與方法", en: "Sources & method", items: { zh: ["每筆紀錄附日期與原始報導連結。", "募資金額照公開報導，未公開就寫未公開，不估算。", "每天更新。"], en: ["Every record links to its original report.", "Funding figures as publicly reported; undisclosed means undisclosed.", "Updated daily."] } }
   ]
