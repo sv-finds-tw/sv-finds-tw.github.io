@@ -30,13 +30,14 @@
  },
  "line": "@119czdud（賦展 LINE，工廠登記）",
  "mail": "bin@flowchaintech.com（英文頁新創詢問）",
- "startups_tracked": 20,
+ "startups_tracked": 21,
  "topics_done": [
   "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
   "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）",
   "線束打樣多久多少錢：Loombotic 公開報價、它不做的 3 種線（中英文章；Shorts A 價格版、B 不做的線版）",
   "美國詢價要多快回：台灣下班前回、美國上班前到（Uptool；中英文章）",
-  "Autofac 管路新創：檢驗占一半以上工時，台灣彎管廠出貨附檢驗紀錄（中英文章）"
+  "Autofac 管路新創：檢驗占一半以上工時，台灣彎管廠出貨附檢驗紀錄（中英文章）",
+  "怎麼讓買方的 AI 找得到你的工廠：規格寫成網頁文字表格、每月自己問 AI 10 題（Rapidflare Rapidbench 17%／48%／約 92%；中英文章）"
  ],
  "topics_plan": [
   "CNC／鈑金打樣多少錢、多久（要先找到公開報價）",
@@ -47,8 +48,8 @@
   "SixSense 良率 AI 進台灣",
   "NCredible 食品廠生管 AI",
   "Atmospheric AI 買方算應有成本",
-  "Rapidflare：型錄要讓買方的 AI 查得到",
-  "Flexxbotics：CNC 機台和機器人怎麼接在一起"
+  "Flexxbotics：CNC 機台和機器人怎麼接在一起",
+  "OAASIS：歐洲消費品牌用 AI 排採購，台灣食品／包材廠報價要寫清楚最小訂購量與保存期限"
  ],
  "shorts": [
   {
@@ -201,7 +202,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）"
+   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）"
   },
   {
    "d": "2026-12-16",
@@ -217,7 +218,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）"
+   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）"
   },
   {
    "d": "2026-12-17",
@@ -232,7 +233,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）"
+   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）"
   },
   {
    "d": "2026-12-17",
@@ -248,7 +249,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）"
+   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）"
   },
   {
    "d": "2026-12-18",
@@ -261,7 +262,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）",
+   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）",
    "debate": {
     "d": "2026-12-18",
     "ais": [
@@ -309,7 +310,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）",
+   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）",
    "debate": {
     "d": "2026-12-18",
     "ais": [
@@ -357,7 +358,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "今天剛上線",
+   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）",
    "debate": {
     "d": "2026-12-19",
     "ais": [],
@@ -394,7 +395,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "今天剛上線",
+   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）",
    "debate": {
     "d": "2026-12-19",
     "ais": [],
@@ -418,6 +419,80 @@
      "有人搜": "中文標題偏新聞，英文用 where can … get fluid lines made 問句",
      "能追蹤": "Autofac 2027 開工、認證、第一個具名客戶"
     }
+   }
+  },
+  {
+   "d": "2026-12-20",
+   "lang": "zh",
+   "url": "https://sv-finds-tw.github.io/a/ai-sourcing-find-factory-specs.html",
+   "title": "買方用 AI 找供應商，怎麼讓 AI 找得到你的工廠？",
+   "keyword": "AI 找供應商 工廠 規格",
+   "shorts": [],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "2026-12-20（新發布）",
+   "debate": {
+    "d": "2026-12-20",
+    "ais": [
+     "ChatGPT"
+    ],
+    "rounds": 1,
+    "status": "未辯論（只有 ChatGPT 1 家 1 輪；Gemini、Grok 未試——12/19 被自動模式擋下，22:00 補跑時間有限）",
+    "idea": "規格寫成網頁文字表格，每月用同一組 10 題問 AI、記下答對幾題",
+    "killed": [
+     {
+      "idea": "做機器可讀規格履歷（JSON／MCP）（ChatGPT）",
+      "why": "中小工廠做不來；簡化成文字表格＋每月自測併入"
+     }
+    ],
+    "score": {
+     "Claude自審": {
+      "原創": 7,
+      "可查證": 8,
+      "有人搜": 7,
+      "能追蹤": 8
+     }
+    },
+    "claude_check": "Rapidbench 116 題、2,130 項產品、17%／48%／約 92% 已在 Fireworks AI 基準頁查證；新聞稿寫「超過 90%」；ChatGPT 指出的弱點（題目是 NVIDIA 實體 AI 電子產品、不能直接套到 CNC）已寫進文章"
+   }
+  },
+  {
+   "d": "2026-12-20",
+   "lang": "en",
+   "url": "https://sv-finds-tw.github.io/a/en-ai-sourcing-find-factory-specs.html",
+   "title": "Can AI find the right Taiwan factory for your part?",
+   "keyword": "AI sourcing Taiwan factory specs",
+   "shorts": [],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "2026-12-20（新發布）",
+   "debate": {
+    "d": "2026-12-20",
+    "ais": [
+     "ChatGPT"
+    ],
+    "rounds": 1,
+    "status": "未辯論（只有 ChatGPT 1 家 1 輪；Gemini、Grok 未試——12/19 被自動模式擋下，22:00 補跑時間有限）",
+    "idea": "規格寫成網頁文字表格，每月用同一組 10 題問 AI、記下答對幾題",
+    "killed": [
+     {
+      "idea": "做機器可讀規格履歷（JSON／MCP）（ChatGPT）",
+      "why": "中小工廠做不來；簡化成文字表格＋每月自測併入"
+     }
+    ],
+    "score": {
+     "Claude自審": {
+      "原創": 7,
+      "可查證": 8,
+      "有人搜": 7,
+      "能追蹤": 8
+     }
+    },
+    "claude_check": "Rapidbench 116 題、2,130 項產品、17%／48%／約 92% 已在 Fireworks AI 基準頁查證；新聞稿寫「超過 90%」；ChatGPT 指出的弱點（題目是 NVIDIA 實體 AI 電子產品、不能直接套到 CNC）已寫進文章"
    }
   }
  ],
@@ -478,13 +553,7 @@
   }
  ],
  "music_missing": 0,
- "queue": [
-  {
-   "what": "Search Console 要求建立索引：a/custom-wire-harness-cost-lead-time.html、a/en-custom-wire-harness-cost-lead-time.html",
-   "why": "12/19 顯示超過每日配額",
-   "when": "12/19 22:00 或 12/20"
-  }
- ],
+ "queue": [],
  "metrics": [
   {
    "d": "2026-12-16",
@@ -614,6 +683,39 @@
    },
    "line": "看不到",
    "email_inquiry": 0
+  },
+  {
+   "d": "2026-12-20",
+   "read_at": "07:05",
+   "site": {
+    "svfindstw": "今天還沒有造訪紀錄（07:05 讀）",
+    "svfindstw-en": "同左"
+   },
+   "site_prev_day": {
+    "svfindstw": 3,
+    "svfindstw-en": 0
+   },
+   "yt": "停更（不讀）",
+   "gsc": {
+    "impr": 1,
+    "clicks": 0,
+    "pos": 10,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0
+     }
+    },
+    "asof": "資料到 2026-12-17（沒有更新）",
+    "sitemap": "無法擷取（12/19 重送，才 1 天）",
+    "index_request": [
+     "a/custom-wire-harness-cost-lead-time.html",
+     "a/en-custom-wire-harness-cost-lead-time.html"
+    ],
+    "index_status": "線束兩篇「網址不在 Google 服務中」，12/20 已要求建立索引（成功）"
+   },
+   "line": "未檢查（chat.line.biz 要重新登入）",
+   "email_inquiry": 0
   }
  ],
  "gate": {
@@ -622,7 +724,7 @@
   "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
   "best_site_day": 27,
   "note": "2026-12-18 起只看網站",
-  "last_check": "2026-12-19"
+  "last_check": "2026-12-20"
  },
  "run": [
   {
@@ -654,6 +756,12 @@
    "t": "12:00（09:07 啟動）",
    "ok": true,
    "why": "中英新文章上線（Autofac 管路）；YT 停更不算。未辯論：自動模式擋下 Gemini、Grok"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "22:00 那趟（12/20 07:02 才啟動）",
+   "ok": true,
+   "why": "中英新文章上線（怎麼讓買方的 AI 找得到你的工廠）；YT 停更不算。未完整辯論：只有 ChatGPT"
   }
  ],
  "log": [
@@ -703,6 +811,14 @@
    "stuck": "要求建立索引顯示超過配額；Gemini、Grok 被自動模式擋下，未辯論",
    "next": "12/20 比首頁按鈕改動前後造訪；12/20 補送線束兩篇索引；12/22 本篇滿 3 天看曝光；12/23 12/16 兩篇滿 7 天，若仍 0 曝光換主題方向",
    "fix": "旁觀建議採用：英文第一段結尾改成寫明要寄材質、外徑、數量、測試壓力。不採用：車縫廠看不懂彎管文（文章本來就分類別，首頁已有工廠類別選擇）。12/18 首頁頁尾加最新文章連結後，造訪中文 3→2、英文 9→2，沒有幫助。不收：Vertical（種子輪 1,500 萬美元超過累計 1,000 萬）、Minoic（礦場與採石，和台灣中小工廠距離遠）"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "07:02",
+   "done": "量造訪（12/19 中文 3、英文 0）與 Search Console（資料仍到 12/17）；線束兩篇要求建立索引成功；新增 OAASIS（21 家）；中英文章《買方用 AI 找供應商，怎麼讓 AI 找得到你的工廠？》；英文首頁主按鈕改「Get a Taiwan factory shortlist」（改前 12/19 英文造訪 0）",
+   "stuck": "LINE 官方帳號後台要重新登入，聊天室未檢查；只有 ChatGPT 辯論；ChatGPT 輸入框殘留別的排程草稿，第一次送出混了兩題，已開新對話重問",
+   "next": "12/21 比英文按鈕改動前後造訪與 Email；12/21 比中文按鈕（12/19 改）前後：12/18 中文 2→12/19 3；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/22 管路兩篇滿 3 天看曝光",
+   "fix": "旁觀建議採用：中文第一段減少數字（拿掉 48%）；英文第一段寫明要工廠一頁規格（材質、公差、MOQ、交期）；英文文末按鈕改「Request a factory shortlist」。不採用：中文標題改成車縫用語（文章對象含 CNC、扣件、電子，標題保留搜尋問句）。不收：KRISTIN COMPANY（B 輪，鞋業 AI，12/18）、Aktoria Robotics（12/15 宣布超過 72 小時，報導沒提工廠）、Grip（廢棄物分揀，和工廠距離遠）、Copley（B2B 行銷）、Kara（晶片散熱材料）"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
