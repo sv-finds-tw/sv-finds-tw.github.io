@@ -15,3 +15,5 @@
 - [How fast will a Taiwan factory quote your RFQ?](https://sv-finds-tw.github.io/a/en-us-rfq-quote-response-time.html)
 - [美國新創自己蓋管路工廠，台灣彎管廠還能接什麼單？](https://sv-finds-tw.github.io/a/fluid-line-tube-assembly-inspection.html)：美國新創 Autofac 種子前輪 450 萬美元，要在華盛頓州 Kent 自動化做金屬油管、冷卻管，說檢驗占一半以上工時、2027 年開工；台灣彎管廠出貨附每條管的壓力、洩漏與清潔度紀錄。
 - [Where can a hardware startup get metal fluid lines made?](https://sv-finds-tw.github.io/a/en-fluid-line-tube-assembly-inspection.html)
+- [買方用 AI 找供應商，怎麼讓 AI 找得到你的工廠？](https://sv-finds-tw.github.io/a/ai-sourcing-find-factory-specs.html)：Rapidflare 用 116 題選型題測主流 AI，單靠模型約 17% 答對、加網路搜尋約 48%、接上整理好的規格資料約 92%；工廠把規格寫成網頁文字表格、每月自己問 AI 10 題。
+- [Can AI find the right Taiwan factory for your part?](https://sv-finds-tw.github.io/a/en-ai-sourcing-find-factory-specs.html)
