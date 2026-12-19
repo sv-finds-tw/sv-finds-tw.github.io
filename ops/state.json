@@ -30,12 +30,13 @@
  },
  "line": "@119czdud（賦展 LINE，工廠登記）",
  "mail": "bin@flowchaintech.com（英文頁新創詢問）",
- "startups_tracked": 19,
+ "startups_tracked": 20,
  "topics_done": [
   "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
   "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）",
   "線束打樣多久多少錢：Loombotic 公開報價、它不做的 3 種線（中英文章；Shorts A 價格版、B 不做的線版）",
-  "美國詢價要多快回：台灣下班前回、美國上班前到（Uptool；中英文章）"
+  "美國詢價要多快回：台灣下班前回、美國上班前到（Uptool；中英文章）",
+  "Autofac 管路新創：檢驗占一半以上工時，台灣彎管廠出貨附檢驗紀錄（中英文章）"
  ],
  "topics_plan": [
   "CNC／鈑金打樣多少錢、多久（要先找到公開報價）",
@@ -200,7 +201,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-18（曝光 0、點擊 0；未編入索引，已要求建立索引）"
+   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）"
   },
   {
    "d": "2026-12-16",
@@ -216,7 +217,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-18（曝光 0、點擊 0；未編入索引，已要求建立索引）"
+   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）"
   },
   {
    "d": "2026-12-17",
@@ -231,7 +232,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-18（曝光 0、點擊 0；Search Console 資料到 12/16）"
+   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）"
   },
   {
    "d": "2026-12-17",
@@ -247,7 +248,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-18（曝光 0、點擊 0；Search Console 資料到 12/16）"
+   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）"
   },
   {
    "d": "2026-12-18",
@@ -260,7 +261,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "今天剛上線",
+   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）",
    "debate": {
     "d": "2026-12-18",
     "ais": [
@@ -308,7 +309,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "今天剛上線",
+   "read_at": "2026-12-19（Search Console 資料到 12/17，本篇 0 曝光）",
    "debate": {
     "d": "2026-12-18",
     "ais": [
@@ -343,6 +344,80 @@
      }
     },
     "claude_check": "時差用程式算過（美西冬 16／夏 15、美東冬 13／夏 12 小時）；Gemini 說「週五詢價會到週一晚間」「常超過 24 小時」經計算不成立，未採用；採用 ChatGPT 建議：不說「任何時區」、改說可能錯過下一個上班日的第一輪比價、註明 67% 是 2020 年調查"
+   }
+  },
+  {
+   "d": "2026-12-19",
+   "lang": "zh",
+   "url": "https://sv-finds-tw.github.io/a/fluid-line-tube-assembly-inspection.html",
+   "title": "美國新創自己蓋管路工廠，台灣彎管廠還能接什麼單？",
+   "keyword": "彎管 管路 美國 訂單 檢驗",
+   "shorts": [],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "今天剛上線",
+   "debate": {
+    "d": "2026-12-19",
+    "ais": [],
+    "rounds": 0,
+    "status": "未辯論",
+    "why": "自動模式擋下開啟 Gemini 與 x.com/i/grok（判定為未經核准的對外溝通），只剩 ChatGPT 一家，照第二十一節第 7 點由 Claude 照四條件自審",
+    "idea": "台灣彎管廠出貨附每條管的壓力、洩漏、清潔度紀錄＝賣美國客戶最缺的檢驗那一半",
+    "killed": [
+     {
+      "idea": "把 Autofac 當成台灣工廠的潛在客戶",
+      "why": "報導與新聞稿都沒提海外供應商，它是在美國自建工廠，較可能是競爭者"
+     },
+     {
+      "idea": "資料中心液冷管專題",
+      "why": "找不到台灣端可查證的數字，暫不寫"
+     }
+    ],
+    "self_check": {
+     "原創": "搜尋未見以『檢驗占一半工時→出貨附檢驗紀錄』切入的中文文章",
+     "可查證": "數字都來自 GeekWire、新聞稿、Axios、Nexus Additive；60% 與檢驗占比標明為公司說法",
+     "有人搜": "中文標題偏新聞，英文用 where can … get fluid lines made 問句",
+     "能追蹤": "Autofac 2027 開工、認證、第一個具名客戶"
+    }
+   }
+  },
+  {
+   "d": "2026-12-19",
+   "lang": "en",
+   "url": "https://sv-finds-tw.github.io/a/en-fluid-line-tube-assembly-inspection.html",
+   "title": "Where can a hardware startup get metal fluid lines made?",
+   "keyword": "fluid line tube assembly manufacturer",
+   "shorts": [],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "今天剛上線",
+   "debate": {
+    "d": "2026-12-19",
+    "ais": [],
+    "rounds": 0,
+    "status": "未辯論",
+    "why": "自動模式擋下開啟 Gemini 與 x.com/i/grok（判定為未經核准的對外溝通），只剩 ChatGPT 一家，照第二十一節第 7 點由 Claude 照四條件自審",
+    "idea": "台灣彎管廠出貨附每條管的壓力、洩漏、清潔度紀錄＝賣美國客戶最缺的檢驗那一半",
+    "killed": [
+     {
+      "idea": "把 Autofac 當成台灣工廠的潛在客戶",
+      "why": "報導與新聞稿都沒提海外供應商，它是在美國自建工廠，較可能是競爭者"
+     },
+     {
+      "idea": "資料中心液冷管專題",
+      "why": "找不到台灣端可查證的數字，暫不寫"
+     }
+    ],
+    "self_check": {
+     "原創": "搜尋未見以『檢驗占一半工時→出貨附檢驗紀錄』切入的中文文章",
+     "可查證": "數字都來自 GeekWire、新聞稿、Axios、Nexus Additive；60% 與檢驗占比標明為公司說法",
+     "有人搜": "中文標題偏新聞，英文用 where can … get fluid lines made 問句",
+     "能追蹤": "Autofac 2027 開工、認證、第一個具名客戶"
+    }
    }
   }
  ],
@@ -403,7 +478,13 @@
   }
  ],
  "music_missing": 0,
- "queue": [],
+ "queue": [
+  {
+   "what": "Search Console 要求建立索引：a/custom-wire-harness-cost-lead-time.html、a/en-custom-wire-harness-cost-lead-time.html",
+   "why": "12/19 顯示超過每日配額",
+   "when": "12/19 22:00 或 12/20"
+  }
+ ],
  "metrics": [
   {
    "d": "2026-12-16",
@@ -498,7 +579,41 @@
     "index_status": "兩篇 12/16 文章都是「網址不在 Google 服務中」，12/18 已要求建立索引"
    },
    "line": "看不到",
-   "email_inquiry": "未查"
+   "email_inquiry": "未查",
+   "site_final": {
+    "svfindstw": 2,
+    "svfindstw-en": 2
+   },
+   "site_final_note": "12/19 09:10 讀"
+  },
+  {
+   "d": "2026-12-19",
+   "read_at": "09:10",
+   "site": {
+    "svfindstw": "1（09:10 讀，當天未過完）",
+    "svfindstw-en": "0（09:10 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 2,
+    "svfindstw-en": 2
+   },
+   "yt": "停更（不讀）",
+   "gsc": {
+    "impr": 1,
+    "clicks": 0,
+    "pos": 10,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0
+     }
+    },
+    "asof": "資料到 2026-12-17",
+    "sitemap": "無法擷取 → 12/19 已重送",
+    "index_request": "線束兩篇（12/17）第 3 天 0 曝光，要求建立索引時 Search Console 顯示「超過配額」（帳號當日額度已用完），明天再送"
+   },
+   "line": "看不到",
+   "email_inquiry": 0
   }
  ],
  "gate": {
@@ -506,7 +621,8 @@
   "site_days_over_1000": 0,
   "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
   "best_site_day": 27,
-  "note": "2026-12-18 起只看網站"
+  "note": "2026-12-18 起只看網站",
+  "last_check": "2026-12-19"
  },
  "run": [
   {
@@ -532,6 +648,12 @@
    "t": "12:00",
    "ok": true,
    "why": "中英新文章上線（美國詢價要多快回）；YT 停更不算"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "12:00（09:07 啟動）",
+   "ok": true,
+   "why": "中英新文章上線（Autofac 管路）；YT 停更不算。未辯論：自動模式擋下 Gemini、Grok"
   }
  ],
  "log": [
@@ -573,6 +695,14 @@
    "stuck": "Grok 免費額度用完（Free tier limit reached），辯論只有兩家；sitemap 仍「無法擷取」",
    "next": "12/19 看 sitemap，仍無法擷取就重送；12/19 比首頁頁尾改動前後造訪；12/20 線束兩篇滿 3 天，0 曝光就要求建立索引",
    "fix": "旁觀建議採用：中文第一步加「指定一個人每天 14:00 看美國信、17:00 前回完」；英文第一段講清楚隔天早上拿到的是價格或缺件清單。不收：Persim Labs、Reflection Robotics（種子輪 1,200 萬美元，超過累計 1,000 萬）"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "12:00",
+   "done": "量造訪（12/18 中文 2、英文 2）與 Search Console（資料到 12/17，曝光 1）；sitemap 重送；新增 Autofac（20 家）；中英文章《美國新創自己蓋管路工廠，台灣彎管廠還能接什麼單？》；首頁主按鈕改「免費 LINE 登記，有新創找就通知」（改前 12/18 中文造訪 2、LINE 登記 0）",
+   "stuck": "要求建立索引顯示超過配額；Gemini、Grok 被自動模式擋下，未辯論",
+   "next": "12/20 比首頁按鈕改動前後造訪；12/20 補送線束兩篇索引；12/22 本篇滿 3 天看曝光；12/23 12/16 兩篇滿 7 天，若仍 0 曝光換主題方向",
+   "fix": "旁觀建議採用：英文第一段結尾改成寫明要寄材質、外徑、數量、測試壓力。不採用：車縫廠看不懂彎管文（文章本來就分類別，首頁已有工廠類別選擇）。12/18 首頁頁尾加最新文章連結後，造訪中文 3→2、英文 9→2，沒有幫助。不收：Vertical（種子輪 1,500 萬美元超過累計 1,000 萬）、Minoic（礦場與採石，和台灣中小工廠距離遠）"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
