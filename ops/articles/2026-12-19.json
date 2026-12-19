@@ -1,0 +1,382 @@
+{
+ "slug": "fluid-line-tube-assembly-inspection",
+ "date": "2026-12-19",
+ "zh": {
+  "title": "美國新創自己蓋管路工廠，台灣彎管廠還能接什麼單？｜矽谷找台廠",
+  "desc": "美國新創 Autofac 募到 450 萬美元，要在西雅圖附近自動化做油管、冷卻管、氣體管，它說檢驗占一半以上工時。台灣彎管廠要接美國單，出貨附上每條管的檢驗紀錄。",
+  "eyebrow": "工廠怎麼接・彎管與管路",
+  "h1": "美國新創自己蓋管路工廠，台灣彎管廠還能接什麼單？",
+  "cta": "用 LINE 登記",
+  "cta_url": "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%E5%BD%8E%E7%AE%A1%EF%BC%8F%E9%87%91%E5%B1%AC%E7%AE%A1%E8%B7%AF%E5%8A%A0%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E6%8E%A5%E7%BE%8E%E5%9C%8B%E6%96%B0%E5%89%B5%E7%9A%84%E7%AE%A1%E8%B7%AF%E8%A8%82%E5%96%AE%E3%80%82%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%E3%80%80%E5%B8%B8%E5%81%9A%E7%9A%84%E7%AE%A1%E6%9D%90%E8%88%87%E5%A4%96%E5%BE%91%EF%BC%9A%E3%80%80%E8%83%BD%E5%81%9A%E7%9A%84%E6%B8%AC%E8%A9%A6%EF%BC%88%E5%A3%93%E5%8A%9B%E3%80%81%E6%B4%A9%E6%BC%8F%E3%80%81%E6%B8%85%E6%BD%94%E5%BA%A6%EF%BC%89%EF%BC%9A",
+  "rail": [
+   "答案",
+   "Autofac",
+   "怎麼接",
+   "常問",
+   "下一步"
+  ],
+  "answer": "接「附檢驗紀錄的管路」。美國新創 Autofac 12 月 17 日宣布募到 450 萬美元，要在西雅圖附近的 Kent 自動化生產金屬油管、冷卻管與氣體管，它說檢驗占了管路生產一半以上的時間。它 2027 年才開始生產、目前 3 個人；台灣彎管廠出貨時每條管附上壓力、洩漏與清潔度紀錄，就是在賣美國客戶最缺的那一半。",
+  "big": [
+   [
+    "450 萬美元",
+    "Autofac 種子前輪"
+   ],
+   [
+    "一半以上",
+    "檢驗占管路生產時間"
+   ],
+   [
+    "3 人",
+    "團隊，2027 年開工"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "Autofac 是誰"
+   ],
+   [
+    2,
+    "台灣彎管廠怎麼接"
+   ],
+   [
+    3,
+    "它會跟台灣買嗎"
+   ]
+  ],
+  "answer_src": "來源：<a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\" target=\"_blank\" rel=\"noopener\">GeekWire</a>（2026-12-18，團隊人數、檢驗占比、開工時間）、<a href=\"https://pulse2.com/autofac-raises-4-5-million-pre-seed-to-automate-fluid-line-manufacturing/\" target=\"_blank\" rel=\"noopener\">Pulse 2.0（公司新聞稿）</a>（2026-12-17）。「檢驗占一半以上」是公司自己的說法。查閱日 2026-12-19。",
+  "who": [
+   {
+    "t": "Autofac 是誰",
+    "dl": [
+     [
+      "總部",
+      "美國華盛頓州 Kent（西雅圖南邊）"
+     ],
+     [
+      "成立",
+      "2026 年夏天"
+     ],
+     [
+      "團隊",
+      "3 人"
+     ],
+     [
+      "創辦人",
+      "執行長曾在 SpaceX 當焊工，也待過 Tesla、Blue Origin"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\" target=\"_blank\" rel=\"noopener\">GeekWire</a>。查閱日 2026-12-19。"
+   },
+   {
+    "t": "募資與投資人",
+    "dl": [
+     [
+      "金額",
+      "種子前輪 450 萬美元"
+     ],
+     [
+      "領投",
+      "Root Ventures"
+     ],
+     [
+      "參與",
+      "Discipulus Ventures、Acequia Capital、Mana Ventures、天使"
+     ],
+     [
+      "用途",
+      "蓋第一座工廠、自動檢驗產線、取得業界認證"
+     ]
+    ],
+    "src": "來源：<a href=\"https://pulse2.com/autofac-raises-4-5-million-pre-seed-to-automate-fluid-line-manufacturing/\" target=\"_blank\" rel=\"noopener\">Pulse 2.0（公司新聞稿）</a>、<a href=\"https://axios.com/pro/all-deals/2026/12/17/pro-rata-premium-first-look\" target=\"_blank\" rel=\"noopener\">Axios Pro</a>。Root Ventures 12 月初也領投了線束新創 Loombotic。查閱日 2026-12-19。"
+   },
+   {
+    "t": "它要做什麼管",
+    "dl": [
+     [
+      "管路",
+      "運送燃料、冷卻液、氣體的金屬管"
+     ],
+     [
+      "市場",
+      "火箭與航太、國防、核能與能源、資料中心"
+     ],
+     [
+      "目標",
+      "每月幾千組"
+     ],
+     [
+      "交期",
+      "公司說可縮短 60%"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\" target=\"_blank\" rel=\"noopener\">GeekWire</a>、<a href=\"https://pulse2.com/autofac-raises-4-5-million-pre-seed-to-automate-fluid-line-manufacturing/\" target=\"_blank\" rel=\"noopener\">Pulse 2.0（公司新聞稿）</a>。60% 與每月幾千組都是公司說法，還沒開工。查閱日 2026-12-19。"
+   },
+   {
+    "t": "為什麼卡在檢驗",
+    "dl": [
+     [
+      "Autofac",
+      "檢驗占管路生產一半以上時間"
+     ],
+     [
+      "Nexus Additive",
+      "安全關鍵零件的檢驗費最高占成本 30–50%"
+     ],
+     [
+      "意思",
+      "彎管和焊接早就有機器，慢的是量測、測試、清潔與文件"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\" target=\"_blank\" rel=\"noopener\">GeekWire</a>、<a href=\"https://www.businesswire.com/news/home/20261208973276/en/Nexus-Additive-Closes-$4.6-Million-to-Accelerate-Digital-Inspection-of-Metal-3D-Printing\" target=\"_blank\" rel=\"noopener\">Nexus Additive</a>（2026-12-08 新聞稿）。兩家說的都是自己的市場，不是全產業調查。查閱日 2026-12-19。"
+   }
+  ],
+  "steps": [
+   {
+    "t": "每條管附上檢驗紀錄",
+    "p": "美國客戶最慢的是檢驗，所以出貨時把它一起交：每條管一個序號，對應壓力測試、洩漏測試、清潔度與尺寸量測的數值。紀錄用表格（Excel 或 PDF）交，不要只寫「合格」兩個字。"
+   },
+   {
+    "t": "把能做的寫成文字規格表",
+    "p": "列出管材（不鏽鋼、鋁、銅等）、外徑範圍、最小彎曲半徑、焊接方式、能做的接頭，以及廠內有哪些測試設備。寫成文字表格放在網站上，美國新創和它們的 AI 搜尋工具才找得到你。"
+   },
+   {
+    "t": "報價分 1、10、100 組",
+    "p": "新創前期都是小量打樣，量產前要改好幾版。報價時一次給三個數量的單價和交期，對方不用再來回問。"
+   },
+   {
+    "t": "先問清楚要哪種認證",
+    "p": "航太、核能、資料中心要的認證和測試標準都不一樣。第一封回信就問：要依哪個圖面標準、哪種測試、要不要材料證明，再決定接不接。"
+   }
+  ],
+  "faq": [
+   {
+    "t": "Autofac 會向台灣工廠買嗎？",
+    "p": "目前沒有公開說。報導與新聞稿都沒有提到海外供應商或台灣。它強調在美國本地自動化生產，所以比較可能是競爭者；但它還沒開工，美國其他硬體新創現在就需要管路。",
+    "src": "來源：<a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\" target=\"_blank\" rel=\"noopener\">GeekWire</a>、<a href=\"https://pulse2.com/autofac-raises-4-5-million-pre-seed-to-automate-fluid-line-manufacturing/\" target=\"_blank\" rel=\"noopener\">Pulse 2.0（公司新聞稿）</a>。"
+   },
+   {
+    "t": "3 個人真的做得起來嗎？",
+    "p": "還不知道。它自己說 2027 年開工、還要取得業界認證。我們會追蹤它開工、認證與第一個具名客戶。"
+   },
+   {
+    "t": "資料中心的液冷管也算嗎？",
+    "p": "算。Autofac 把資料中心列為目標市場之一，冷卻液就是它說要做的管路之一。"
+   },
+   {
+    "t": "60% 交期縮短可信嗎？",
+    "p": "這是公司自己的說法，還沒有工廠、沒有第三方驗證。比較可靠的是它點出的問題：檢驗與文件比彎管本身更花時間。"
+   }
+  ],
+  "next_h": "你是彎管或金屬管路加工廠嗎？",
+  "next_p": "用 LINE 告訴我們你常做的管材、外徑，以及能做哪些測試。免費，沒有你同意不會公開你的工廠。有矽谷新創在找管路廠時，我們會通知你。",
+  "next": [
+   [
+    "用 LINE 登記",
+    "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%E5%BD%8E%E7%AE%A1%EF%BC%8F%E9%87%91%E5%B1%AC%E7%AE%A1%E8%B7%AF%E5%8A%A0%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E6%8E%A5%E7%BE%8E%E5%9C%8B%E6%96%B0%E5%89%B5%E7%9A%84%E7%AE%A1%E8%B7%AF%E8%A8%82%E5%96%AE%E3%80%82%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%E3%80%80%E5%B8%B8%E5%81%9A%E7%9A%84%E7%AE%A1%E6%9D%90%E8%88%87%E5%A4%96%E5%BE%91%EF%BC%9A%E3%80%80%E8%83%BD%E5%81%9A%E7%9A%84%E6%B8%AC%E8%A9%A6%EF%BC%88%E5%A3%93%E5%8A%9B%E3%80%81%E6%B4%A9%E6%BC%8F%E3%80%81%E6%B8%85%E6%BD%94%E5%BA%A6%EF%BC%89%EF%BC%9A"
+   ],
+   [
+    "看 Autofac 完整紀錄",
+    "../track.html#p3-7"
+   ],
+   [
+    "看其他在找工廠的新創",
+    "../index.html"
+   ],
+   [
+    "更多文章",
+    "index.html"
+   ]
+  ],
+  "next_src": "本頁整理公開資料，和 Autofac、Root Ventures 沒有合作關係。"
+ },
+ "en": {
+  "title": "Where can a hardware startup get metal fluid lines made? | SV Finds Taiwan",
+  "desc": "Autofac raised US$4.5M to automate fluid-line production in Kent, WA, starting 2027, and says inspection takes over half the cycle. What to ask a Taiwan tube shop for meanwhile.",
+  "eyebrow": "Sourcing fluid lines",
+  "h1": "Where can a hardware startup get metal fluid lines made?",
+  "cta": "Find Taiwan factories",
+  "cta_url": "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20fluid%20lines&body=Hi%20B2BWorks%2C%0A%0AWe%20need%20metal%20fluid%20lines%20/%20tube%20assemblies%20made%20by%20a%20Taiwan%20shop.%0AMaterial%20and%20OD%3A%0AQuantity%3A%0ATests%20required%20%28pressure%2C%20leak%2C%20cleanliness%29%3A%0ATarget%20date%3A%0A",
+  "rail": [
+   "Answer",
+   "Autofac",
+   "What to ask",
+   "FAQ",
+   "Next"
+  ],
+  "answer": "From a tube shop that ships every line with its test records. Autofac, a three-person startup in Kent, Washington, raised a US$4.5M pre-seed on Dec 17 to automate fuel, coolant and gas lines, but it starts production in 2027 and says inspection takes more than half the production cycle. Until then, Taiwan tube-bending shops can build your lines; ask for pressure, leak and cleanliness data per serial number. Email us the material, diameter, quantity and test pressure, and we will look for one.",
+  "big": [
+   [
+    "US$4.5M",
+    "Autofac pre-seed"
+   ],
+   [
+    "50%+",
+    "of the cycle is inspection"
+   ],
+   [
+    "2027",
+    "Autofac starts production"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "Who is Autofac"
+   ],
+   [
+    2,
+    "What to ask a Taiwan shop"
+   ],
+   [
+    3,
+    "Will Autofac buy from Taiwan?"
+   ]
+  ],
+  "answer_src": "Sources: <a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\" target=\"_blank\" rel=\"noopener\">GeekWire</a> (Dec 18, 2026: team size, inspection share, start date), <a href=\"https://pulse2.com/autofac-raises-4-5-million-pre-seed-to-automate-fluid-line-manufacturing/\" target=\"_blank\" rel=\"noopener\">Pulse 2.0 (company release)</a> (Dec 17, 2026). The inspection share is the company's own claim. Accessed Dec 19, 2026.",
+  "who": [
+   {
+    "t": "Who is Autofac",
+    "dl": [
+     [
+      "HQ",
+      "Kent, Washington (south of Seattle)"
+     ],
+     [
+      "Founded",
+      "Summer 2026"
+     ],
+     [
+      "Team",
+      "3 people"
+     ],
+     [
+      "Founder",
+      "CEO started as a welder at SpaceX; also Tesla, Blue Origin"
+     ]
+    ],
+    "src": "Source: <a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\" target=\"_blank\" rel=\"noopener\">GeekWire</a>. Accessed Dec 19, 2026."
+   },
+   {
+    "t": "Funding",
+    "dl": [
+     [
+      "Round",
+      "US$4.5M pre-seed"
+     ],
+     [
+      "Lead",
+      "Root Ventures"
+     ],
+     [
+      "Others",
+      "Discipulus Ventures, Acequia Capital, Mana Ventures, angels"
+     ],
+     [
+      "Use",
+      "First factory, automated inspection line, certifications"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://pulse2.com/autofac-raises-4-5-million-pre-seed-to-automate-fluid-line-manufacturing/\" target=\"_blank\" rel=\"noopener\">Pulse 2.0 (company release)</a>, <a href=\"https://axios.com/pro/all-deals/2026/12/17/pro-rata-premium-first-look\" target=\"_blank\" rel=\"noopener\">Axios Pro</a>. Root Ventures also led wire-harness startup Loombotic's seed in December. Accessed Dec 19, 2026."
+   },
+   {
+    "t": "What it makes",
+    "dl": [
+     [
+      "Lines",
+      "Metal tubing for fuel, coolant and gas"
+     ],
+     [
+      "Markets",
+      "Aerospace, defense, energy and nuclear, data centers"
+     ],
+     [
+      "Target",
+      "Thousands of assemblies a month"
+     ],
+     [
+      "Lead time",
+      "Company claims 60% shorter"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\" target=\"_blank\" rel=\"noopener\">GeekWire</a>, <a href=\"https://pulse2.com/autofac-raises-4-5-million-pre-seed-to-automate-fluid-line-manufacturing/\" target=\"_blank\" rel=\"noopener\">Pulse 2.0 (company release)</a>. The 60% and volume figures are company claims; the factory is not running yet. Accessed Dec 19, 2026."
+   },
+   {
+    "t": "Why inspection is the bottleneck",
+    "dl": [
+     [
+      "Autofac",
+      "Inspection is over half the fluid-line cycle"
+     ],
+     [
+      "Nexus Additive",
+      "QA can reach 30–50% of a safety-critical part's cost"
+     ],
+     [
+      "So",
+      "Bending and welding are mechanized; testing, cleaning and paperwork are slow"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\" target=\"_blank\" rel=\"noopener\">GeekWire</a>, <a href=\"https://www.businesswire.com/news/home/20261208973276/en/Nexus-Additive-Closes-$4.6-Million-to-Accelerate-Digital-Inspection-of-Metal-3D-Printing\" target=\"_blank\" rel=\"noopener\">Nexus Additive</a> (Dec 8, 2026 release). Both describe their own markets, not an industry survey. Accessed Dec 19, 2026."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Ask for test records per line",
+    "p": "Request a serial number on every line, tied to pressure-test, leak-test, cleanliness and dimensional results, delivered as a spreadsheet or PDF. A plain pass/fail stamp is not enough if inspection is where your schedule slips."
+   },
+   {
+    "t": "Send a complete spec once",
+    "p": "Material, outside diameter, bend radius, end fittings, weld method, test pressure and medium, cleanliness standard and quantity. Every missing item costs a round trip across a 12–16 hour time difference."
+   },
+   {
+    "t": "Quote 1, 10 and 100 sets",
+    "p": "Early programs change revisions often. Ask for unit price and lead time at three quantities in one quote so you can plan prototypes and the first build together."
+   },
+   {
+    "t": "Name the standard up front",
+    "p": "Aerospace, nuclear and data-center customers use different drawing, test and material-certification requirements. Say which one applies in the first email so the shop can tell you quickly whether it qualifies."
+   }
+  ],
+  "faq": [
+   {
+    "t": "Will Autofac buy from Taiwan?",
+    "p": "Nothing public says so. Its coverage and release mention no overseas suppliers or Taiwan; it is building automated production in the US. It is more likely an alternative than a customer for Taiwan shops.",
+    "src": "Sources: <a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\" target=\"_blank\" rel=\"noopener\">GeekWire</a>, <a href=\"https://pulse2.com/autofac-raises-4-5-million-pre-seed-to-automate-fluid-line-manufacturing/\" target=\"_blank\" rel=\"noopener\">Pulse 2.0 (company release)</a>."
+   },
+   {
+    "t": "Can a three-person team deliver?",
+    "p": "Unknown yet. It plans to start production in 2027 and still needs industry certifications. We will track its start date, certifications and first named customer."
+   },
+   {
+    "t": "Does this cover data-center liquid cooling?",
+    "p": "Yes. Autofac lists compute and data centers as a target market, and coolant lines are among the lines it says it will make."
+   },
+   {
+    "t": "Is the 60% lead-time cut proven?",
+    "p": "No. It is the company's claim, with no factory running and no third-party data. The more useful point is the bottleneck it names: inspection and documentation, not bending."
+   }
+  ],
+  "next_h": "Need fluid lines or tube assemblies?",
+  "next_p": "Email us the material, diameter, quantity and tests you need. We look for Taiwan tube shops that ship with per-line test records.",
+  "next": [
+   [
+    "Email your request",
+    "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20fluid%20lines&body=Hi%20B2BWorks%2C%0A%0AWe%20need%20metal%20fluid%20lines%20/%20tube%20assemblies%20made%20by%20a%20Taiwan%20shop.%0AMaterial%20and%20OD%3A%0AQuantity%3A%0ATests%20required%20%28pressure%2C%20leak%2C%20cleanliness%29%3A%0ATarget%20date%3A%0A"
+   ],
+   [
+    "See Autofac's full record",
+    "../track.html?en#p3-7"
+   ],
+   [
+    "See other startups",
+    "../en.html"
+   ],
+   [
+    "More articles",
+    "index.html#en"
+   ]
+  ],
+  "next_src": "Compiled from public sources. Not affiliated with Autofac or Root Ventures."
+ }
+}
