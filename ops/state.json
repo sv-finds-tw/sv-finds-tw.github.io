@@ -37,7 +37,8 @@
   "線束打樣多久多少錢：Loombotic 公開報價、它不做的 3 種線（中英文章；Shorts A 價格版、B 不做的線版）",
   "美國詢價要多快回：台灣下班前回、美國上班前到（Uptool；中英文章）",
   "Autofac 管路新創：檢驗占一半以上工時，台灣彎管廠出貨附檢驗紀錄（中英文章）",
-  "怎麼讓買方的 AI 找得到你的工廠：規格寫成網頁文字表格、每月自己問 AI 10 題（Rapidflare Rapidbench 17%／48%／約 92%；中英文章）"
+  "怎麼讓買方的 AI 找得到你的工廠：規格寫成網頁文字表格、每月自己問 AI 10 題（Rapidflare Rapidbench 17%／48%／約 92%；中英文章）",
+  "AI 生產平台怎麼挑代工廠：assemblean 報價對照供應商成本，台灣加工廠報價分項列＋三段價（中英文章）"
  ],
  "topics_plan": [
   "CNC／鈑金打樣多少錢、多久（要先找到公開報價）",
@@ -202,7 +203,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）"
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）"
   },
   {
    "d": "2026-12-16",
@@ -218,7 +219,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）"
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）"
   },
   {
    "d": "2026-12-17",
@@ -233,7 +234,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）"
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）"
   },
   {
    "d": "2026-12-17",
@@ -249,7 +250,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）"
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）"
   },
   {
    "d": "2026-12-18",
@@ -262,7 +263,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）",
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
    "debate": {
     "d": "2026-12-18",
     "ais": [
@@ -310,7 +311,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）",
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
    "debate": {
     "d": "2026-12-18",
     "ais": [
@@ -358,7 +359,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）",
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
    "debate": {
     "d": "2026-12-19",
     "ais": [],
@@ -395,7 +396,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（Search Console 資料到 12/17，本篇 0 曝光）",
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
    "debate": {
     "d": "2026-12-19",
     "ais": [],
@@ -493,6 +494,64 @@
      }
     },
     "claude_check": "Rapidbench 116 題、2,130 項產品、17%／48%／約 92% 已在 Fireworks AI 基準頁查證；新聞稿寫「超過 90%」；ChatGPT 指出的弱點（題目是 NVIDIA 實體 AI 電子產品、不能直接套到 CNC）已寫進文章"
+   }
+  },
+  {
+   "d": "2026-12-20",
+   "lang": "zh",
+   "url": "https://sv-finds-tw.github.io/a/ai-manufacturing-platform-supplier-quote.html",
+   "title": "AI 生產平台怎麼挑代工廠？台灣加工廠怎麼接到單",
+   "keyword": "AI 代工平台 供應商 報價",
+   "shorts": [],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "2026-12-20（新上線）",
+   "debate": {
+    "d": "2026-12-20",
+    "ais": [
+     "ChatGPT"
+    ],
+    "rounds": 1,
+    "idea": "AI 生產平台用供應商的真實報價校正自己的估價：台灣廠報價把材料、工時、表面處理、測試分開列，才會持續被派單",
+    "killed": [
+     {
+      "idea": "台灣加工廠要當別人的彈性產能（ChatGPT）",
+      "why": "方向對但空泛；併入「一次交一個模組」"
+     }
+    ],
+    "score": null,
+    "note": "未完整辯論：只問 ChatGPT 1 輪，Gemini、Grok 未開（前幾趟被自動模式擋下）；Claude 照四條件自審：原創（未見同角度中文文）、可查證（數字皆來自 Tech.eu／Tech Funding News／Trending Topics）、有人搜（代工廠 怎麼接單）、能追蹤（assemblean 擴張與供應商）"
+   }
+  },
+  {
+   "d": "2026-12-20",
+   "lang": "en",
+   "url": "https://sv-finds-tw.github.io/a/en-ai-manufacturing-platform-supplier-quote.html",
+   "title": "How do AI manufacturing platforms choose suppliers?",
+   "keyword": "AI manufacturing platform suppliers",
+   "shorts": [],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read_at": "2026-12-20（新上線）",
+   "debate": {
+    "d": "2026-12-20",
+    "ais": [
+     "ChatGPT"
+    ],
+    "rounds": 1,
+    "idea": "AI 生產平台用供應商的真實報價校正自己的估價：台灣廠報價把材料、工時、表面處理、測試分開列，才會持續被派單",
+    "killed": [
+     {
+      "idea": "台灣加工廠要當別人的彈性產能（ChatGPT）",
+      "why": "方向對但空泛；併入「一次交一個模組」"
+     }
+    ],
+    "score": null,
+    "note": "未完整辯論：只問 ChatGPT 1 輪，Gemini、Grok 未開（前幾趟被自動模式擋下）；Claude 照四條件自審：原創（未見同角度中文文）、可查證（數字皆來自 Tech.eu／Tech Funding News／Trending Topics）、有人搜（代工廠 怎麼接單）、能追蹤（assemblean 擴張與供應商）"
    }
   }
  ],
@@ -716,6 +775,36 @@
    },
    "line": "未檢查（chat.line.biz 要重新登入）",
    "email_inquiry": 0
+  },
+  {
+   "d": "2026-12-20",
+   "read_at": "12:08",
+   "run": "12:00",
+   "site": {
+    "svfindstw": "2（12:08 讀，當天未過完）",
+    "svfindstw-en": "2（12:08 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 3,
+    "svfindstw-en": 0
+   },
+   "yt": "停更（不讀）",
+   "gsc": {
+    "impr": 1,
+    "clicks": 0,
+    "pos": 10,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0
+     }
+    },
+    "asof": "資料到 2026-12-18（28 天）",
+    "sitemap": "無法擷取（12/19 重送，才 1 天，未滿 3 天不重送）",
+    "index_request": "美國詢價中文篇（12/18，第 3 天）網址檢查顯示「已要求建立索引」，不重送"
+   },
+   "line": "未檢查（本趟沒開 LINE 後台）",
+   "email_inquiry": 0
   }
  ],
  "gate": {
@@ -762,6 +851,12 @@
    "t": "22:00 那趟（12/20 07:02 才啟動）",
    "ok": true,
    "why": "中英新文章上線（怎麼讓買方的 AI 找得到你的工廠）；YT 停更不算。未完整辯論：只有 ChatGPT"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "12:00",
+   "ok": true,
+   "why": "中英新文章上線（AI 生產平台怎麼挑代工廠／assemblean）；今天 07:02 那趟也已有一組中英文章；YT 停更不算。未完整辯論：只問 ChatGPT 1 輪"
   }
  ],
  "log": [
@@ -819,6 +914,14 @@
    "stuck": "LINE 官方帳號後台要重新登入，聊天室未檢查；只有 ChatGPT 辯論；ChatGPT 輸入框殘留別的排程草稿，第一次送出混了兩題，已開新對話重問",
    "next": "12/21 比英文按鈕改動前後造訪與 Email；12/21 比中文按鈕（12/19 改）前後：12/18 中文 2→12/19 3；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/22 管路兩篇滿 3 天看曝光",
    "fix": "旁觀建議採用：中文第一段減少數字（拿掉 48%）；英文第一段寫明要工廠一頁規格（材質、公差、MOQ、交期）；英文文末按鈕改「Request a factory shortlist」。不採用：中文標題改成車縫用語（文章對象含 CNC、扣件、電子，標題保留搜尋問句）。不收：KRISTIN COMPANY（B 輪，鞋業 AI，12/18）、Aktoria Robotics（12/15 宣布超過 72 小時，報導沒提工廠）、Grip（廢棄物分揀，和工廠距離遠）、Copley（B2B 行銷）、Kara（晶片散熱材料）"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "12:00",
+   "done": "量造訪（12/20 到中午中文 2、英文 2）與 Search Console（資料到 12/18，28 天曝光 1）；新增 assemblean（22 家，A 輪 1,750 萬歐元，12/15 宣布，超過 72 小時但前幾趟沒收）；中英文章《AI 生產平台怎麼挑代工廠？》；首頁與英文首頁頁尾「最新」連結改到今天文章（改前：中文頁尾連 12/18 詢價文；12/19 中文造訪 3、英文 0）；Gmail 無 SV Finds Taiwan 新信",
+   "stuck": "72 小時內沒找到新的符合條件新創（Sablefell 資安、Valency 出版等不相關）；Gemini、Grok 沒開；LINE 後台沒檢查",
+   "next": "12/21 比頁尾改動前後造訪；12/21 比英文按鈕（12/20 07:02 改）；12/22 管路兩篇滿 3 天看曝光；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向",
+   "fix": "旁觀建議採用：報價分項後再附 100／500／1,000 件三段價（中英都加）。不採用：英文標題加 Taiwan contract manufacturing（文章主角是德國平台，硬加會文不對題）；首屏放 MOQ／ISO（這是新創文章，不是工廠頁）。"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
