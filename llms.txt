@@ -17,3 +17,5 @@
 - [Where can a hardware startup get metal fluid lines made?](https://sv-finds-tw.github.io/a/en-fluid-line-tube-assembly-inspection.html)
 - [買方用 AI 找供應商，怎麼讓 AI 找得到你的工廠？](https://sv-finds-tw.github.io/a/ai-sourcing-find-factory-specs.html)：Rapidflare 用 116 題選型題測主流 AI，單靠模型約 17% 答對、加網路搜尋約 48%、接上整理好的規格資料約 92%；工廠把規格寫成網頁文字表格、每月自己問 AI 10 題。
 - [Can AI find the right Taiwan factory for your part?](https://sv-finds-tw.github.io/a/en-ai-sourcing-find-factory-specs.html)
+- [AI 生產平台怎麼挑代工廠？台灣加工廠怎麼接到單](https://sv-finds-tw.github.io/a/ai-manufacturing-platform-supplier-quote.html)：德國新創 assemblean A 輪 1,750 萬歐元，上傳產品資料幾秒內給初步報價，再對照真實供應商成本、用供應商回饋訓練 AI，在自家工廠或歐洲、亞洲合作工廠生產；台灣加工廠報價把材料、工時、表面處理、測試分開列。
+- [How do AI manufacturing platforms choose suppliers?](https://sv-finds-tw.github.io/a/en-ai-manufacturing-platform-supplier-quote.html)

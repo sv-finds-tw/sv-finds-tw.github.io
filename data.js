@@ -37,11 +37,14 @@ window.SITE = {
       en: { buy: "Automates metal fuel and coolant lines; inspection is the bottleneck", money: "US$4.5M pre-seed", how: "Starts 2027; Taiwan tube shops can ship with test records" } },
     { id: "oaasis", name: "OAASIS", sec: "3-8", x: 32, y: 90, needs: ["food","plastic","other"],
       zh: { buy: "替中型消費品牌用 AI 排採購與生產，會算進最小訂購量與產能", money: "累計 740 萬歐元", how: "供應商報價要寫清楚最小訂購量、產能與保存期限" },
-      en: { buy: "AI purchase and production planning for mid-size consumer brands, built around MOQ and capacity", money: "€7.4M total", how: "Suppliers should state MOQ, capacity and shelf life up front" } }
+      en: { buy: "AI purchase and production planning for mid-size consumer brands, built around MOQ and capacity", money: "€7.4M total", how: "Suppliers should state MOQ, capacity and shelf life up front" } },
+    { id: "assemblean", name: "assemblean", sec: "2-7", x: 22, y: 6, needs: ["metal","elec","other"],
+      zh: { buy: "AI 幾秒報價的整機代工，機構、電子、配線外包給歐洲與亞洲合作工廠", money: "A 輪 1,750 萬歐元", how: "報價把材料、工時、表面處理、測試分開列" },
+      en: { buy: "AI-quoted contract manufacturing of complete machines, with partner factories in Europe and Asia", money: "€17.5M Series A", how: "Quote material, machining time, finishing and testing line by line" } }
   ],
   numbers: {
-    zh: [ { v: 21, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
-    en: [ { v: 21, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
+    zh: [ { v: 22, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
+    en: [ { v: 22, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
   },
   sections: [
     { id: "1", zh: "工廠影片換收入", en: "Factory video → income", subs: [
@@ -137,6 +140,13 @@ window.SITE = {
           { d: "2026-12-02", u: "https://www.webull.com/news/16024502337299456", s: "PR Newswire",
             zh: ["美國小型加工廠的 AI 報價，五軸與車銑複合也能自動算", "總部在矽谷 San Mateo，種子輪 600 萬美元（Khosla、Eclipse、Bessemer、Kleiner Perkins），團隊人數未公開。客戶是美國本地加工廠，沒有提到台灣。它讓美國工廠報價變快，台灣工廠要在收到當天回，才不會落後。"],
             en: ["AI quoting for small US machine shops, now including 5-axis and mill-turn", "Based in San Mateo; US$6M seed from Khosla, Eclipse, Bessemer and Kleiner Perkins; team size not disclosed. It serves US shops and does not mention Taiwan. Faster US quotes raise the bar for Taiwan shops to answer the same day."] }
+        ] },
+      { id: "2-7", zh: "assemblean", en: "assemblean",
+        kpis: { zh: [["1,750 萬歐元","A 輪"],["35 人","團隊"],["300+","客戶"]], en: [["€17.5M","Series A"],["35","Team"],["300+","Customers"]] },
+        rec: [
+          { d: "2026-12-15", u: "https://techfundingnews.com/assemblean-17-5m-series-a-bmw-i-ventures/", s: "Tech Funding News",
+            zh: ["德國帕德博恩的整機代工新創，A 輪 1,750 萬歐元，BMW i Ventures、Move Capital 共同領投", "2021 年成立、35 人，年經常性收入 1,000 萬歐元，300 多家客戶多在德奧瑞（名稱未公開）。客戶上傳產品資料就給初步報價，報價對照真實供應商成本、用供應商回饋訓練 AI；在自家工廠或歐洲、亞洲合作工廠生產，沒有提到台灣。台灣加工廠報價把材料、工時、表面處理、測試分開列。"],
+            en: ["German contract-manufacturing startup; €17.5M Series A co-led by BMW i Ventures and Move Capital", "Founded 2021, 35 people, €10M ARR, 300+ customers mostly in DACH (unnamed). Quotes from an upload, checks estimates against real supplier costs and trains its AI on supplier feedback; builds in its own plant or at partners in Europe and Asia. Taiwan not mentioned."] }
         ] }
     ] },
     { id: "3", zh: "工廠數據與品質", en: "Factory data & quality", subs: [
@@ -224,7 +234,7 @@ window.SITE = {
     ] }
   ],
   bottom: [
-    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-20 新增 OAASIS：荷蘭新創替消費品牌用 AI 排採購，會算進你的最小訂購量；另一篇：怎麼讓買方的 AI 找得到你的工廠", "2026-12-19 新增 Autofac：美國管路新創，說檢驗占一半以上工時；台灣彎管廠怎麼接，看今天的文章", "2026-12-18 新增 Uptool：幫美國加工廠用 AI 幾分鐘報價；台灣工廠要多快回，看今天的文章", "2026-12-18 新增 Nexus Additive：金屬 3D 列印邊印邊抓瑕疵，種子輪 460 萬美元", "2026-12-17 新增 Rapidflare、Flexxbotics：兩家都在 12/16 宣布種子輪", "2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 20, 2026: added OAASIS, AI purchase planning for consumer brands; new article: can AI find the right Taiwan factory?", "Dec 19, 2026: added Autofac, a US fluid-line startup that says inspection is over half the work; see where to get fluid lines made", "Dec 18, 2026: added Uptool, AI quoting for US machine shops; see how fast Taiwan shops answer RFQs", "Dec 18, 2026: added Nexus Additive, in-process defect detection for metal 3D printing (US$4.6M seed)", "Dec 17, 2026: added Rapidflare and Flexxbotics, both with seed rounds announced Dec 16", "Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
+    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-20 新增 assemblean：德國 AI 整機代工，找歐洲與亞洲合作工廠；台灣加工廠報價怎麼寫，看今天的文章", "2026-12-20 新增 OAASIS：荷蘭新創替消費品牌用 AI 排採購，會算進你的最小訂購量；另一篇：怎麼讓買方的 AI 找得到你的工廠", "2026-12-19 新增 Autofac：美國管路新創，說檢驗占一半以上工時；台灣彎管廠怎麼接，看今天的文章", "2026-12-18 新增 Uptool：幫美國加工廠用 AI 幾分鐘報價；台灣工廠要多快回，看今天的文章", "2026-12-18 新增 Nexus Additive：金屬 3D 列印邊印邊抓瑕疵，種子輪 460 萬美元", "2026-12-17 新增 Rapidflare、Flexxbotics：兩家都在 12/16 宣布種子輪", "2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 20, 2026: added assemblean, a German AI contract manufacturer using partner factories in Europe and Asia; new article on how these platforms choose suppliers", "Dec 20, 2026: added OAASIS, AI purchase planning for consumer brands; new article: can AI find the right Taiwan factory?", "Dec 19, 2026: added Autofac, a US fluid-line startup that says inspection is over half the work; see where to get fluid lines made", "Dec 18, 2026: added Uptool, AI quoting for US machine shops; see how fast Taiwan shops answer RFQs", "Dec 18, 2026: added Nexus Additive, in-process defect detection for metal 3D printing (US$4.6M seed)", "Dec 17, 2026: added Rapidflare and Flexxbotics, both with seed rounds announced Dec 16", "Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
     { zh: "常見問題", en: "FAQ", items: { zh: ["登記要錢嗎？不用。", "會公開我的工廠嗎？不會，只有你同意才會介紹給新創。", "大公司的新聞會收嗎？只收規模和台灣中小工廠接近、真的可能合作的新創。"], en: ["Is it free? Yes.", "Will my company be public? No, only shared with your consent.", "Do you cover big companies? No — only startups small enough to actually partner with Taiwan SMEs."] } },
     { zh: "資料來源與方法", en: "Sources & method", items: { zh: ["每筆紀錄附日期與原始報導連結。", "募資金額照公開報導，未公開就寫未公開，不估算。", "每天更新。"], en: ["Every record links to its original report.", "Funding figures as publicly reported; undisclosed means undisclosed.", "Updated daily."] } }
   ]
