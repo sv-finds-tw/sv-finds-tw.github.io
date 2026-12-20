@@ -38,7 +38,8 @@
   "美國詢價要多快回：台灣下班前回、美國上班前到（Uptool；中英文章）",
   "Autofac 管路新創：檢驗占一半以上工時，台灣彎管廠出貨附檢驗紀錄（中英文章）",
   "怎麼讓買方的 AI 找得到你的工廠：規格寫成網頁文字表格、每月自己問 AI 10 題（Rapidflare Rapidbench 17%／48%／約 92%；中英文章）",
-  "AI 生產平台怎麼挑代工廠：assemblean 報價對照供應商成本，台灣加工廠報價分項列＋三段價（中英文章）"
+  "AI 生產平台怎麼挑代工廠：assemblean 報價對照供應商成本，台灣加工廠報價分項列＋三段價（中英文章）",
+  "食品包材代工廠報價要寫哪些數字：OAASIS（荷蘭，累計 740 萬歐元）AI 排計畫會算產能、倉容、最小訂購量、保存期限；報價寫 3 段 MOQ＋幣別 FOB、出貨時剩餘效期、月產能含旺季、3 種交期（中英文章）"
  ],
  "topics_plan": [
   "CNC／鈑金打樣多少錢、多久（要先找到公開報價）",
@@ -49,8 +50,7 @@
   "SixSense 良率 AI 進台灣",
   "NCredible 食品廠生管 AI",
   "Atmospheric AI 買方算應有成本",
-  "Flexxbotics：CNC 機台和機器人怎麼接在一起",
-  "OAASIS：歐洲消費品牌用 AI 排採購，台灣食品／包材廠報價要寫清楚最小訂購量與保存期限"
+  "Flexxbotics：CNC 機台和機器人怎麼接在一起"
  ],
  "shorts": [
   {
@@ -553,6 +553,66 @@
     "score": null,
     "note": "未完整辯論：只問 ChatGPT 1 輪，Gemini、Grok 未開（前幾趟被自動模式擋下）；Claude 照四條件自審：原創（未見同角度中文文）、可查證（數字皆來自 Tech.eu／Tech Funding News／Trending Topics）、有人搜（代工廠 怎麼接單）、能追蹤（assemblean 擴張與供應商）"
    }
+  },
+  {
+   "d": "2026-12-21",
+   "url": "https://sv-finds-tw.github.io/a/moq-shelf-life-quote-ai-planning.html",
+   "title": "品牌用 AI 排採購，食品包材代工廠報價要寫哪些數字？",
+   "kw": "最小訂購量 保存期限 報價 食品 包材",
+   "startup": "OAASIS",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "asof": "新文章",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "Gemini"
+    ],
+    "rounds": 2,
+    "idea": "報價寫成 4 個數字的分級表（3 段 MOQ、出貨時剩餘效期、月產能含旺季、3 種交期），用文字表格、每月更新",
+    "killed": [
+     "Gemini A：替品牌做效期／MOQ 動態拆單＋跨客戶包材共用池——卡食安溯源、換線成本，中小廠做不到"
+    ],
+    "score": {
+     "原創": 7,
+     "可查證": 8,
+     "有人搜": 7,
+     "能追蹤": 8
+    },
+    "note": "未完整辯論：ChatGPT 輸入框有別的排程未送出的草稿，第一次送出併到那段草稿、回答答非所問，之後不覆蓋該草稿；Grok 送出被自動模式擋下"
+   }
+  },
+  {
+   "d": "2026-12-21",
+   "url": "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html",
+   "title": "What should a Taiwan food or packaging supplier put in a quote?",
+   "kw": "food packaging supplier quote MOQ shelf life Taiwan",
+   "startup": "OAASIS",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "asof": "新文章",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "Gemini"
+    ],
+    "rounds": 2,
+    "idea": "報價寫成 4 個數字的分級表（3 段 MOQ、出貨時剩餘效期、月產能含旺季、3 種交期），用文字表格、每月更新",
+    "killed": [
+     "Gemini A：替品牌做效期／MOQ 動態拆單＋跨客戶包材共用池——卡食安溯源、換線成本，中小廠做不到"
+    ],
+    "score": {
+     "原創": 7,
+     "可查證": 8,
+     "有人搜": 7,
+     "能追蹤": 8
+    },
+    "note": "未完整辯論：ChatGPT 輸入框有別的排程未送出的草稿，第一次送出併到那段草稿、回答答非所問，之後不覆蓋該草稿；Grok 送出被自動模式擋下"
+   }
   }
  ],
  "music_used": [
@@ -612,7 +672,12 @@
   }
  ],
  "music_missing": 0,
- "queue": [],
+ "queue": [
+  {
+   "what": "要求建立索引：a/fluid-line-tube-assembly-inspection.html、a/en-fluid-line-tube-assembly-inspection.html、a/moq-shelf-life-quote-ai-planning.html",
+   "why": "12/21 配額已滿"
+  }
+ ],
  "metrics": [
   {
    "d": "2026-12-16",
@@ -805,6 +870,36 @@
    },
    "line": "未檢查（本趟沒開 LINE 後台）",
    "email_inquiry": 0
+  },
+  {
+   "d": "2026-12-21",
+   "read_at": "01:35",
+   "run": "12/20 22:00 那趟（12/21 01:34 才啟動，算 12/21）",
+   "site": {
+    "svfindstw": "0（01:35 讀，當天剛開始）",
+    "svfindstw-en": "0（01:35 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 2,
+    "svfindstw-en": 2
+   },
+   "yt": "停更（不讀）",
+   "gsc": {
+    "impr": 1,
+    "clicks": 0,
+    "pos": 10,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0
+     }
+    },
+    "asof": "資料到 2026-12-18（28 天，沒有更新）",
+    "sitemap": "無法擷取（12/19 送出，第 2 天，未滿 3 天不重送）",
+    "index_request": "管路中文篇（12/19，第 3 天）網址審查：不在 Google 服務中；要求建立索引被擋「超過配額」，英文篇沒送，下一趟再送"
+   },
+   "line": "未檢查（chat.line.biz 要重新登入）",
+   "email_inquiry": 0
   }
  ],
  "gate": {
@@ -813,7 +908,7 @@
   "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
   "best_site_day": 27,
   "note": "2026-12-18 起只看網站",
-  "last_check": "2026-12-20"
+  "last_check": "2026-12-21"
  },
  "run": [
   {
@@ -857,6 +952,12 @@
    "t": "12:00",
    "ok": true,
    "why": "中英新文章上線（AI 生產平台怎麼挑代工廠／assemblean）；今天 07:02 那趟也已有一組中英文章；YT 停更不算。未完整辯論：只問 ChatGPT 1 輪"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "12/20 22:00 那趟（12/21 01:34 才啟動）",
+   "ok": true,
+   "why": "中英新文章上線（食品包材代工廠報價要寫哪些數字／OAASIS）；YT 停更不算。未完整辯論：只有 Gemini 2 輪"
   }
  ],
  "log": [
@@ -922,6 +1023,15 @@
    "stuck": "72 小時內沒找到新的符合條件新創（Sablefell 資安、Valency 出版等不相關）；Gemini、Grok 沒開；LINE 後台沒檢查",
    "next": "12/21 比頁尾改動前後造訪；12/21 比英文按鈕（12/20 07:02 改）；12/22 管路兩篇滿 3 天看曝光；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向",
    "fix": "旁觀建議採用：報價分項後再附 100／500／1,000 件三段價（中英都加）。不採用：英文標題加 Taiwan contract manufacturing（文章主角是德國平台，硬加會文不對題）；首屏放 MOQ／ISO（這是新創文章，不是工廠頁）。"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "01:34",
+   "done": "量造訪（12/20 全天中文 2、英文 2）與 Search Console（仍到 12/18）；72 小時內沒有新的符合條件新創；寫中英文章《品牌用 AI 排採購，食品包材代工廠報價要寫哪些數字？》（OAASIS）；首頁與英文首頁頁尾「最新」連到今天文章（改前：12/20 中文 2、英文 2）；Gmail 無 SV Finds Taiwan 新信",
+   "stuck": "要求建立索引超過配額；LINE 後台要重新登入（創辦人）；Grok 送出被自動模式擋；ChatGPT 輸入框有別項目的草稿",
+   "next": "12/22 送管路兩篇與今天中文篇的索引；12/22 管路兩篇看曝光；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/22 sitemap 滿 3 天仍無法擷取就重送",
+   "fix": "旁觀建議採用：英文首段把 20–30% 標成公司自己的數字；分級報價加幣別與交貨條件（美元、FOB 基隆）。不採用：中文標題改成「客人下 300 件怎麼分級」（失去搜尋問句關鍵字）、首段不提 OAASIS。",
+   "note": "不收：Minoic Intelligence（12/17，採石場與礦場 AI，和台灣中小工廠遠）、Vertical（種子輪 1,500 萬美元超過門檻）、Catharos（種子輪 6,800 萬美元）、Lore Space（太空）"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
