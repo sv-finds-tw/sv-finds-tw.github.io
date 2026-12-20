@@ -1,0 +1,380 @@
+{
+ "slug": "moq-shelf-life-quote-ai-planning",
+ "date": "2026-12-21",
+ "zh": {
+  "title": "品牌用 AI 排採購，食品包材代工廠報價要寫哪些數字？｜矽谷找台廠",
+  "desc": "荷蘭新創 OAASIS 累計募資 740 萬歐元，替中型消費品牌用 AI 排採購與生產，會算進產能、倉容、最小訂購量與保存期限。台灣食品、包材代工廠報價把這幾個數字寫成分級表，品牌的計畫工具才排得進你。",
+  "eyebrow": "AI 幫買方找工廠・OAASIS",
+  "h1": "品牌用 AI 排採購，食品包材代工廠報價要寫哪些數字？",
+  "cta": "用 LINE 登記",
+  "cta_url": "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%EF%BC%BF%EF%BC%BF%EF%BC%88%E9%A3%9F%E5%93%81%EF%BC%8F%E5%8C%85%E6%9D%90%EF%BC%89%E4%BB%A3%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E6%8E%A5%E6%B5%B7%E5%A4%96%E5%93%81%E7%89%8C%E7%9A%84%E5%96%AE%E3%80%82%E6%9C%80%E5%B0%8F%E8%A8%82%E8%B3%BC%E9%87%8F%EF%BC%9A%E3%80%80%E6%AF%8F%E6%9C%88%E7%94%A2%E8%83%BD%EF%BC%9A%E3%80%80%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%E3%80%80",
+  "rail": [
+   "答案",
+   "OAASIS",
+   "怎麼寫",
+   "常問",
+   "下一步"
+  ],
+  "answer": "寫 4 個數字：最小訂購量、交期、每月產能、出貨時還剩多少保存期限。荷蘭新創 OAASIS（12 月 17 日宣布再募 450 萬歐元，累計 740 萬歐元）替中型消費品牌用 AI 預測需求、排採購與生產，它排出來的計畫會把產能、倉容、最小訂購量與保存期限都算進去；它說客戶的庫存因此少了 20–30%。台灣食品、包材代工廠報價時把這些數字寫成分級表，品牌的計畫工具才排得進你的廠。",
+  "big": [
+   [
+    "740 萬歐元",
+    "OAASIS 累計募資"
+   ],
+   [
+    "4 個",
+    "AI 排計畫會算的條件"
+   ],
+   [
+    "20–30%",
+    "公司說客戶庫存減少"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "OAASIS 是誰"
+   ],
+   [
+    2,
+    "報價表怎麼寫"
+   ],
+   [
+    3,
+    "它會跟台灣買嗎"
+   ]
+  ],
+  "answer_src": "來源：<a href=\"https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech.eu</a>（2026-12-17，募資、會算進的限制條件、客戶）、<a href=\"https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech Funding News</a>（成立年、25 人、創辦人、導入時間）。「庫存少 20–30%」是公司公布的客戶成果，沒有第三方驗證。查閱日 2026-12-21。",
+  "who": [
+   {
+    "t": "OAASIS 是誰",
+    "dl": [
+     [
+      "總部",
+      "荷蘭（城市未公開）"
+     ],
+     [
+      "成立",
+      "2024 年"
+     ],
+     [
+      "團隊",
+      "25 人（2025 年 9 月時 11 人）"
+     ],
+     [
+      "創辦人",
+      "Wouter Samama（執行長）、Lucas Koster，曾在 P&amp;G、Kraft Heinz 做供應鏈"
+     ]
+    ],
+    "src": "來源：<a href=\"https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech Funding News</a>。查閱日 2026-12-21。"
+   },
+   {
+    "t": "募資",
+    "dl": [
+     [
+      "這一輪",
+      "450 萬歐元，HGT Invest 投資（輪次名稱未公開）"
+     ],
+     [
+      "前一輪",
+      "290 萬歐元（2025 年 9 月）"
+     ],
+     [
+      "累計",
+      "740 萬歐元"
+     ],
+     [
+      "下一步",
+      "從荷比盧擴到德國與美國"
+     ]
+    ],
+    "src": "來源：<a href=\"https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech.eu</a>、<a href=\"https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech Funding News</a>。查閱日 2026-12-21。"
+   },
+   {
+    "t": "客戶",
+    "dl": [
+     [
+      "具名",
+      "Lemonaid（德國）、Marcel's Green Soap、e-Luscious"
+     ],
+     [
+      "其他",
+      "另 3 家國際客戶，其中 1 家在美國（未公開）"
+     ],
+     [
+      "對象",
+      "中型消費品牌"
+     ]
+    ],
+    "src": "來源：<a href=\"https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech.eu</a>、<a href=\"https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech Funding News</a>。查閱日 2026-12-21。"
+   },
+   {
+    "t": "它的 AI 算什麼",
+    "dl": [
+     [
+      "預測",
+      "需求預測，再往下排採購、生產與庫存"
+     ],
+     [
+      "限制",
+      "產能、倉容、最小訂購量、保存期限"
+     ],
+     [
+      "導入",
+      "6–20 週"
+     ],
+     [
+      "成果",
+      "公司說客戶庫存少 20–30%"
+     ]
+    ],
+    "src": "來源：<a href=\"https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech.eu</a>、<a href=\"https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech Funding News</a>。查閱日 2026-12-21。"
+   }
+  ],
+  "steps": [
+   {
+    "t": "最小訂購量分 3 段",
+    "p": "不要只寫一個最小訂購量。分 3 段各自報價（範例：1,000／3,000／10,000 個），寫明幣別與交貨條件（例如美元、FOB 基隆），品牌的工具算庫存時，才知道少訂一點要多付多少。品牌想少囤貨，小量那一段的價錢就是你接不接得到單的關鍵。"
+   },
+   {
+    "t": "保存期限寫「出貨時還剩幾天」",
+    "p": "品牌的計畫看的是貨到它倉庫後還能賣多久，所以寫「出貨時至少剩 ＿ 天」，不只寫總保存期限。包材沒有保存期限的，寫材料能放多久、批號怎麼追。"
+   },
+   {
+    "t": "產能寫上限，旺季另寫",
+    "p": "寫平常每月最多能做多少，再寫旺季（例如年節、中秋前）會少多少。這張表每月更新一次、旺季前再更新一次，不然數字過期，計畫工具排出來的單你也接不下。"
+   },
+   {
+    "t": "交期分三種、用文字表格",
+    "p": "打樣、首批、追加單各要幾個工作天，分開寫。整張分級表用網頁文字或試算表給，不要只放圖片或 PDF 掃描檔，對方的人或工具才能直接複製進系統。"
+   }
+  ],
+  "faq": [
+   {
+    "t": "它會跟台灣工廠下單嗎？",
+    "p": "OAASIS 是品牌用的計畫軟體，下單的是品牌，不是它。報導沒有提到台灣，客戶在歐洲與美國。本站沒有它客戶的供應商名單，不能保證。"
+   },
+   {
+    "t": "寫出最小訂購量會被壓價嗎？",
+    "p": "會被拿來比較，這是代價。但沒寫的話，對方只能猜或直接跳過你。分級表只寫數量與單價，不必寫成本與毛利。"
+   },
+   {
+    "t": "包材廠也適用嗎？",
+    "p": "適用。最小訂購量、交期、產能一樣要寫；保存期限換成材料能放多久與批號追溯。"
+   },
+   {
+    "t": "要怎麼跟這類品牌接觸？",
+    "p": "OAASIS 官網 oaasis.ai 有聯絡方式，本站和它沒有合作關係。你也可以用 LINE 跟我們登記，有海外品牌或新創在找食品、包材廠時先通知你。"
+   }
+  ],
+  "next_h": "你是食品或包材代工廠嗎？",
+  "next_p": "用 LINE 告訴我們你做什麼、最小訂購量、每月產能和所在縣市。免費，沒有你同意不會公開你的工廠。有海外品牌或新創在找這類工廠時，我們會通知你。",
+  "next": [
+   [
+    "用 LINE 登記",
+    "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%EF%BC%BF%EF%BC%BF%EF%BC%88%E9%A3%9F%E5%93%81%EF%BC%8F%E5%8C%85%E6%9D%90%EF%BC%89%E4%BB%A3%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E6%8E%A5%E6%B5%B7%E5%A4%96%E5%93%81%E7%89%8C%E7%9A%84%E5%96%AE%E3%80%82%E6%9C%80%E5%B0%8F%E8%A8%82%E8%B3%BC%E9%87%8F%EF%BC%9A%E3%80%80%E6%AF%8F%E6%9C%88%E7%94%A2%E8%83%BD%EF%BC%9A%E3%80%80%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%E3%80%80"
+   ],
+   [
+    "看 OAASIS 完整紀錄",
+    "../track.html#p3-8"
+   ],
+   [
+    "看其他在找工廠的新創",
+    "../index.html"
+   ],
+   [
+    "更多文章",
+    "index.html"
+   ]
+  ],
+  "next_src": "本頁整理公開資料，和 OAASIS、HGT Invest 沒有合作關係。"
+ },
+ "en": {
+  "title": "What should a Taiwan food or packaging supplier put in a quote? | SV Finds Taiwan",
+  "desc": "OAASIS (€7.4M raised) plans purchasing for mid-size consumer brands around capacity, storage, MOQ and shelf life. Ask Taiwan food and packaging suppliers for those numbers as a tiered table.",
+  "eyebrow": "Sourcing with AI planning",
+  "h1": "What should a Taiwan food or packaging supplier put in a quote?",
+  "cta": "Find Taiwan factories",
+  "cta_url": "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20food/packaging%20supplier&body=Hi%20B2BWorks%2C%0A%0AWe%20need%20a%20Taiwan%20food%20or%20packaging%20supplier.%0AProduct%3A%0AMOQ%20we%20can%20take%3A%0AMonthly%20volume%3A%0AShelf%20life%20needed%20at%20delivery%3A%0ATarget%20date%3A%0A",
+  "rail": [
+   "Answer",
+   "OAASIS",
+   "What to ask",
+   "FAQ",
+   "Next"
+  ],
+  "answer": "Four numbers your planning tool can use: MOQ tiers, lead time, monthly capacity, and remaining shelf life at shipment. OAASIS, a Dutch startup that announced €4.5M more on Dec 17 (€7.4M in total), plans purchasing and production for mid-size consumer brands, and its plans account for production capacity, storage, minimum order quantities and shelf life; customers cut inventory 20–30%, by the company's own count. Ask Taiwan food and packaging suppliers for those numbers as a tiered table so your plan can actually use them.",
+  "big": [
+   [
+    "€7.4M",
+    "OAASIS total raised"
+   ],
+   [
+    "4",
+    "constraints the plan uses"
+   ],
+   [
+    "20–30%",
+    "inventory cut, per company"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "Who is OAASIS"
+   ],
+   [
+    2,
+    "What to ask a supplier"
+   ],
+   [
+    3,
+    "Does it buy from Taiwan?"
+   ]
+  ],
+  "answer_src": "Sources: <a href=\"https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech.eu</a> (Dec 17, 2026: funding, constraints, customers), <a href=\"https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech Funding News</a> (founding year, 25 staff, founders, rollout time). The 20–30% figure is the company's own customer claim. Accessed Dec 21, 2026.",
+  "who": [
+   {
+    "t": "Who is OAASIS",
+    "dl": [
+     [
+      "HQ",
+      "Netherlands (city not disclosed)"
+     ],
+     [
+      "Founded",
+      "2024"
+     ],
+     [
+      "Team",
+      "25 (11 in Sept 2025)"
+     ],
+     [
+      "Founders",
+      "Wouter Samama (CEO), Lucas Koster; supply chain roles at P&amp;G and Kraft Heinz"
+     ]
+    ],
+    "src": "Source: <a href=\"https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech Funding News</a>. Accessed Dec 21, 2026."
+   },
+   {
+    "t": "Funding",
+    "dl": [
+     [
+      "This round",
+      "€4.5M from HGT Invest (round name not disclosed)"
+     ],
+     [
+      "Previous",
+      "€2.9M (Sept 2025)"
+     ],
+     [
+      "Total",
+      "€7.4M"
+     ],
+     [
+      "Next",
+      "From Benelux into Germany and the US"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech.eu</a>, <a href=\"https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech Funding News</a>. Accessed Dec 21, 2026."
+   },
+   {
+    "t": "Customers",
+    "dl": [
+     [
+      "Named",
+      "Lemonaid, Marcel's Green Soap, e-Luscious"
+     ],
+     [
+      "Others",
+      "Three more international customers, one in the US (unnamed)"
+     ],
+     [
+      "Focus",
+      "Mid-size consumer goods brands"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech.eu</a>, <a href=\"https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech Funding News</a>. Accessed Dec 21, 2026."
+   },
+   {
+    "t": "What it plans around",
+    "dl": [
+     [
+      "Forecast",
+      "Demand, then purchasing, production and inventory"
+     ],
+     [
+      "Constraints",
+      "Capacity, storage, MOQ, shelf life"
+     ],
+     [
+      "Rollout",
+      "6–20 weeks"
+     ],
+     [
+      "Result",
+      "Company says inventory fell 20–30%"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech.eu</a>, <a href=\"https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/\" target=\"_blank\" rel=\"noopener\">Tech Funding News</a>. Accessed Dec 21, 2026."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Price for three MOQ tiers",
+    "p": "Ask for unit prices at three quantities (for example 1,000 / 3,000 / 10,000), not one MOQ, with currency and shipping terms stated (for example USD, FOB Keelung or Taichung). If you plan to hold less stock, the small-tier price tells you what that costs."
+   },
+   {
+    "t": "Shelf life left at shipment",
+    "p": "Ask how many days of shelf life remain when goods leave the factory, not just total shelf life. For packaging, ask how long materials keep and how lots are traced."
+   },
+   {
+    "t": "Capacity, including peak season",
+    "p": "Ask for normal monthly capacity and how much it drops before Lunar New Year and Mid-Autumn. Ask the supplier to refresh the table monthly."
+   },
+   {
+    "t": "Three lead times, as text",
+    "p": "Sample, first order and repeat order lead times, in working days. Get the table as text or a spreadsheet, not an image, so it can go straight into your system."
+   }
+  ],
+  "faq": [
+   {
+    "t": "Does OAASIS buy from Taiwan?",
+    "p": "No. OAASIS is planning software; its brand customers place the orders. The reports do not mention Taiwan, and its customers are in Europe and the US."
+   },
+   {
+    "t": "Will suppliers share MOQ tiers?",
+    "p": "Ask for it in your first RFQ. A tiered table only shows quantities and prices, not the supplier's costs or margins."
+   },
+   {
+    "t": "Does this work for packaging?",
+    "p": "Yes. MOQ, lead time and capacity apply the same way; replace shelf life with material storage life and lot tracing."
+   },
+   {
+    "t": "How do I find a supplier?",
+    "p": "Email us the product, the MOQ you can take, monthly volume and the shelf life you need on arrival. We look for Taiwan factories that match. We are not affiliated with OAASIS."
+   }
+  ],
+  "next_h": "Need a Taiwan food or packaging supplier?",
+  "next_p": "Email us the product, MOQ, monthly volume and shelf life you need at delivery. We look for Taiwan factories that can quote in tiers.",
+  "next": [
+   [
+    "Email your request",
+    "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20food/packaging%20supplier&body=Hi%20B2BWorks%2C%0A%0AWe%20need%20a%20Taiwan%20food%20or%20packaging%20supplier.%0AProduct%3A%0AMOQ%20we%20can%20take%3A%0AMonthly%20volume%3A%0AShelf%20life%20needed%20at%20delivery%3A%0ATarget%20date%3A%0A"
+   ],
+   [
+    "See OAASIS's full record",
+    "../track.html?en#p3-8"
+   ],
+   [
+    "See other startups",
+    "../en.html"
+   ],
+   [
+    "More articles",
+    "index.html#en"
+   ]
+  ],
+  "next_src": "Compiled from public sources. Not affiliated with OAASIS or HGT Invest."
+ }
+}
