@@ -38,13 +38,16 @@ window.SITE = {
     { id: "oaasis", name: "OAASIS", sec: "3-8", x: 32, y: 90, needs: ["food","plastic","other"],
       zh: { buy: "替中型消費品牌用 AI 排採購與生產，會算進最小訂購量與產能", money: "累計 740 萬歐元", how: "供應商報價要寫清楚最小訂購量、產能與保存期限" },
       en: { buy: "AI purchase and production planning for mid-size consumer brands, built around MOQ and capacity", money: "€7.4M total", how: "Suppliers should state MOQ, capacity and shelf life up front" } },
+    { id: "aktoria", name: "Aktoria Robotics", sec: "1-5", x: 21, y: 54, needs: ["metal","elec","sew"],
+      zh: { buy: "在真實工廠、倉庫收機器人遠端操作與第一人稱影片資料", money: "種子輪 600 萬美元", how: "資料來自自己的部署與合作場地；錄前先確認客戶准不准錄、按哪種時數付錢" },
+      en: { buy: "Collects teleop and egocentric robot data in working factories and warehouses", money: "US$6M seed", how: "Uses its own deployments and partner sites; agree on filming rights and paid hours first" } },
     { id: "assemblean", name: "assemblean", sec: "2-7", x: 22, y: 6, needs: ["metal","elec","other"],
       zh: { buy: "AI 幾秒報價的整機代工，機構、電子、配線外包給歐洲與亞洲合作工廠", money: "A 輪 1,750 萬歐元", how: "報價把材料、工時、表面處理、測試分開列" },
       en: { buy: "AI-quoted contract manufacturing of complete machines, with partner factories in Europe and Asia", money: "€17.5M Series A", how: "Quote material, machining time, finishing and testing line by line" } }
   ],
   numbers: {
-    zh: [ { v: 22, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
-    en: [ { v: 22, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
+    zh: [ { v: 23, u: "家", l: "追蹤中的新創" }, { v: 3, u: "種", l: "工廠能接的生意" }, { v: 6, u: "百萬美元", l: "這類新創常見的種子輪" } ],
+    en: [ { v: 23, u: "", l: "startups tracked" }, { v: 3, u: "", l: "ways factories can earn" }, { v: 6, u: "M USD", l: "a typical seed round here" } ]
   },
   sections: [
     { id: "1", zh: "工廠影片換收入", en: "Factory video → income", subs: [
@@ -87,6 +90,16 @@ window.SITE = {
           { d: "2026-11-10", u: "https://fortune.com/2026/11/10/exclusive-in-the-race-for-robot-training-data-ex-meta-researchers-startup-turns-to-gig-workers-with-cameras/", s: "Fortune",
             zh: ["Memories.ai：付費請一般人戴相機錄做菜、上架、維修，累計募資 1,600 萬美元", "首月錄到逾 100 萬小時第一人稱影片，目標 2027 年 3 月前 1,000 萬小時。"],
             en: ["Memories.ai pays people to record cooking, shelving and repairs; US$16M raised", "1M+ hours in its first month; aims for 10M hours by March 2027."] }
+        ] },
+      { id: "1-5", zh: "Aktoria Robotics", en: "Aktoria Robotics",
+        kpis: { zh: [["600 萬美元","種子輪"],["約 50 人","團隊"],["1 萬小時+","每月可用資料"]], en: [["US$6M","Seed"],["~50","Team"],["10,000+ hrs","Usable data a month"]] },
+        rec: [
+          { d: "2026-12-15", u: "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec", s: "Analytics India Magazine",
+            zh: ["舊金山，種子輪 600 萬美元，Accel 領投，YC、Pioneer Fund、Duke Capital Partners 參與", "作業員遠端操作機械手臂與人形機器人，在工廠、倉庫、醫院、實驗室做真實任務，收遠端操作、人工介入、第一人稱影片、手持夾爪 4 種資料；約 50 人多在印度，資料來自自己部署與合作場地，沒有提到台灣。"],
+            en: ["San Francisco; US$6M seed led by Accel with YC, Pioneer Fund and Duke Capital Partners", "Operators remotely run arms and humanoids on real tasks in factories, warehouses, hospitals and labs, capturing teleop, intervention, egocentric video and handheld-gripper data. ~50 staff, mostly in India; uses its own deployments and partner sites; Taiwan not mentioned."] },
+          { d: "2026-12-15", u: "https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/", s: "Forbes",
+            zh: ["成立約半年，每月交出逾 1 萬小時通過品質檢查的資料", "公司說已獲利、每週簽約營收六位數美元（未經第三方驗證）；客戶名稱未公開。"],
+            en: ["About six months old; delivers 10,000+ hours a month that pass quality checks", "Says it is profitable with six figures of weekly contracted revenue (unverified); customers unnamed."] }
         ] }
     ] },
     { id: "2", zh: "AI 幫買方找工廠", en: "AI sourcing", subs: [
@@ -234,7 +247,7 @@ window.SITE = {
     ] }
   ],
   bottom: [
-    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-21 新文章：品牌用 AI 排採購（OAASIS），食品包材代工廠報價要寫哪 4 個數字", "2026-12-20 新增 assemblean：德國 AI 整機代工，找歐洲與亞洲合作工廠；台灣加工廠報價怎麼寫，看今天的文章", "2026-12-20 新增 OAASIS：荷蘭新創替消費品牌用 AI 排採購，會算進你的最小訂購量；另一篇：怎麼讓買方的 AI 找得到你的工廠", "2026-12-19 新增 Autofac：美國管路新創，說檢驗占一半以上工時；台灣彎管廠怎麼接，看今天的文章", "2026-12-18 新增 Uptool：幫美國加工廠用 AI 幾分鐘報價；台灣工廠要多快回，看今天的文章", "2026-12-18 新增 Nexus Additive：金屬 3D 列印邊印邊抓瑕疵，種子輪 460 萬美元", "2026-12-17 新增 Rapidflare、Flexxbotics：兩家都在 12/16 宣布種子輪", "2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 21, 2026: new article: what to ask a Taiwan food or packaging supplier for when you plan with AI (OAASIS)", "Dec 20, 2026: added assemblean, a German AI contract manufacturer using partner factories in Europe and Asia; new article on how these platforms choose suppliers", "Dec 20, 2026: added OAASIS, AI purchase planning for consumer brands; new article: can AI find the right Taiwan factory?", "Dec 19, 2026: added Autofac, a US fluid-line startup that says inspection is over half the work; see where to get fluid lines made", "Dec 18, 2026: added Uptool, AI quoting for US machine shops; see how fast Taiwan shops answer RFQs", "Dec 18, 2026: added Nexus Additive, in-process defect detection for metal 3D printing (US$4.6M seed)", "Dec 17, 2026: added Rapidflare and Flexxbotics, both with seed rounds announced Dec 16", "Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
+    { zh: "最新動態", en: "Latest", items: { zh: ["2026-12-21 新文章：工廠可以賣機器人訓練資料嗎？錄影前先確認 4 件事（Aktoria Robotics）", "2026-12-21 新增 Aktoria Robotics：舊金山，種子輪 600 萬美元，在真實工廠收機器人資料", "2026-12-21 新文章：品牌用 AI 排採購（OAASIS），食品包材代工廠報價要寫哪 4 個數字", "2026-12-20 新增 assemblean：德國 AI 整機代工，找歐洲與亞洲合作工廠；台灣加工廠報價怎麼寫，看今天的文章", "2026-12-20 新增 OAASIS：荷蘭新創替消費品牌用 AI 排採購，會算進你的最小訂購量；另一篇：怎麼讓買方的 AI 找得到你的工廠", "2026-12-19 新增 Autofac：美國管路新創，說檢驗占一半以上工時；台灣彎管廠怎麼接，看今天的文章", "2026-12-18 新增 Uptool：幫美國加工廠用 AI 幾分鐘報價；台灣工廠要多快回，看今天的文章", "2026-12-18 新增 Nexus Additive：金屬 3D 列印邊印邊抓瑕疵，種子輪 460 萬美元", "2026-12-17 新增 Rapidflare、Flexxbotics：兩家都在 12/16 宣布種子輪", "2026-12-17 新增 Loombotic：公開線束報價，隔離線和多芯線它不做", "2026-12-16 新增 JISHIN：韓國新創，用 AI 幫工廠排生產計畫", "2026-12-16 Vision Lab 合作工廠合計賺逾 100 萬美元授權收入", "2026-12-16 開站：追蹤 13 家在找工廠或工廠數據的新創", "2026-12-15 數位時代報導 Hermai 向數十間台灣工廠買影片"], en: ["Dec 21, 2026: new article: can a factory sell robot training data? 4 checks before recording (Aktoria Robotics)", "Dec 21, 2026: added Aktoria Robotics, San Francisco, US$6M seed, collects robot data in working factories", "Dec 21, 2026: new article: what to ask a Taiwan food or packaging supplier for when you plan with AI (OAASIS)", "Dec 20, 2026: added assemblean, a German AI contract manufacturer using partner factories in Europe and Asia; new article on how these platforms choose suppliers", "Dec 20, 2026: added OAASIS, AI purchase planning for consumer brands; new article: can AI find the right Taiwan factory?", "Dec 19, 2026: added Autofac, a US fluid-line startup that says inspection is over half the work; see where to get fluid lines made", "Dec 18, 2026: added Uptool, AI quoting for US machine shops; see how fast Taiwan shops answer RFQs", "Dec 18, 2026: added Nexus Additive, in-process defect detection for metal 3D printing (US$4.6M seed)", "Dec 17, 2026: added Rapidflare and Flexxbotics, both with seed rounds announced Dec 16", "Dec 17, 2026: added Loombotic, a wire harness maker with public prices", "Dec 16, 2026: added JISHIN, a Korean startup using AI to plan factory production", "Dec 16, 2026: Vision Lab partner factories have earned over US$1M combined", "Dec 16, 2026: site launched with 13 startups tracked", "Dec 15, 2026: Hermai reported buying footage from dozens of Taiwan factories"] } },
     { zh: "常見問題", en: "FAQ", items: { zh: ["登記要錢嗎？不用。", "會公開我的工廠嗎？不會，只有你同意才會介紹給新創。", "大公司的新聞會收嗎？只收規模和台灣中小工廠接近、真的可能合作的新創。"], en: ["Is it free? Yes.", "Will my company be public? No, only shared with your consent.", "Do you cover big companies? No — only startups small enough to actually partner with Taiwan SMEs."] } },
     { zh: "資料來源與方法", en: "Sources & method", items: { zh: ["每筆紀錄附日期與原始報導連結。", "募資金額照公開報導，未公開就寫未公開，不估算。", "每天更新。"], en: ["Every record links to its original report.", "Funding figures as publicly reported; undisclosed means undisclosed.", "Updated daily."] } }
   ]
