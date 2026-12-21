@@ -1,0 +1,388 @@
+{
+ "slug": "factory-robot-training-data-checklist",
+ "date": "2026-12-21",
+ "zh": {
+  "title": "工廠可以賣機器人訓練資料嗎？錄影前先確認 4 件事｜矽谷找台廠",
+  "desc": "可以，但買方多半只付「驗收通過」的時數。舊金山新創 Aktoria Robotics 12 月 15 日宣布種子輪 600 萬美元，每月交出逾 1 萬小時可用的機器人資料。台灣中小工廠先確認客戶合約准不准錄、畫面有沒有機密、驗收標準、按哪種時數算錢。",
+  "eyebrow": "工廠影片換收入・Aktoria Robotics",
+  "h1": "工廠可以賣機器人訓練資料嗎？錄影前先確認 4 件事",
+  "cta": "用 LINE 登記",
+  "cta_url": "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%EF%BC%BF%EF%BC%BF%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%A8%93%E7%B7%B4%E8%B3%87%E6%96%99%E3%80%82%E5%8F%AF%E4%BB%A5%E9%8C%84%E7%9A%84%E5%B7%A5%E7%AB%99%EF%BC%9A%E3%80%80%E5%AE%A2%E6%88%B6%E5%90%88%E7%B4%84%E5%87%86%E4%B8%8D%E5%87%86%E9%8C%84%E5%BD%B1%EF%BC%9A%E3%80%80%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A",
+  "rail": [
+   "答案",
+   "Aktoria",
+   "錄前 4 件事",
+   "常問",
+   "下一步"
+  ],
+  "answer": "可以，但先談清楚「算錢的是哪一種時數」。舊金山新創 Aktoria Robotics（12 月 15 日宣布種子輪 600 萬美元，Accel 領投）讓作業員遠端操作機器人在工廠、倉庫做真實任務，每月交出逾 1 萬小時「通過品質檢查」的資料；資料商 DexSet 估算第一人稱影片有 15–30% 會被退件。台灣工廠錄影前先確認 4 件事：客戶合約准不准錄、畫面有沒有機密、驗收標準、按錄到還是通過的時數付錢。",
+  "big": [
+   [
+    "600 萬美元",
+    "Aktoria 種子輪"
+   ],
+   [
+    "1 萬小時+",
+    "每月可用資料"
+   ],
+   [
+    "15–30%",
+    "第一人稱影片退件率（估算）"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "Aktoria 是誰"
+   ],
+   [
+    2,
+    "錄前 4 件事"
+   ],
+   [
+    3,
+    "台灣有誰在做"
+   ]
+  ],
+  "answer_src": "來源：<a href=\"https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec\" target=\"_blank\" rel=\"noopener\">Analytics India Magazine</a>（2026-12-15，募資、4 種資料、約 50 人）、<a href=\"https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/\" target=\"_blank\" rel=\"noopener\">Forbes</a>（每月逾 1 萬小時可用資料）、<a href=\"https://dexset.ai/blogs/robot-training-data-costs-pricing-complete-2026/\" target=\"_blank\" rel=\"noopener\">DexSet</a>（資料商自己的成本估算，2026-07，不是公開報價）。查閱日 2026-12-21。",
+  "who": [
+   {
+    "t": "Aktoria 是誰",
+    "dl": [
+     [
+      "總部",
+      "美國舊金山，作業中心在印度諾伊達"
+     ],
+     [
+      "成立",
+      "2026 年（YC 2026 夏季）"
+     ],
+     [
+      "團隊",
+      "約 50 人，多在印度，計畫一年內到約 300 人"
+     ],
+     [
+      "創辦人",
+      "Jaskaran Singh Walia（執行長）、Shreenabh Agrawal"
+     ]
+    ],
+    "src": "來源：<a href=\"https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec\" target=\"_blank\" rel=\"noopener\">Analytics India Magazine</a>、<a href=\"https://en.wowtale.net/2026/12/16/236491/\" target=\"_blank\" rel=\"noopener\">WOWTALE</a>。查閱日 2026-12-21。"
+   },
+   {
+    "t": "募資與營收",
+    "dl": [
+     [
+      "這一輪",
+      "種子輪 600 萬美元，Accel 領投"
+     ],
+     [
+      "參與",
+      "Y Combinator、Pioneer Fund、Duke Capital Partners、天使"
+     ],
+     [
+      "營收",
+      "公司說已獲利，每週簽約營收六位數美元（未經第三方驗證）"
+     ],
+     [
+      "客戶",
+      "機器人基礎模型與部署公司，名稱未公開"
+     ]
+    ],
+    "src": "來源：<a href=\"https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec\" target=\"_blank\" rel=\"noopener\">Analytics India Magazine</a>、<a href=\"https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/\" target=\"_blank\" rel=\"noopener\">Forbes</a>。查閱日 2026-12-21。"
+   },
+   {
+    "t": "它收哪 4 種資料",
+    "dl": [
+     [
+      "遠端操作",
+      "人在遠端操控機械手臂、人形機器人做事"
+     ],
+     [
+      "人工介入",
+      "機器人卡住時人接手的片段"
+     ],
+     [
+      "第一人稱影片",
+      "從作業者眼睛高度錄的手部動作"
+     ],
+     [
+      "手持夾爪",
+      "人拿著和機器人一樣的夾爪做動作"
+     ]
+    ],
+    "src": "來源：<a href=\"https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec\" target=\"_blank\" rel=\"noopener\">Analytics India Magazine</a>、<a href=\"https://en.wowtale.net/2026/12/16/236491/\" target=\"_blank\" rel=\"noopener\">WOWTALE</a>。場地：自己的部署與合作夥伴，工廠、倉庫、醫院、實驗室，沒有提到台灣。查閱日 2026-12-21。"
+   },
+   {
+    "t": "台灣有誰在做",
+    "dl": [
+     [
+      "和椿",
+      "12 月 16 日啟用 250 坪的機器人資料收集中心"
+     ],
+     [
+      "怎麼收",
+      "動作捕捉衣、多相機、VR 遠端操作"
+     ],
+     [
+      "怎麼賣",
+      "只賣資料集，或連模型訓練一起交"
+     ],
+     [
+      "價格",
+      "報導沒有寫"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.mirrormedia.mg/external/setn_1956939\" target=\"_blank\" rel=\"noopener\">鏡週刊轉載三立新聞</a>（2026-12-16）。和椿是上市公司，不是本站追蹤的新創，只當台灣現況參考。查閱日 2026-12-21。"
+   }
+  ],
+  "steps": [
+   {
+    "t": "1. 客戶合約准不准錄",
+    "p": "先翻代工合約與保密協議，有沒有禁止在產線攝影或對外提供影像。品牌客戶的料號、圖面常常是禁止外流的；不確定就只錄自家產品或公版製程的工站，不要先錄再問。"
+   },
+   {
+    "t": "2. 畫面裡有沒有機密",
+    "p": "錄之前先試拍 1 分鐘，自己看一遍：客戶標籤、圖面、螢幕上的訂單、同事的臉。車縫廠要特別看桌上的版型、還沒上市的款式與布標。能遮就遮，遮不掉的工站就不列進可錄清單。作業員本人要簽同意書，寫清楚影像給誰、用多久。"
+   },
+   {
+    "t": "3. 驗收標準先拿到手",
+    "p": "問買方：怎樣的片段算合格（光線、遮擋、手有沒有出鏡、一段要多長）。業界估算第一人稱影片有 15–30% 會被退，油汙、反光、手被擋住都是常見原因。先固定補光、固定機位，試錄一批送驗，再談量。"
+   },
+   {
+    "t": "4. 按哪種時數算錢",
+    "p": "Aktoria 對外說的是「通過品質檢查」的時數。工廠要問清楚：付錢算錄到的時數還是通過的時數、退件會不會說原因、試錄那批算不算錢。把機器卡住、作業員排除異常的片段也問問看要不要，Aktoria 本身就把「人工介入」當成一種資料在賣。"
+   }
+  ],
+  "faq": [
+   {
+    "t": "Aktoria 會跟台灣工廠合作嗎？",
+    "p": "報導只說資料來自自己的部署與合作夥伴，作業員網絡在印度、墨西哥、美國，沒有提到台灣。本站和它沒有合作關係，不能保證。"
+   },
+   {
+    "t": "一小時資料能賣多少？",
+    "p": "沒有公開的工廠收購價。資料商 DexSet 自己估的成本是第一人稱影片每小時 15–40 美元、遠端操作每小時 28–60 美元，這是成本不是售價。另一家新創 Vision Lab 說 2,000 多家合作工廠合計賺逾 100 萬美元，平均一家約 500 美元（本站換算）。"
+   },
+   {
+    "t": "一定要先買機器人嗎？",
+    "p": "不一定。第一人稱影片與手持夾爪只要相機和夾具；遠端操作才需要機器人，通常由資料公司帶設備進場。"
+   },
+   {
+    "t": "會不會把技術教給競爭對手？",
+    "p": "有可能，這是代價。只錄公版、非機密的工站，合約寫清楚資料用途與能不能轉賣，比較安全。"
+   }
+  ],
+  "next_h": "你的工廠有可以錄的工站嗎？",
+  "next_p": "結論：先把可以錄的工站、客戶准不准錄、每月能錄幾小時寫下來，再談價錢。用 LINE 告訴我們這 3 件事和所在縣市，免費，沒有你同意不會公開你的工廠；有機器人資料新創在找場地時，我們會通知你。",
+  "next": [
+   [
+    "用 LINE 登記",
+    "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%EF%BC%BF%EF%BC%BF%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%A8%93%E7%B7%B4%E8%B3%87%E6%96%99%E3%80%82%E5%8F%AF%E4%BB%A5%E9%8C%84%E7%9A%84%E5%B7%A5%E7%AB%99%EF%BC%9A%E3%80%80%E5%AE%A2%E6%88%B6%E5%90%88%E7%B4%84%E5%87%86%E4%B8%8D%E5%87%86%E9%8C%84%E5%BD%B1%EF%BC%9A%E3%80%80%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A"
+   ],
+   [
+    "看 Aktoria 完整紀錄",
+    "../track.html#p1-5"
+   ],
+   [
+    "看其他在找工廠的新創",
+    "../index.html"
+   ],
+   [
+    "更多文章",
+    "index.html"
+   ]
+  ],
+  "next_src": "本頁整理公開資料，和 Aktoria Robotics、Accel、和椿沒有合作關係。"
+ },
+ "en": {
+  "title": "Can a factory sell robot training data? 4 checks before you record | SV Finds Taiwan",
+  "desc": "Yes, but buyers usually pay for accepted hours. Aktoria Robotics raised a US$6M seed on Dec 15, 2026 and delivers 10,000+ usable hours of robot data a month. What Taiwan factory sites and robot-data startups should agree on first.",
+  "eyebrow": "Factory video · Aktoria",
+  "h1": "Can a factory sell robot training data? 4 checks before you record",
+  "cta": "Find Taiwan factory sites",
+  "cta_url": "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20sites%20for%20robot%20data&body=Hi%20B2BWorks%2C%0A%0AWe%20collect%20robot%20training%20data%20and%20want%20Taiwan%20factory%20sites.%0AData%20type%20%28teleop%20/%20egocentric%20video%20/%20UMI%29%3A%0ATasks%3A%0AHours%20needed%20per%20month%3A%0AHow%20we%20pay%20%28raw%20or%20accepted%20hours%29%3A%0ATarget%20start%3A%0A",
+  "rail": [
+   "Answer",
+   "Aktoria",
+   "4 checks",
+   "FAQ",
+   "Next"
+  ],
+  "answer": "Yes, but agree first on which hours are paid. Aktoria Robotics (US$6M seed, Dec 15, 2026) runs robots remotely on real factory tasks and sells 10,000+ quality-checked hours a month; vendor DexSet puts egocentric-video rejection at 15–30%. Before recording, settle 4 things: filming rights, secrets in frame, acceptance standard, raw vs. accepted hours.",
+  "big": [
+   [
+    "US$6M",
+    "Aktoria seed"
+   ],
+   [
+    "10k+ hrs",
+    "Usable data/month"
+   ],
+   [
+    "15–30%",
+    "Video rejected (est.)"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "Aktoria"
+   ],
+   [
+    2,
+    "4 checks"
+   ],
+   [
+    3,
+    "Taiwan today"
+   ]
+  ],
+  "answer_src": "Sources: <a href=\"https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec\" target=\"_blank\" rel=\"noopener\">Analytics India Magazine</a> (funding, data types), <a href=\"https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/\" target=\"_blank\" rel=\"noopener\">Forbes</a>, <a href=\"https://dexset.ai/blogs/robot-training-data-costs-pricing-complete-2026/\" target=\"_blank\" rel=\"noopener\">DexSet</a> (cost model). Accessed Dec 21.",
+  "who": [
+   {
+    "t": "Who is Aktoria",
+    "dl": [
+     [
+      "HQ",
+      "San Francisco; operations center in Noida, India"
+     ],
+     [
+      "Founded",
+      "2026 (YC Summer 2026)"
+     ],
+     [
+      "Team",
+      "About 50, mostly in India; plans ~300 within a year"
+     ],
+     [
+      "Founders",
+      "Jaskaran Singh Walia (CEO), Shreenabh Agrawal"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec\" target=\"_blank\" rel=\"noopener\">Analytics India Magazine</a>, <a href=\"https://en.wowtale.net/2026/12/16/236491/\" target=\"_blank\" rel=\"noopener\">WOWTALE</a>. Accessed Dec 21, 2026."
+   },
+   {
+    "t": "Funding and revenue",
+    "dl": [
+     [
+      "Round",
+      "US$6M seed led by Accel"
+     ],
+     [
+      "Also in",
+      "Y Combinator, Pioneer Fund, Duke Capital Partners, angels"
+     ],
+     [
+      "Revenue",
+      "Says it is profitable with six figures of contracted revenue a week (unverified)"
+     ],
+     [
+      "Customers",
+      "Robot foundation-model and deployment companies, unnamed"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec\" target=\"_blank\" rel=\"noopener\">Analytics India Magazine</a>, <a href=\"https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/\" target=\"_blank\" rel=\"noopener\">Forbes</a>. Accessed Dec 21, 2026."
+   },
+   {
+    "t": "The 4 data types",
+    "dl": [
+     [
+      "Teleoperation",
+      "A remote operator drives an arm or humanoid"
+     ],
+     [
+      "Intervention",
+      "A human takes over when the robot gets stuck"
+     ],
+     [
+      "Egocentric video",
+      "Hands-on work filmed from eye level"
+     ],
+     [
+      "Handheld gripper",
+      "A person works with the same gripper the robot uses"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec\" target=\"_blank\" rel=\"noopener\">Analytics India Magazine</a>, <a href=\"https://en.wowtale.net/2026/12/16/236491/\" target=\"_blank\" rel=\"noopener\">WOWTALE</a>. Sites: its own deployments and partners in factories, warehouses, hospitals and labs; Taiwan not mentioned. Accessed Dec 21, 2026."
+   },
+   {
+    "t": "Who's doing it in Taiwan",
+    "dl": [
+     [
+      "Aurotek (和椿)",
+      "Opened a 250-ping (~830 m²) robot data collection center on Dec 16, 2026"
+     ],
+     [
+      "How",
+      "Motion-capture suits, multi-camera rigs, VR teleoperation"
+     ],
+     [
+      "Sells",
+      "Datasets alone, or datasets plus model training"
+     ],
+     [
+      "Price",
+      "Not reported"
+     ]
+    ],
+    "src": "Source: <a href=\"https://www.mirrormedia.mg/external/setn_1956939\" target=\"_blank\" rel=\"noopener\">Mirror Media, via SETN</a> (Dec 16, 2026). Aurotek is a listed automation company, not a startup we track; shown for context. Accessed Dec 21, 2026."
+   }
+  ],
+  "steps": [
+   {
+    "t": "1. Does the contract allow filming?",
+    "p": "Many Taiwan factories make parts for brand customers whose contracts ban filming or sharing images of their parts and drawings. Startups should ask for stations running the factory's own products or generic processes, and get that confirmed in writing before any camera goes up."
+   },
+   {
+    "t": "2. Is anything confidential in frame?",
+    "p": "Shoot a one-minute test and review it together: customer labels, drawings, order screens, coworkers' faces. Mask what you can and drop stations you can't. Each operator should sign consent that says who gets the footage and for how long."
+   },
+   {
+    "t": "3. Share the acceptance standard up front",
+    "p": "Tell the site what passes: lighting, occlusion, hands in frame, clip length. One vendor model puts egocentric rejection at 15–30%, often from oil, glare and blocked hands. Fix lighting and camera mounts, run a pilot batch, then scale."
+   },
+   {
+    "t": "4. Raw hours or accepted hours?",
+    "p": "Aktoria talks about hours that pass quality checks. Agree whether the factory is paid on recorded or accepted hours, whether rejections come with reasons, and whether the pilot is paid. Ask about failure-and-recovery clips too: Aktoria sells human interventions as their own data type."
+   }
+  ],
+  "faq": [
+   {
+    "t": "Does Aktoria work with Taiwan factories?",
+    "p": "Reports say its data comes from its own deployments and partners, with operators in India, Mexico and the US. Taiwan isn't mentioned. We have no relationship with Aktoria."
+   },
+   {
+    "t": "What is an hour of data worth?",
+    "p": "No public factory payout rates exist. DexSet's own cost model puts egocentric video at US$15–40 an hour and teleoperation at US$28–60 per raw hour; those are costs, not prices. Vision Lab says 2,000+ partner factories have earned over US$1M combined, about US$500 each on average (our arithmetic)."
+   },
+   {
+    "t": "Does the factory need robots?",
+    "p": "No. Egocentric video and handheld grippers need only cameras and fixtures. Teleoperation needs robots, usually brought in by the data company."
+   },
+   {
+    "t": "Why Taiwan?",
+    "p": "Taiwan has many small, high-mix factories in metalwork, electronics assembly and sewing, where tasks vary job to job. Whether that variety is what a given robot team needs is for each buyer to judge; ask for a pilot."
+   }
+  ],
+  "next_h": "Looking for factory sites in Taiwan?",
+  "next_p": "Takeaway: agree on stations, filming permission and paid hours before you price anything. Email us the data type, tasks and hours you need; we'll tell you which Taiwan factories have registered and can film, with their consent.",
+  "next": [
+   [
+    "Email your request",
+    "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20sites%20for%20robot%20data&body=Hi%20B2BWorks%2C%0A%0AWe%20collect%20robot%20training%20data%20and%20want%20Taiwan%20factory%20sites.%0AData%20type%20%28teleop%20/%20egocentric%20video%20/%20UMI%29%3A%0ATasks%3A%0AHours%20needed%20per%20month%3A%0AHow%20we%20pay%20%28raw%20or%20accepted%20hours%29%3A%0ATarget%20start%3A%0A"
+   ],
+   [
+    "See Aktoria's full record",
+    "../track.html?en#p1-5"
+   ],
+   [
+    "See other startups",
+    "../en.html"
+   ],
+   [
+    "More articles",
+    "index.html#en"
+   ]
+  ],
+  "next_src": "Compiled from public reports. We have no relationship with Aktoria Robotics, Accel or Aurotek (和椿)."
+ }
+}
