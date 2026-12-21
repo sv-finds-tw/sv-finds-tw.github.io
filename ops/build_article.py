@@ -39,7 +39,7 @@ def two(items,sec):
 def page(D,L):
     d=D[L];en=L=='en';slug=D['slug'];f={'zh':f'a/{slug}.html','en':f'a/en-{slug}.html'}
     cta=d['cta_url']
-    ld=[{"@type":"Article","headline":d['h1'],"description":d['desc'],"inlanguage":None,"datePublished":D['date'],"dateModified":D.get('mod',D['date']),"mainEntityOfPage":B+f[L],"author":{"@type":"Organization","name":"B2BWorks","url":"https://b2bworks.ai/"},"publisher":{"@type":"Organization","name":"B2BWorks","url":"https://b2bworks.ai/"},"articleBody":plain(d['answer'])},
+    ld=[{"@type":"Article","headline":d['h1'],"description":d['desc'],"inlanguage":None,"datePublished":D['date'],"dateModified":D.get('mod',D['date']),"mainEntityOfPage":B+f[L],"author":({"@type":"Person","name":"Bin Chang","alternateName":"張原賓","url":B+"author-en.html"} if en else {"@type":"Person","name":"張原賓","alternateName":"Bin Chang","url":B+"author.html"}),"publisher":{"@type":"Organization","name":"B2BWorks","url":"https://b2bworks.ai/"},"articleBody":plain(d['answer'])},
         {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q['t'],"acceptedAnswer":{"@type":"Answer","text":plain(q['p'])}} for q in d['faq']]}]
     del ld[0]["inlanguage"]; ld[0]["inLanguage"]='en' if en else 'zh-TW'
     rail=''.join(f'<button data-go="{i}"><b>{i+1}</b>{e(x)}</button>' for i,x in enumerate(d['rail']))
@@ -55,7 +55,7 @@ def page(D,L):
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":ld},ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body>
 <header><a href="../{'en.html' if en else 'index.html'}">← {'SV Finds Taiwan' if en else '矽谷找台廠'}</a><div><a class="pill lang" href="{'' if en else 'en-'}{slug}.html">{'中文' if en else 'English'}</a><a class="pill cta" href="{e(cta)}">{e(d['cta'])}</a></div></header>
-<nav class="rail">{rail}</nav><div><p class="eb">{e(d['eyebrow'])}</p><h1>{e(d['h1'])}</h1></div>
+<nav class="rail">{rail}</nav><div><p class="eb">{e(d['eyebrow'])}・{('Published '+D['date']+(' · Updated '+D['mod'] if D.get('mod') and D['mod']!=D['date'] else '')+' · Editor: <a href="../author-en.html" rel="author" style="color:inherit;text-decoration:underline">Bin Chang</a>') if en else ('發布 '+D['date']+('・更新 '+D['mod'] if D.get('mod') and D['mod']!=D['date'] else '')+'・負責人：<a href="../author.html" rel="author" style="color:inherit;text-decoration:underline">張原賓</a>')}</p><h1>{e(d['h1'])}</h1></div>
 <main><section class="st on"><div class="card solo"><p class="lead">{d['answer']}</p><div class="big">{big}</div><div class="row">{jump}</div><p class="src">{d['answer_src']}</p></div></section>
 {two(d['who'],1)}{two(d['steps'],2)}{two(d['faq'],3)}
 <section class="st"><div class="card solo"><h2>{e(d['next_h'])}</h2><p>{d['next_p']}</p><div class="row">{nxt}</div><p class="src">{d['next_src']}</p></div></section></main>

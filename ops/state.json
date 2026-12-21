@@ -30,7 +30,7 @@
  },
  "line": "@119czdud（賦展 LINE，工廠登記）",
  "mail": "bin@flowchaintech.com（英文頁新創詢問）",
- "startups_tracked": 21,
+ "startups_tracked": 23,
  "topics_done": [
   "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
   "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）",
@@ -39,14 +39,14 @@
   "Autofac 管路新創：檢驗占一半以上工時，台灣彎管廠出貨附檢驗紀錄（中英文章）",
   "怎麼讓買方的 AI 找得到你的工廠：規格寫成網頁文字表格、每月自己問 AI 10 題（Rapidflare Rapidbench 17%／48%／約 92%；中英文章）",
   "AI 生產平台怎麼挑代工廠：assemblean 報價對照供應商成本，台灣加工廠報價分項列＋三段價（中英文章）",
-  "食品包材代工廠報價要寫哪些數字：OAASIS（荷蘭，累計 740 萬歐元）AI 排計畫會算產能、倉容、最小訂購量、保存期限；報價寫 3 段 MOQ＋幣別 FOB、出貨時剩餘效期、月產能含旺季、3 種交期（中英文章）"
+  "食品包材代工廠報價要寫哪些數字：OAASIS（荷蘭，累計 740 萬歐元）AI 排計畫會算產能、倉容、最小訂購量、保存期限；報價寫 3 段 MOQ＋幣別 FOB、出貨時剩餘效期、月產能含旺季、3 種交期（中英文章）",
+  "工廠可以賣機器人訓練資料嗎：Aktoria Robotics（舊金山，種子輪 600 萬美元，每月逾 1 萬小時可用資料）；錄前確認客戶合約、畫面機密、驗收標準、按錄到或通過的時數付錢；台灣和椿 12/16 啟用 250 坪資料收集中心（中英文章）"
  ],
  "topics_plan": [
   "CNC／鈑金打樣多少錢、多久（要先找到公開報價）",
   "Allus AI 工廠影片抓瑕疵、按廠收月費",
   "Bloom 幫無人機機器人公司找零件廠",
   "Forgepoint 工廠 AI 報價",
-  "錄影前要準備什麼（SOP、同意書、遮機密）",
   "SixSense 良率 AI 進台灣",
   "NCredible 食品廠生管 AI",
   "Atmospheric AI 買方算應有成本",
@@ -203,7 +203,8 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）"
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "asof": ""
   },
   {
    "d": "2026-12-16",
@@ -219,7 +220,8 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）"
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "asof": ""
   },
   {
    "d": "2026-12-17",
@@ -234,7 +236,8 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）"
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "asof": ""
   },
   {
    "d": "2026-12-17",
@@ -250,7 +253,8 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）"
+   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "asof": ""
   },
   {
    "d": "2026-12-18",
@@ -298,7 +302,8 @@
      }
     },
     "claude_check": "時差用程式算過（美西冬 16／夏 15、美東冬 13／夏 12 小時）；Gemini 說「週五詢價會到週一晚間」「常超過 24 小時」經計算不成立，未採用；採用 ChatGPT 建議：不說「任何時區」、改說可能錯過下一個上班日的第一輪比價、註明 67% 是 2020 年調查"
-   }
+   },
+   "asof": ""
   },
   {
    "d": "2026-12-18",
@@ -346,7 +351,8 @@
      }
     },
     "claude_check": "時差用程式算過（美西冬 16／夏 15、美東冬 13／夏 12 小時）；Gemini 說「週五詢價會到週一晚間」「常超過 24 小時」經計算不成立，未採用；採用 ChatGPT 建議：不說「任何時區」、改說可能錯過下一個上班日的第一輪比價、註明 67% 是 2020 年調查"
-   }
+   },
+   "asof": ""
   },
   {
    "d": "2026-12-19",
@@ -383,7 +389,8 @@
      "有人搜": "中文標題偏新聞，英文用 where can … get fluid lines made 問句",
      "能追蹤": "Autofac 2027 開工、認證、第一個具名客戶"
     }
-   }
+   },
+   "asof": ""
   },
   {
    "d": "2026-12-19",
@@ -420,7 +427,8 @@
      "有人搜": "中文標題偏新聞，英文用 where can … get fluid lines made 問句",
      "能追蹤": "Autofac 2027 開工、認證、第一個具名客戶"
     }
-   }
+   },
+   "asof": ""
   },
   {
    "d": "2026-12-20",
@@ -457,7 +465,8 @@
      }
     },
     "claude_check": "Rapidbench 116 題、2,130 項產品、17%／48%／約 92% 已在 Fireworks AI 基準頁查證；新聞稿寫「超過 90%」；ChatGPT 指出的弱點（題目是 NVIDIA 實體 AI 電子產品、不能直接套到 CNC）已寫進文章"
-   }
+   },
+   "asof": ""
   },
   {
    "d": "2026-12-20",
@@ -494,7 +503,8 @@
      }
     },
     "claude_check": "Rapidbench 116 題、2,130 項產品、17%／48%／約 92% 已在 Fireworks AI 基準頁查證；新聞稿寫「超過 90%」；ChatGPT 指出的弱點（題目是 NVIDIA 實體 AI 電子產品、不能直接套到 CNC）已寫進文章"
-   }
+   },
+   "asof": ""
   },
   {
    "d": "2026-12-20",
@@ -523,7 +533,8 @@
     ],
     "score": null,
     "note": "未完整辯論：只問 ChatGPT 1 輪，Gemini、Grok 未開（前幾趟被自動模式擋下）；Claude 照四條件自審：原創（未見同角度中文文）、可查證（數字皆來自 Tech.eu／Tech Funding News／Trending Topics）、有人搜（代工廠 怎麼接單）、能追蹤（assemblean 擴張與供應商）"
-   }
+   },
+   "asof": ""
   },
   {
    "d": "2026-12-20",
@@ -552,7 +563,8 @@
     ],
     "score": null,
     "note": "未完整辯論：只問 ChatGPT 1 輪，Gemini、Grok 未開（前幾趟被自動模式擋下）；Claude 照四條件自審：原創（未見同角度中文文）、可查證（數字皆來自 Tech.eu／Tech Funding News／Trending Topics）、有人搜（代工廠 怎麼接單）、能追蹤（assemblean 擴張與供應商）"
-   }
+   },
+   "asof": ""
   },
   {
    "d": "2026-12-21",
@@ -612,6 +624,74 @@
      "能追蹤": 8
     },
     "note": "未完整辯論：ChatGPT 輸入框有別的排程未送出的草稿，第一次送出併到那段草稿、回答答非所問，之後不覆蓋該草稿；Grok 送出被自動模式擋下"
+   }
+  },
+  {
+   "d": "2026-12-21",
+   "url": "https://sv-finds-tw.github.io/a/factory-robot-training-data-checklist.html",
+   "title": "工廠可以賣機器人訓練資料嗎？錄影前先確認 4 件事",
+   "kw": "機器人訓練資料 工廠",
+   "startup": "Aktoria Robotics",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "asof": "新文章",
+   "indexnow": "2026-12-21",
+   "byline": true,
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "錄影前確認 4 件事：客戶合約准不准錄、畫面機密（車縫看版型與未上市款）、驗收標準、按錄到或通過的時數付錢；失敗＋恢復片段可以問買方要不要",
+    "killed": [
+     "Gemini A：底薪＋有效時數分潤＋達標折抵——Grok 指出品牌合約常全面禁錄、中小廠談判力弱，底薪不實際",
+     "Grok A：常規班次錄『失敗＋恢復』利基資料包——Gemini 指出拖慢節拍、觸發品保拒收，且缺標準化標註賣不動"
+    ],
+    "score": {
+     "原創": 7,
+     "可查證": 8,
+     "有人搜": 6,
+     "能追蹤": 8
+    },
+    "note": "ChatGPT 沒用：輸入框有別的項目（全職媽媽題）未送出的草稿，不覆蓋；本趟把那個分頁導去 Grok，草稿是否保留未確認"
+   }
+  },
+  {
+   "d": "2026-12-21",
+   "url": "https://sv-finds-tw.github.io/a/en-factory-robot-training-data-checklist.html",
+   "title": "Can a factory sell robot training data? 4 checks before you record",
+   "kw": "robot training data factory Taiwan",
+   "startup": "Aktoria Robotics",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "asof": "新文章",
+   "indexnow": "2026-12-21",
+   "byline": true,
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "錄影前確認 4 件事：客戶合約准不准錄、畫面機密（車縫看版型與未上市款）、驗收標準、按錄到或通過的時數付錢；失敗＋恢復片段可以問買方要不要",
+    "killed": [
+     "Gemini A：底薪＋有效時數分潤＋達標折抵——Grok 指出品牌合約常全面禁錄、中小廠談判力弱，底薪不實際",
+     "Grok A：常規班次錄『失敗＋恢復』利基資料包——Gemini 指出拖慢節拍、觸發品保拒收，且缺標準化標註賣不動"
+    ],
+    "score": {
+     "原創": 7,
+     "可查證": 8,
+     "有人搜": 6,
+     "能追蹤": 8
+    },
+    "note": "ChatGPT 沒用：輸入框有別的項目（全職媽媽題）未送出的草稿，不覆蓋；本趟把那個分頁導去 Grok，草稿是否保留未確認"
    }
   }
  ],
@@ -674,8 +754,12 @@
  "music_missing": 0,
  "queue": [
   {
-   "what": "要求建立索引：a/fluid-line-tube-assembly-inspection.html、a/en-fluid-line-tube-assembly-inspection.html、a/moq-shelf-life-quote-ai-planning.html",
-   "why": "12/21 配額已滿"
+   "what": "12/23 要求建立索引：a/moq-shelf-life-quote-ai-planning.html、a/en-moq-shelf-life-quote-ai-planning.html（滿 3 天仍 0 曝光才送）",
+   "why": "12/21 12:00 那趟：管路兩篇網址檢查已顯示『已要求建立索引』，從 queue 移除"
+  },
+  {
+   "what": "12/22 sitemap 若仍『無法擷取』就重送（12/19 送出）",
+   "why": "規則：超過 3 天重送"
   }
  ],
  "metrics": [
@@ -900,6 +984,42 @@
    },
    "line": "未檢查（chat.line.biz 要重新登入）",
    "email_inquiry": 0
+  },
+  {
+   "d": "2026-12-21",
+   "read_at": "12:06",
+   "run": "12:00",
+   "site": {
+    "svfindstw": "2（12:06 讀，當天未過完）",
+    "svfindstw-en": "0（12:06 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 2,
+    "svfindstw-en": 2
+   },
+   "yt": "停更（不讀）",
+   "gsc": {
+    "impr": 1,
+    "clicks": 0,
+    "pos": 10,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0
+     }
+    },
+    "asof": "資料到 2026-12-19（28 天）",
+    "google_indexed_pages": 1,
+    "google_not_indexed": 1,
+    "sitemap": "無法擷取（12/19 送出，第 3 天，明天仍無法擷取就重送）",
+    "index_request": "管路中英兩篇網址檢查：不在 Google 服務中、顯示『已要求建立索引』"
+   },
+   "indexnow": {
+    "d": "2026-12-21",
+    "urls": 6
+   },
+   "line": "未檢查（chat.line.biz 轉到登入頁）",
+   "email_inquiry": 0
   }
  ],
  "gate": {
@@ -958,6 +1078,12 @@
    "t": "12/20 22:00 那趟（12/21 01:34 才啟動）",
    "ok": true,
    "why": "中英新文章上線（食品包材代工廠報價要寫哪些數字／OAASIS）；YT 停更不算。未完整辯論：只有 Gemini 2 輪"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "12:00",
+   "ok": true,
+   "why": "中英新文章上線（工廠可以賣機器人訓練資料嗎／Aktoria）；YT 停更不算。辯論 Gemini＋Grok 2 輪，ChatGPT 有別項目草稿沒用"
   }
  ],
  "log": [
@@ -1032,6 +1158,14 @@
    "next": "12/22 送管路兩篇與今天中文篇的索引；12/22 管路兩篇看曝光；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/22 sitemap 滿 3 天仍無法擷取就重送",
    "fix": "旁觀建議採用：英文首段把 20–30% 標成公司自己的數字；分級報價加幣別與交貨條件（美元、FOB 基隆）。不採用：中文標題改成「客人下 300 件怎麼分級」（失去搜尋問句關鍵字）、首段不提 OAASIS。",
    "note": "不收：Minoic Intelligence（12/17，採石場與礦場 AI，和台灣中小工廠遠）、Vertical（種子輪 1,500 萬美元超過門檻）、Catharos（種子輪 6,800 萬美元）、Lore Space（太空）"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "12:00",
+   "done": "量造訪（12/21 到中午中文 2、英文 0；12/20 中 2 英 2）與 Search Console（資料到 12/19，28 天曝光 1，Google 已編入 1 頁）；新增 Aktoria Robotics（23 家；種子輪 600 萬美元但約 50 人，列『中』）；中英文章《工廠可以賣機器人訓練資料嗎？》；文章產生器加入署名行與 Person 作者（第二十六節），之後重跑不會蓋掉署名；首頁與英文首頁頁尾『最新』改連今天文章（改前：12/21 到中午中 2、英 0）；IndexNow 送 6 個網址；追蹤文件加 Aktoria 一列；Gmail 無 SV Finds Taiwan 新信",
+   "stuck": "LINE 後台要重新登入（創辦人）；ChatGPT 有別項目未送出的草稿，沒用；英文文章手機第 1 站多 6px（舊文最多 236px，可接受）",
+   "next": "12/22 sitemap 仍無法擷取就重送；12/22 比頁尾改動前後造訪；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/23 食品包材兩篇滿 3 天看曝光",
+   "fix": "旁觀建議採用：第一段 15–30% 標明是資料商 DexSet 的估算；第 2 步加車縫廠要遮版型、未上市款與布標。不採用：中文標題改成『車縫廠也能賣…』（縮小搜尋範圍）；英文補單價（沒有公開收購價，不估）。"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
