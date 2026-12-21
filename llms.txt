@@ -19,6 +19,8 @@
 - [Can AI find the right Taiwan factory for your part?](https://sv-finds-tw.github.io/a/en-ai-sourcing-find-factory-specs.html)
 - [AI 生產平台怎麼挑代工廠？台灣加工廠怎麼接到單](https://sv-finds-tw.github.io/a/ai-manufacturing-platform-supplier-quote.html)：德國新創 assemblean A 輪 1,750 萬歐元，上傳產品資料幾秒內給初步報價，再對照真實供應商成本、用供應商回饋訓練 AI，在自家工廠或歐洲、亞洲合作工廠生產；台灣加工廠報價把材料、工時、表面處理、測試分開列。
 - [How do AI manufacturing platforms choose suppliers?](https://sv-finds-tw.github.io/a/en-ai-manufacturing-platform-supplier-quote.html)
+- [台灣無人機零件廠怎麼接美國訂單？先備好料源清單](https://sv-finds-tw.github.io/a/taiwan-drone-parts-us-orders.html)：底特律新創 Bloom 種子輪 360 萬美元，幫 140 多家硬體公司完成 2,000 多次媒合（主要找美國廠）；台灣零件廠先寫每個關鍵料的來源，整機與電池可找工研院做 Green UAS 評估。
+- [Need non-China drone parts? How to vet Taiwan suppliers](https://sv-finds-tw.github.io/a/en-taiwan-drone-parts-us-orders.html)
 - [工廠可以賣機器人訓練資料嗎？錄影前先確認 4 件事](https://sv-finds-tw.github.io/a/factory-robot-training-data-checklist.html)：舊金山新創 Aktoria Robotics 種子輪 600 萬美元，每月交出逾 1 萬小時可用的機器人資料；工廠錄影前確認客戶合約准不准錄、畫面機密、驗收標準、按錄到或通過的時數付錢。
 - [Can a factory sell robot training data? 4 checks before you record](https://sv-finds-tw.github.io/a/en-factory-robot-training-data-checklist.html)
 - [品牌用 AI 排採購，食品包材代工廠報價要寫哪些數字？](https://sv-finds-tw.github.io/a/moq-shelf-life-quote-ai-planning.html)：荷蘭新創 OAASIS 累計募資 740 萬歐元，替中型消費品牌用 AI 排採購與生產，會算進產能、倉容、最小訂購量與保存期限，公司說客戶庫存少 20–30%；食品、包材代工廠報價寫 3 段最小訂購量、出貨時剩餘保存期限、每月產能（含旺季）與 3 種交期。
