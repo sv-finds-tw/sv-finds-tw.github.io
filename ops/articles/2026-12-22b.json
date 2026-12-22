@@ -1,0 +1,388 @@
+{
+ "slug": "process-plant-ai-downtime-baseline",
+ "date": "2026-12-22",
+ "zh": {
+  "title": "化工廠導入 AI 能少停機多少？試點前先量好 3 個基準數字｜矽谷找台廠",
+  "desc": "新加坡工業 AI 新創 Aleph 12/22 宣布 pre-Series A 200 萬美元，說在一家全球化工廠把非計畫停機降了 35%。台灣化工、特化、製藥廠想試這類 AI，先量好每月非計畫停機時數、每噸能耗、良率，並把停機原因分類，不然 35% 無從驗證。",
+  "eyebrow": "工廠數據與品質・Aleph",
+  "h1": "化工廠導入 AI 能少停機多少？試點前先量好 3 個基準數字",
+  "cta": "用 LINE 登記",
+  "cta_url": "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%EF%BC%BF%EF%BC%BF%E5%B7%A5%E5%BB%A0%EF%BC%88%E5%8C%96%E5%B7%A5%EF%BC%8F%E7%89%B9%E5%8C%96%EF%BC%8F%E8%A3%BD%E8%97%A5%EF%BC%8F%E5%85%B6%E4%BB%96%E8%A3%BD%E7%A8%8B%EF%BC%89%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%20AI%20%E8%A3%BD%E7%A8%8B%E5%84%AA%E5%8C%96%E8%A9%A6%E9%BB%9E%E3%80%82%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%EF%BC%9A%E3%80%80%E6%AF%8F%E6%9C%88%E9%9D%9E%E8%A8%88%E7%95%AB%E5%81%9C%E6%A9%9F%E5%A4%A7%E7%B4%84%E5%B9%BE%E5%B0%8F%E6%99%82%EF%BC%9A%E3%80%80%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A",
+  "rail": [
+   "答案",
+   "Aleph",
+   "試點 4 步",
+   "常問",
+   "下一步"
+  ],
+  "answer": "要看你自己的基準。新加坡新創 Aleph 說它在一家全球化工廠把非計畫停機降了 35%（原本目標 10%），但這是公司自己公布的單一案例。台灣化工、特化、製藥廠想試這類 AI，先量好三個數字：每月非計畫停機時數、每噸能耗、良率，再把每次停機的原因分類；沒有試點前的數字，之後少了幾 % 誰也說不清。",
+  "big": [
+   [
+    "35%",
+    "Aleph 說的非計畫停機降幅（單一化工廠）"
+   ],
+   [
+    "200 萬",
+    "美元，pre-Series A（2026-12-22）"
+   ],
+   [
+    "275 萬",
+    "美元，累計募資與補助"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "Aleph 是誰"
+   ],
+   [
+    2,
+    "試點 4 步"
+   ],
+   [
+    3,
+    "35% 可信嗎"
+   ]
+  ],
+  "answer_src": "來源：<a href=\"https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684\" target=\"_blank\" rel=\"noopener\">DealStreetAsia</a>（2026-12-22，募資、35%、客戶）、<a href=\"https://www.manufacturingtomorrow.com/news/2025/01/20/aleph-raises-750k-to-reduce-energy-costs-improve-product-quality-for-global-process-manufacturing-using-ai/24161\" target=\"_blank\" rel=\"noopener\">ManufacturingTomorrow</a>（2025-01-20，種子輪與早期導入）。查閱日 2026-12-22。",
+  "who": [
+   {
+    "t": "Aleph 是誰",
+    "dl": [
+     [
+      "總部",
+      "新加坡"
+     ],
+     [
+      "成立",
+      "2023 年（DealStreetAsia；CB Insights 寫 2021 年）"
+     ],
+     [
+      "創辦人",
+      "Suwira Teo（執行長）、Sushant Garud（技術長）"
+     ],
+     [
+      "團隊",
+      "未公開"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684\" target=\"_blank\" rel=\"noopener\">DealStreetAsia</a>。查閱日 2026-12-22。"
+   },
+   {
+    "t": "募資與客戶",
+    "dl": [
+     [
+      "這一輪",
+      "pre-Series A 200 萬美元"
+     ],
+     [
+      "投資人",
+      "The Radical Fund、ADB Ventures（亞洲開發銀行創投）、NP Consulting、SinLas Consulting"
+     ],
+     [
+      "之前",
+      "2025 年 1 月種子輪 75 萬美元，Cocoon Capital 領投"
+     ],
+     [
+      "具名客戶",
+      "Pfizer、Evonik、AVR、ACWA Power"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684\" target=\"_blank\" rel=\"noopener\">DealStreetAsia</a>、<a href=\"https://www.manufacturingtomorrow.com/news/2025/01/20/aleph-raises-750k-to-reduce-energy-costs-improve-product-quality-for-global-process-manufacturing-using-ai/24161\" target=\"_blank\" rel=\"noopener\">ManufacturingTomorrow</a>。查閱日 2026-12-22。"
+   },
+   {
+    "t": "它做什麼",
+    "dl": [
+     [
+      "Aleph Omega",
+      "給製程工廠：化工、製藥、垃圾焚化發電、公用事業"
+     ],
+     [
+      "Aleph Aero",
+      "機場等交通樞紐的排程"
+     ],
+     [
+      "早期導入",
+      "新加坡與印度的蒸餾塔、反應器、結晶製程"
+     ],
+     [
+      "市場",
+      "亞洲、中東、歐洲"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684\" target=\"_blank\" rel=\"noopener\">DealStreetAsia</a>、<a href=\"https://www.manufacturingtomorrow.com/news/2025/01/20/aleph-raises-750k-to-reduce-energy-costs-improve-product-quality-for-global-process-manufacturing-using-ai/24161\" target=\"_blank\" rel=\"noopener\">ManufacturingTomorrow</a>。報導沒有提到台灣。查閱日 2026-12-22。"
+   },
+   {
+    "t": "35% 可信嗎",
+    "dl": [
+     [
+      "數字",
+      "非計畫停機少 35%，原本目標 10%"
+     ],
+     [
+      "範圍",
+      "一家全球化工處理廠"
+     ],
+     [
+      "誰說的",
+      "公司揭露，沒有第三方驗證"
+     ],
+     [
+      "沒寫的",
+      "試點多久、停機原本幾小時"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684\" target=\"_blank\" rel=\"noopener\">DealStreetAsia</a>。查閱日 2026-12-22。"
+   }
+  ],
+  "steps": [
+   {
+    "t": "1. 量 3 個基準數字",
+    "p": "試點前至少記下：每月非計畫停機時數、每噸產品能耗、良率（或一次合格率）。這三個數字由你自己的人量、自己保存，之後廠商說改善幾 %，你才有東西對照。"
+   },
+   {
+    "t": "2. 把停機原因分類",
+    "p": "同樣少 10 小時，是因為設備少壞，還是剛好換了產品組合、負載變低？每次停機記下原因（設備、原料、操作、排程）、當時產品與負載。沒有分類，改善可能只是產品組合變了。"
+   },
+   {
+    "t": "3. 檢查資料夠不夠",
+    "p": "確認 DCS 或歷史資料庫的溫度、壓力、流量有連續紀錄，時間戳對得上；化驗結果要能和批號連起來。缺漏多的點先補儀表或改紀錄方式，再請新創來。"
+   },
+   {
+    "t": "4. 先講好誰能改參數",
+    "p": "AI 找到更好的操作條件，現場要有人有權調整。製藥與特化廠的製程變更多半要走變更管理與驗證，試點前先決定哪些參數可以試、誰簽核，不然建議只會停在報表上。"
+   }
+  ],
+  "faq": [
+   {
+    "t": "Aleph 會來台灣嗎？",
+    "p": "報導寫它在亞洲、中東、歐洲有商業營運，沒有提到台灣。本站和 Aleph 沒有合作關係，不能保證。"
+   },
+   {
+    "t": "小廠也能做嗎？",
+    "p": "可以先從一個製程單元開始，例如一座蒸餾塔或一個反應器。Aleph 早期就是用在這類單一製程上。"
+   },
+   {
+    "t": "要花多少錢？",
+    "p": "公開報導沒有寫價格，要直接問廠商。先把基準數字準備好，比價時才知道值不值得。"
+   },
+   {
+    "t": "資料會外流嗎？",
+    "p": "報導沒有說明資料放在哪裡。試點前問清楚：資料存在廠內還是雲端、誰能看、合約結束後怎麼刪。"
+   }
+  ],
+  "next_h": "你的工廠有製程停機的困擾嗎？",
+  "next_p": "結論：先量好自己的停機、能耗、良率，再請 AI 新創來試。用 LINE 告訴我們你的製程、主要設備、每月大約停機幾小時與所在縣市，免費，沒有你同意不會公開你的工廠；有適合的新創在找試點工廠時，我們會通知你。",
+  "next": [
+   [
+    "用 LINE 登記",
+    "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%EF%BC%BF%EF%BC%BF%E5%B7%A5%E5%BB%A0%EF%BC%88%E5%8C%96%E5%B7%A5%EF%BC%8F%E7%89%B9%E5%8C%96%EF%BC%8F%E8%A3%BD%E8%97%A5%EF%BC%8F%E5%85%B6%E4%BB%96%E8%A3%BD%E7%A8%8B%EF%BC%89%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%20AI%20%E8%A3%BD%E7%A8%8B%E5%84%AA%E5%8C%96%E8%A9%A6%E9%BB%9E%E3%80%82%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%EF%BC%9A%E3%80%80%E6%AF%8F%E6%9C%88%E9%9D%9E%E8%A8%88%E7%95%AB%E5%81%9C%E6%A9%9F%E5%A4%A7%E7%B4%84%E5%B9%BE%E5%B0%8F%E6%99%82%EF%BC%9A%E3%80%80%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A"
+   ],
+   [
+    "看 Aleph 完整紀錄",
+    "../track.html#p3-9"
+   ],
+   [
+    "看其他在找工廠的新創",
+    "../index.html"
+   ],
+   [
+    "更多文章",
+    "index.html"
+   ]
+  ],
+  "next_src": "本頁整理公開資料，和 Aleph、ADB Ventures、Pfizer、Evonik 沒有合作關係。"
+ },
+ "en": {
+  "title": "AI for chemical plant downtime: what to measure before a pilot | SV Finds Taiwan",
+  "desc": "Singapore's Aleph raised a US$2M pre-Series A on Dec 22, 2026 and says it cut unplanned downtime 35% at one global chemical plant. Before any process-AI pilot, record monthly unplanned downtime hours, energy per ton and yield, and log every stop's cause, or the gain can't be verified.",
+  "eyebrow": "Factory data & quality · Aleph",
+  "h1": "AI for chemical plant downtime: what to measure before a pilot",
+  "cta": "Find a Taiwan pilot plant",
+  "cta_url": "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20process%20plant%20pilot&body=Hi%20B2BWorks%2C%0A%0AWe%20build%20AI%20for%20process%20plants%20and%20want%20a%20pilot%20site%20in%20Taiwan.%0AProcess%20%28distillation%20/%20reactor%20/%20crystallization%20/%20other%29%3A%0AData%20we%20need%20%28DCS%20tags%2C%20lab%20results%29%3A%0APilot%20length%3A%0A",
+  "rail": [
+   "Answer",
+   "Aleph",
+   "4 checks",
+   "FAQ",
+   "Next"
+  ],
+  "answer": "It depends on your own baseline. Singapore startup Aleph says it cut unplanned downtime 35% at one global chemical plant (the target was 10%), but that is a single, company-reported case. Before a pilot, record three numbers: monthly unplanned downtime hours, energy per ton and yield, and log the cause of every stop. Without a before number, nobody can prove the after.",
+  "big": [
+   [
+    "35%",
+    "Downtime cut Aleph reports (one plant)"
+   ],
+   [
+    "US$2M",
+    "Pre-Series A, Dec 22, 2026"
+   ],
+   [
+    "US$2.75M",
+    "Total funding and grants"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "Who is Aleph"
+   ],
+   [
+    2,
+    "4 checks"
+   ],
+   [
+    3,
+    "Is 35% credible?"
+   ]
+  ],
+  "answer_src": "Sources: <a href=\"https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684\" target=\"_blank\" rel=\"noopener\">DealStreetAsia</a> (Dec 22, 2026: round, 35%, customers), <a href=\"https://www.manufacturingtomorrow.com/news/2025/01/20/aleph-raises-750k-to-reduce-energy-costs-improve-product-quality-for-global-process-manufacturing-using-ai/24161\" target=\"_blank\" rel=\"noopener\">ManufacturingTomorrow</a> (Jan 20, 2025: seed and early deployments). Accessed Dec 22, 2026.",
+  "who": [
+   {
+    "t": "Who is Aleph",
+    "dl": [
+     [
+      "HQ",
+      "Singapore"
+     ],
+     [
+      "Founded",
+      "2023 (DealStreetAsia; CB Insights says 2021)"
+     ],
+     [
+      "Founders",
+      "Suwira Teo (CEO), Sushant Garud (CTO)"
+     ],
+     [
+      "Team",
+      "Not disclosed"
+     ]
+    ],
+    "src": "Source: <a href=\"https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684\" target=\"_blank\" rel=\"noopener\">DealStreetAsia</a>. Accessed Dec 22, 2026."
+   },
+   {
+    "t": "Funding & customers",
+    "dl": [
+     [
+      "This round",
+      "US$2M pre-Series A"
+     ],
+     [
+      "Investors",
+      "The Radical Fund, ADB Ventures, NP Consulting, SinLas Consulting"
+     ],
+     [
+      "Before",
+      "US$750K seed, Jan 2025, led by Cocoon Capital"
+     ],
+     [
+      "Named customers",
+      "Pfizer, Evonik, AVR, ACWA Power"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684\" target=\"_blank\" rel=\"noopener\">DealStreetAsia</a>, <a href=\"https://www.manufacturingtomorrow.com/news/2025/01/20/aleph-raises-750k-to-reduce-energy-costs-improve-product-quality-for-global-process-manufacturing-using-ai/24161\" target=\"_blank\" rel=\"noopener\">ManufacturingTomorrow</a>. Accessed Dec 22, 2026."
+   },
+   {
+    "t": "What it does",
+    "dl": [
+     [
+      "Aleph Omega",
+      "Process plants: chemicals, pharma, energy-from-waste, utilities"
+     ],
+     [
+      "Aleph Aero",
+      "Scheduling at airports and transport hubs"
+     ],
+     [
+      "Early use",
+      "Distillation, reactors, crystallization in Singapore and India"
+     ],
+     [
+      "Markets",
+      "Asia, Middle East, Europe"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684\" target=\"_blank\" rel=\"noopener\">DealStreetAsia</a>, <a href=\"https://www.manufacturingtomorrow.com/news/2025/01/20/aleph-raises-750k-to-reduce-energy-costs-improve-product-quality-for-global-process-manufacturing-using-ai/24161\" target=\"_blank\" rel=\"noopener\">ManufacturingTomorrow</a>. No mention of Taiwan. Accessed Dec 22, 2026."
+   },
+   {
+    "t": "Is 35% credible?",
+    "dl": [
+     [
+      "Claim",
+      "35% less unplanned downtime vs a 10% target"
+     ],
+     [
+      "Scope",
+      "One global chemical processing facility"
+     ],
+     [
+      "Who says",
+      "The company; not independently verified"
+     ],
+     [
+      "Missing",
+      "Pilot length and starting downtime"
+     ]
+    ],
+    "src": "Source: <a href=\"https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684\" target=\"_blank\" rel=\"noopener\">DealStreetAsia</a>. Accessed Dec 22, 2026."
+   }
+  ],
+  "steps": [
+   {
+    "t": "1. Record 3 baselines",
+    "p": "Before the pilot, log monthly unplanned downtime hours, energy per ton and yield (or first-pass yield). The plant measures and keeps them, so any claimed improvement has something to compare against."
+   },
+   {
+    "t": "2. Classify every stop",
+    "p": "Ten fewer hours could mean fewer failures, or just a different product mix and lower load. Log each stop's cause (equipment, feedstock, operation, scheduling) plus the product and load at the time."
+   },
+   {
+    "t": "3. Check the data",
+    "p": "Make sure DCS or historian tags for temperature, pressure and flow are continuous with aligned timestamps, and lab results tie back to batch numbers. Fix the worst gaps before inviting a vendor."
+   },
+   {
+    "t": "4. Agree who can change setpoints",
+    "p": "An AI recommendation only matters if someone may act on it. Pharma and specialty-chemical plants usually need change control and validation, so agree which parameters can be tested and who signs off."
+   }
+  ],
+  "faq": [
+   {
+    "t": "Does Aleph work in Taiwan?",
+    "p": "The report mentions operations across Asia, the Middle East and Europe, not Taiwan. We have no relationship with Aleph."
+   },
+   {
+    "t": "Can a small plant try this?",
+    "p": "Start with one unit, such as a single distillation column or reactor, which is where Aleph's early deployments were."
+   },
+   {
+    "t": "What does it cost?",
+    "p": "Pricing is not public. Ask the vendor, and have your baseline ready so you can judge the return."
+   },
+   {
+    "t": "Where does the data go?",
+    "p": "Not stated in the reports. Ask whether data stays on-site or in the cloud, who can see it and how it is deleted after the contract."
+   }
+  ],
+  "next_h": "Looking for a Taiwan plant to pilot with?",
+  "next_p": "Takeaway: ask any plant for these three baselines before you pilot: downtime hours, energy per ton and yield. Email us your process, the data you need (DCS tags, lab results), the pilot length and whether an NDA is required; we look for Taiwan chemical, specialty and pharma plants willing to run a measured pilot.",
+  "next": [
+   [
+    "Email your request",
+    "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20process%20plant%20pilot&body=Hi%20B2BWorks%2C%0A%0AWe%20build%20AI%20for%20process%20plants%20and%20want%20a%20pilot%20site%20in%20Taiwan.%0AProcess%20%28distillation%20/%20reactor%20/%20crystallization%20/%20other%29%3A%0AData%20we%20need%20%28DCS%20tags%2C%20lab%20results%29%3A%0APilot%20length%3A%0A"
+   ],
+   [
+    "See Aleph's full record",
+    "../track.html?en#p3-9"
+   ],
+   [
+    "See other startups",
+    "../en.html"
+   ],
+   [
+    "More articles",
+    "index.html#en"
+   ]
+  ],
+  "next_src": "This page summarizes public reports. We have no relationship with Aleph, ADB Ventures, Pfizer or Evonik."
+ }
+}
