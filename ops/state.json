@@ -30,7 +30,7 @@
  },
  "line": "@119czdud（賦展 LINE，工廠登記）",
  "mail": "bin@flowchaintech.com（英文頁新創詢問）",
- "startups_tracked": 23,
+ "startups_tracked": 24,
  "topics_done": [
   "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
   "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）",
@@ -41,7 +41,8 @@
   "AI 生產平台怎麼挑代工廠：assemblean 報價對照供應商成本，台灣加工廠報價分項列＋三段價（中英文章）",
   "食品包材代工廠報價要寫哪些數字：OAASIS（荷蘭，累計 740 萬歐元）AI 排計畫會算產能、倉容、最小訂購量、保存期限；報價寫 3 段 MOQ＋幣別 FOB、出貨時剩餘效期、月產能含旺季、3 種交期（中英文章）",
   "工廠可以賣機器人訓練資料嗎：Aktoria Robotics（舊金山，種子輪 600 萬美元，每月逾 1 萬小時可用資料）；錄前確認客戶合約、畫面機密、驗收標準、按錄到或通過的時數付錢；台灣和椿 12/16 啟用 250 坪資料收集中心（中英文章）",
-  "台灣無人機零件廠怎麼接美國訂單：Bloom（底特律，種子輪 360 萬美元，140 多家、2,000 多次媒合，主要找美國廠）；料源清單＋工研院 Green UAS 評估（20 多家申請；整機出口 Q1 36.4 億）（中英文章）"
+  "台灣無人機零件廠怎麼接美國訂單：Bloom（底特律，種子輪 360 萬美元，140 多家、2,000 多次媒合，主要找美國廠）；料源清單＋工研院 Green UAS 評估（20 多家申請；整機出口 Q1 36.4 億）（中英文章）",
+  "化工廠導入 AI 能少停機多少：Aleph（新加坡，pre-Series A 200 萬美元，累計 275 萬；說單一化工廠非計畫停機降 35%）；試點前量停機時數、每噸能耗、良率＋停機原因分類＋誰能改參數（中英文章）"
  ],
  "topics_plan": [
   "CNC／鈑金打樣多少錢、多久（要先找到公開報價）",
@@ -739,6 +740,66 @@
    },
    "url": "https://sv-finds-tw.github.io/a/en-taiwan-drone-parts-us-orders.html",
    "title": "Need non-China drone parts? How to vet Taiwan suppliers"
+  },
+  {
+   "d": "2026-12-22",
+   "kw": "化工廠 AI 非計畫停機",
+   "startup": "Aleph",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "asof": "新文章",
+   "indexnow": "2026-12-22",
+   "byline": true,
+   "debate": {
+    "d": "2026-12-22",
+    "ais": [
+     "ChatGPT"
+    ],
+    "rounds": 1,
+    "idea": "試點前先量 3 個基準（每月非計畫停機時數、每噸能耗、良率）＋停機原因分類＋先講好誰能改參數；35% 是公司自己公布的單一案例",
+    "killed": [
+     {
+      "idea": "ChatGPT：門檻在『誰有權改製程決策』",
+      "why": "弱點是 GMP 變更驗證；改成第 4 步併入，不當主軸"
+     }
+    ],
+    "score": null,
+    "note": "只問 ChatGPT 1 輪（Gemini、Grok 本趟沒開）；ChatGPT 補充：停機原因分類、產品組合與負載，已採用"
+   },
+   "url": "https://sv-finds-tw.github.io/a/process-plant-ai-downtime-baseline.html",
+   "title": "化工廠導入 AI 能少停機多少？試點前先量好 3 個基準數字"
+  },
+  {
+   "d": "2026-12-22",
+   "kw": "AI chemical plant unplanned downtime pilot",
+   "startup": "Aleph",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "asof": "新文章",
+   "indexnow": "2026-12-22",
+   "byline": true,
+   "debate": {
+    "d": "2026-12-22",
+    "ais": [
+     "ChatGPT"
+    ],
+    "rounds": 1,
+    "idea": "試點前先量 3 個基準（每月非計畫停機時數、每噸能耗、良率）＋停機原因分類＋先講好誰能改參數；35% 是公司自己公布的單一案例",
+    "killed": [
+     {
+      "idea": "ChatGPT：門檻在『誰有權改製程決策』",
+      "why": "弱點是 GMP 變更驗證；改成第 4 步併入，不當主軸"
+     }
+    ],
+    "score": null,
+    "note": "只問 ChatGPT 1 輪（Gemini、Grok 本趟沒開）；ChatGPT 補充：停機原因分類、產品組合與負載，已採用"
+   },
+   "url": "https://sv-finds-tw.github.io/a/en-process-plant-ai-downtime-baseline.html",
+   "title": "AI for chemical plant downtime: what to measure before a pilot"
   }
  ],
  "music_used": [
@@ -810,6 +871,10 @@
   {
    "what": "12/23 12/16 兩篇（Vision Lab 影片授權）滿 7 天，仍 0 曝光就換主題方向",
    "why": "規則：滿 7 天"
+  },
+  {
+   "what": "12/25 Aleph 兩篇滿 3 天，0 曝光就要求建立索引",
+   "why": "規則：第 3 天 0 曝光"
   }
  ],
  "metrics": [
@@ -1103,6 +1168,39 @@
    },
    "line": "未檢查（chat.line.biz 轉到登入頁）",
    "email_inquiry": 0
+  },
+  {
+   "d": "2026-12-22",
+   "read_at": "13:58",
+   "run": "12:00（05:55 UTC 啟動）",
+   "site": {
+    "svfindstw": "0（13:58 讀，當天未過完）",
+    "svfindstw-en": "0（13:58 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 2,
+    "svfindstw-en": 0
+   },
+   "yt": "停更（不讀）",
+   "gsc": {
+    "impr": 1,
+    "clicks": 0,
+    "pos": 10,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0
+     }
+    },
+    "asof": "資料到 2026-12-20（28 天）",
+    "sitemap": "12/22 重送後仍顯示『無法擷取』（同日，再等）"
+   },
+   "line": "未檢查",
+   "email_inquiry": 0,
+   "indexnow": {
+    "d": "2026-12-22",
+    "urls": 5
+   }
   }
  ],
  "gate": {
@@ -1173,6 +1271,12 @@
    "t": "12/21 22:00 那趟（12/22 05:49 才啟動）",
    "ok": true,
    "why": "中英新文章上線（台灣無人機零件廠怎麼接美國訂單／Bloom＋Green UAS）；YT 停更不算。未辯論：Gemini 送不出"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "12:00（13:55 啟動）",
+   "ok": true,
+   "why": "中英新文章上線（化工廠導入 AI 能少停機多少／Aleph）；YT 停更不算。辯論只有 ChatGPT 1 輪"
   }
  ],
  "log": [
@@ -1264,6 +1368,15 @@
    "next": "12/23 比頁尾改動前後造訪；12/23 12/16 兩篇滿 7 天看曝光；12/23 食品包材兩篇滿 3 天看曝光；12/25 無人機兩篇滿 3 天",
    "fix": "旁觀建議採用：第 1 步改成可直接套用的料源清單欄位（料號、供應商、製造國、含不含中國料、證明文件、替代來源），中英都改。不採用：開頭改車縫例子（文章對象是零件廠，硬改會文不對題）；補原始來源連結（已每段附來源）。",
    "note": "不收：Vertical（種子輪 1,500 萬美元超過門檻）、Solid（一般企業 AI）、PulpoSemi（晶片設計、1,050 萬美元）、Zabidou（8 月舊聞）"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "12:00",
+   "done": "量造訪（12/21 中 2 英 0；12/22 到 13:58 中 0 英 0）與 Search Console（到 12/20，曝光 1）；新增 Aleph（24 家）；中英文章《化工廠導入 AI 能少停機多少？》；首頁與英文首頁頁尾『最新』改連今天文章（改前 12/21 中 2、英 0）；IndexNow 送 5 個網址；Gmail 無 SV Finds Taiwan 新信；上線 9 檔 SHA-256 全部相符",
+   "stuck": "LINE 後台本趟未檢查（上趟轉登入頁，要創辦人重新登入）",
+   "next": "12/23 比頁尾改動前後造訪；12/23 12/16 兩篇滿 7 天看曝光；12/23 食品包材兩篇滿 3 天；12/25 無人機、Aleph 兩篇滿 3 天",
+   "fix": "旁觀建議採用：英文結尾加可直接引用的一句『試點前向工廠要這三個基準』並列 NDA。不採用：改用車縫廠例子與每件工時（本文對象是製程廠）。",
+   "note": "不收：Persim Labs（種子輪 1,200 萬美元超過門檻、12/16 已過 72 小時）、Vound AI（12/9 舊聞）、Farmevo（農業遙測、2025 舊聞）"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
