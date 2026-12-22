@@ -27,3 +27,9 @@
 - [Can a factory sell robot training data? 4 checks before you record](https://sv-finds-tw.github.io/a/en-factory-robot-training-data-checklist.html)
 - [品牌用 AI 排採購，食品包材代工廠報價要寫哪些數字？](https://sv-finds-tw.github.io/a/moq-shelf-life-quote-ai-planning.html)：荷蘭新創 OAASIS 累計募資 740 萬歐元，替中型消費品牌用 AI 排採購與生產，會算進產能、倉容、最小訂購量與保存期限，公司說客戶庫存少 20–30%；食品、包材代工廠報價寫 3 段最小訂購量、出貨時剩餘保存期限、每月產能（含旺季）與 3 種交期。
 - [What should a Taiwan food or packaging supplier put in a quote?](https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html)
+
+- [Bin Chang](https://sv-finds-tw.github.io/author-en.html): Bin Chang is the editor responsible for SV Finds Taiwan: 10 years on factory floors in 5 countries. Who he is, how this site is put together, and how to report an error.
+- [張原賓](https://sv-finds-tw.github.io/author.html): 矽谷找台廠的內容負責人張原賓：製造業現場 10 年、待過 5 個國家。這一頁說明他是誰、本站內容怎麼整理、發現錯誤怎麼回報。
+
+## Related sites (same editor)
+- [海外螺絲採購單庫](https://b2bworks-taiwan.github.io/): 每天找海外扣件標案
