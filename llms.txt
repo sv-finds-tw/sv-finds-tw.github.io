@@ -19,6 +19,8 @@
 - [Can AI find the right Taiwan factory for your part?](https://sv-finds-tw.github.io/a/en-ai-sourcing-find-factory-specs.html)
 - [AI 生產平台怎麼挑代工廠？台灣加工廠怎麼接到單](https://sv-finds-tw.github.io/a/ai-manufacturing-platform-supplier-quote.html)：德國新創 assemblean A 輪 1,750 萬歐元，上傳產品資料幾秒內給初步報價，再對照真實供應商成本、用供應商回饋訓練 AI，在自家工廠或歐洲、亞洲合作工廠生產；台灣加工廠報價把材料、工時、表面處理、測試分開列。
 - [How do AI manufacturing platforms choose suppliers?](https://sv-finds-tw.github.io/a/en-ai-manufacturing-platform-supplier-quote.html)
+- [工廠舊設備能讓 AI 直接操作嗎？先把每台機器分成「看、建議、動手」三級](https://sv-finds-tw.github.io/a/ai-operator-existing-equipment-permissions.html)：美國新創 Minoic Intelligence 2026-12-17 帶種子前輪＋種子輪 590 萬美元出關，要讓 AI 操作工廠現有重型設備（採石場→水泥、金屬、食品廠）；台灣工廠接上前，逐台標「看、建議、動手」，指定誰能叫停、怎麼退回手動。
+- [Can AI run a factory's existing machines? Sort each into read, suggest, act](https://sv-finds-tw.github.io/a/en-ai-operator-existing-equipment-permissions.html): Minoic Intelligence (US$5.9M pre-seed + seed, Dec 17, 2026) lets AI operate existing plant equipment; before a pilot, label each machine read-only, suggest or act and name who can stop it.
 - [化工廠導入 AI 能少停機多少？試點前先量好 3 個基準數字](https://sv-finds-tw.github.io/a/process-plant-ai-downtime-baseline.html)：新加坡新創 Aleph pre-Series A 200 萬美元，說在一家全球化工廠把非計畫停機降了 35%（公司自己公布）；台灣化工、特化、製藥廠試點前先量停機時數、每噸能耗、良率並分類停機原因。
 - [AI for chemical plant downtime: what to measure before a pilot](https://sv-finds-tw.github.io/a/en-process-plant-ai-downtime-baseline.html)
 - [台灣無人機零件廠怎麼接美國訂單？先備好料源清單](https://sv-finds-tw.github.io/a/taiwan-drone-parts-us-orders.html)：底特律新創 Bloom 種子輪 360 萬美元，幫 140 多家硬體公司完成 2,000 多次媒合（主要找美國廠）；台灣零件廠先寫每個關鍵料的來源，整機與電池可找工研院做 Green UAS 評估。
