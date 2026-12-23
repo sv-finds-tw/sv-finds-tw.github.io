@@ -2,8 +2,8 @@
  "slug": "custom-wire-harness-cost-lead-time",
  "date": "2026-12-17",
  "zh": {
-  "title": "線束打樣要多久、多少錢？美國新創公開報價給你比｜矽谷找台廠",
-  "desc": "美國新創 Loombotic 公開報價：6 芯線束打樣一條 50.74 美元、最快 3–6 個工作天，100 條時一條 23.74 美元。它不接哪些線？台灣線束廠怎麼接，一次看懂。",
+  "title": "線束打樣多少錢？6 芯一條 50.74 美元、3–6 個工作天（美國公開報價）｜矽谷找台廠",
+  "desc": "線束打樣價格與交期：美國新創 Loombotic 公開報價，6 芯線束打樣一條 50.74 美元、最快 3–6 個工作天，100 條時一條 23.74 美元。它不做隔離線、雙絞線、多芯線，台灣線束廠可以接這幾塊。",
   "eyebrow": "工廠怎麼接・線束",
   "h1": "線束打樣要多久、多少錢？",
   "cta": "用 LINE 登記",
@@ -386,5 +386,6 @@
    ]
   ],
   "next_src": "Prices change, so check the live quote before ordering. This page summarizes public information and is not affiliated with Loombotic or TeleWire."
- }
+ },
+ "mod": "2026-12-23"
 }

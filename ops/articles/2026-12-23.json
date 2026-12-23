@@ -1,0 +1,388 @@
+{
+ "slug": "ai-operator-existing-equipment-permissions",
+ "date": "2026-12-23",
+ "zh": {
+  "title": "工廠舊設備能讓 AI 直接操作嗎？先把每台機器分成「看、建議、動手」三級｜矽谷找台廠",
+  "desc": "美國新創 Minoic Intelligence 12/17 帶著 590 萬美元出關，要讓 AI 接上工廠現有的重型設備，從採石場做到水泥、金屬、食品廠。台灣工廠讓這類 AI 接上舊設備前，先逐台寫下 AI 只能看、可以建議、還是能直接動手，並指定誰能叫停、怎麼退回手動。",
+  "eyebrow": "工廠數據與品質・Minoic Intelligence",
+  "h1": "工廠舊設備能讓 AI 直接操作嗎？先把每台機器分成「看、建議、動手」三級",
+  "cta": "用 LINE 登記",
+  "cta_url": "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%EF%BC%BF%EF%BC%BF%E5%B7%A5%E5%BB%A0%EF%BC%88%E9%A3%9F%E5%93%81%EF%BC%8F%E9%87%91%E5%B1%AC%EF%BC%8F%E5%A1%91%E8%86%A0%EF%BC%8F%E5%85%B6%E4%BB%96%EF%BC%89%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%20AI%20%E6%8E%A5%E7%8F%BE%E5%A0%B4%E8%88%8A%E8%A8%AD%E5%82%99%E3%80%82%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E8%88%87%E6%8E%A7%E5%88%B6%E5%99%A8%E5%BB%A0%E7%89%8C%EF%BC%9A%E3%80%80%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A",
+  "rail": [
+   "答案",
+   "Minoic",
+   "分級 4 步",
+   "常問",
+   "下一步"
+  ],
+  "answer": "可以試，但不要一次放手。美國新創 Minoic Intelligence 2026-12-17 宣布種子前輪加種子輪共 590 萬美元，要讓 AI 指揮工廠「現有的」重型設備，先在採石場、之後做水泥、金屬、食品廠。台灣工廠讓這類 AI 接上舊設備前，先逐台機器寫下三級：AI 只能看、可以建議、還是能直接動手；每台再指定誰能叫停、AI 斷線時怎麼退回手動。美澳等 9 個政府資安機關 2025-12-03 的指引也要求關鍵動作保留人工把關與失效保護。",
+  "big": [
+   [
+    "590 萬",
+    "美元，種子前輪＋種子輪（2026-12-17）"
+   ],
+   [
+    "3 級",
+    "每台機器：看／建議／動手"
+   ],
+   [
+    "9 個",
+    "政府機關聯名的 AI 接 OT 指引"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "Minoic 是誰"
+   ],
+   [
+    2,
+    "分級 4 步"
+   ],
+   [
+    3,
+    "小廠也要做嗎"
+   ]
+  ],
+  "answer_src": "來源：<a href=\"https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/\" target=\"_blank\" rel=\"noopener\">SiliconANGLE</a>（2026-12-17，募資、產品、擴張計畫）、<a href=\"https://www.finsmes.com/2026/12/minoic-intelligence-raises-5-9m-in-pre-seed-and-seed-funding.html\" target=\"_blank\" rel=\"noopener\">FinSMEs</a>（2026-12-21，成立年、投資人）、<a href=\"https://www.cyber.gov.au/business-government/secure-design/operational-technology-environments/principles-for-the-secure-integration-of-artificial-intelligence-in-operational-technology\" target=\"_blank\" rel=\"noopener\">澳洲網路安全中心（ASD’s ACSC）</a>（2025-12-03，AI 接營運科技設備的 4 項原則）。查閱日 2026-12-23。",
+  "who": [
+   {
+    "t": "Minoic 是誰",
+    "dl": [
+     [
+      "總部",
+      "美國麻州劍橋"
+     ],
+     [
+      "成立",
+      "2025 年"
+     ],
+     [
+      "創辦人",
+      "Charis Georgiou（執行長）、Yun Chang（技術長，MIT 博士）、Jingnan Shi"
+     ],
+     [
+      "團隊",
+      "未公開"
+     ]
+    ],
+    "src": "來源：<a href=\"https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/\" target=\"_blank\" rel=\"noopener\">SiliconANGLE</a>、<a href=\"https://www.finsmes.com/2026/12/minoic-intelligence-raises-5-9m-in-pre-seed-and-seed-funding.html\" target=\"_blank\" rel=\"noopener\">FinSMEs</a>。查閱日 2026-12-23。"
+   },
+   {
+    "t": "募資與客戶",
+    "dl": [
+     [
+      "這一輪",
+      "種子前輪＋種子輪共 590 萬美元（2026-12-17 出關）"
+     ],
+     [
+      "投資人",
+      "A*、Sunflower、Valkyrie Ventures、Karman Ventures、Bobcat、Aether VC、1616 Ventures、33 East"
+     ],
+     [
+      "領投",
+      "未公開"
+     ],
+     [
+      "具名客戶",
+      "未公開"
+     ]
+    ],
+    "src": "來源：<a href=\"https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/\" target=\"_blank\" rel=\"noopener\">SiliconANGLE</a>、<a href=\"https://www.finsmes.com/2026/12/minoic-intelligence-raises-5-9m-in-pre-seed-and-seed-funding.html\" target=\"_blank\" rel=\"noopener\">FinSMEs</a>。查閱日 2026-12-23。"
+   },
+   {
+    "t": "它做什麼",
+    "dl": [
+     [
+      "產品",
+      "AI Super Operator：彙整整個廠區的感測資料，監看生產與物料品質，操作現有重型設備"
+     ],
+     [
+      "人做什麼",
+      "從遠處監督、不必站在機器旁，和系統一起決定何時減速、防溢料"
+     ],
+     [
+      "第一站",
+      "露天石灰石採石場（例：監看粒徑分布）"
+     ],
+     [
+      "下一步",
+      "水泥、金屬、食品與其他工廠"
+     ]
+    ],
+    "src": "來源：<a href=\"https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/\" target=\"_blank\" rel=\"noopener\">SiliconANGLE</a>。報導沒有提到台灣，也沒有公布成效數字。查閱日 2026-12-23。"
+   },
+   {
+    "t": "為什麼要分級",
+    "dl": [
+     [
+      "指引",
+      "美國 CISA 與澳洲 ASD’s ACSC 主筆，NSA、FBI、德國 BSI、英國 NCSC 等共 9 個機關聯名"
+     ],
+     [
+      "日期",
+      "2025-12-03"
+     ],
+     [
+      "重點",
+      "關鍵動作保留人工把關（human-in-the-loop）、要有失效保護與回到已知安全狀態"
+     ],
+     [
+      "意思",
+      "AI 能不能動手，要一台一台決定"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.cyber.gov.au/business-government/secure-design/operational-technology-environments/principles-for-the-secure-integration-of-artificial-intelligence-in-operational-technology\" target=\"_blank\" rel=\"noopener\">澳洲網路安全中心（ASD’s ACSC）</a>。查閱日 2026-12-23。"
+   }
+  ],
+  "steps": [
+   {
+    "t": "1. 列一張設備表",
+    "p": "挑一條產線，逐台寫下：設備名稱、控制器廠牌型號（PLC、溫控器、變頻器）、現在有哪些感測器與攝影機、資料存在哪裡。找不到型號的，先拍銘板。"
+   },
+   {
+    "t": "2. 每台標一個等級",
+    "p": "看：AI 只讀數據、不送任何指令。建議：AI 提出參數，由人按下確認才執行。動手：AI 可以直接改。食品廠的殺菌溫度、金屬廠的安全連鎖、射出機的保壓參數，一開始都只放到「看」或「建議」。"
+   },
+   {
+    "t": "3. 指定誰能叫停",
+    "p": "每台機器寫一個人名：誰能隨時叫停 AI、誰負責核准升級成「動手」。排班表上每一班都要有人。升級前先在「建議」跑一段時間，記下 AI 的建議被人否決幾次、為什麼。"
+   },
+   {
+    "t": "4. 寫好退回手動的步驟",
+    "p": "AI 斷線、數據怪怪的、或有人按下停止時，機器要回到哪個安全狀態、誰去現場切回手動。把步驟貼在機台旁，上線前實際演練一次；再把老師傅知道「哪些動作絕對不能做」補進表裡。"
+   }
+  ],
+  "faq": [
+   {
+    "t": "Minoic 會來台灣嗎？",
+    "p": "報導寫它先做美國採石場，下一步是水泥、金屬、食品廠，沒有提到台灣。本站和 Minoic 沒有合作關係，不能保證。"
+   },
+   {
+    "t": "小廠也要做這張表嗎？",
+    "p": "要。一條產線、十台以內的設備，一個下午就能列完；之後不管哪家 AI 廠商來談，都拿同一張表問。"
+   },
+   {
+    "t": "舊機器沒有網路怎麼辦？",
+    "p": "先停在「看」：加裝感測器或攝影機收資料，不碰原本的控制。報導說 Minoic 用的是市售感測器。"
+   },
+   {
+    "t": "要花多少錢？",
+    "p": "公開報導沒有寫價格，要直接問廠商。先把設備表和分級準備好，報價才比得出來。"
+   }
+  ],
+  "next_h": "想讓 AI 接上你的產線嗎？",
+  "next_p": "結論：先把每台機器分成「看、建議、動手」，指定誰能叫停，再請 AI 新創來談。用 LINE 告訴我們你的產業、主要設備與控制器廠牌、所在縣市，免費，沒有你同意不會公開你的工廠；有適合的新創在找試點工廠時，我們會通知你。",
+  "next": [
+   [
+    "用 LINE 登記",
+    "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%EF%BC%BF%EF%BC%BF%E5%B7%A5%E5%BB%A0%EF%BC%88%E9%A3%9F%E5%93%81%EF%BC%8F%E9%87%91%E5%B1%AC%EF%BC%8F%E5%A1%91%E8%86%A0%EF%BC%8F%E5%85%B6%E4%BB%96%EF%BC%89%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%20AI%20%E6%8E%A5%E7%8F%BE%E5%A0%B4%E8%88%8A%E8%A8%AD%E5%82%99%E3%80%82%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E8%88%87%E6%8E%A7%E5%88%B6%E5%99%A8%E5%BB%A0%E7%89%8C%EF%BC%9A%E3%80%80%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A"
+   ],
+   [
+    "看 Minoic 完整紀錄",
+    "../track.html#p3-10"
+   ],
+   [
+    "看其他在找工廠的新創",
+    "../index.html"
+   ],
+   [
+    "更多文章",
+    "index.html"
+   ]
+  ],
+  "next_src": "本頁整理公開資料，和 Minoic Intelligence 及其投資人沒有合作關係。"
+ },
+ "en": {
+  "title": "Can AI run a factory's existing machines? Sort each into read, suggest, act | SV Finds Taiwan",
+  "desc": "Minoic Intelligence came out of stealth on Dec 17, 2026 with US$5.9M to let AI operate existing heavy equipment, starting with quarries and moving to cement, metals and food plants. Before plugging such AI into a Taiwan plant, sort every machine into read-only, suggest or act, and name who can stop it.",
+  "eyebrow": "Factory data & quality · Minoic Intelligence",
+  "h1": "Can AI run a factory's existing machines? Sort each into read, suggest, act",
+  "cta": "Find a Taiwan pilot plant",
+  "cta_url": "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20AI%20operator%20pilot%20site&body=Hi%20B2BWorks%2C%0A%0AWe%20build%20AI%20that%20works%20with%20existing%20plant%20equipment%20and%20want%20a%20pilot%20site%20in%20Taiwan.%0AIndustry%20%28food%20/%20metal%20/%20plastics%20/%20other%29%3A%0AEquipment%20and%20controllers%20we%20can%20integrate%20with%3A%0ARead-only%2C%20suggest%2C%20or%20act%20in%20the%20pilot%3A%0A",
+  "rail": [
+   "Answer",
+   "Minoic",
+   "4 steps",
+   "FAQ",
+   "Next"
+  ],
+  "answer": "Yes, but not all at once. Minoic Intelligence announced US$5.9M in pre-seed and seed funding on Dec 17, 2026 to let AI direct a plant's existing heavy equipment, starting in quarries and moving to cement, metals and food plants. Before such a system touches a Taiwan factory's machines, sort each machine into three levels: AI may only read, may suggest, or may act. Name who can stop it and how it falls back to manual. Guidance co-signed by nine government security agencies on Dec 3, 2025 also calls for human oversight and fail-safes.",
+  "big": [
+   [
+    "US$5.9M",
+    "Pre-seed + seed, Dec 17, 2026"
+   ],
+   [
+    "3 levels",
+    "Per machine: read / suggest / act"
+   ],
+   [
+    "9",
+    "Agencies behind the AI-in-OT guidance"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "Who is Minoic"
+   ],
+   [
+    2,
+    "4 steps"
+   ],
+   [
+    3,
+    "Small plants too?"
+   ]
+  ],
+  "answer_src": "Sources: <a href=\"https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/\" target=\"_blank\" rel=\"noopener\">SiliconANGLE</a> (Dec 17, 2026: funding, product, expansion), <a href=\"https://www.finsmes.com/2026/12/minoic-intelligence-raises-5-9m-in-pre-seed-and-seed-funding.html\" target=\"_blank\" rel=\"noopener\">FinSMEs</a> (Dec 21, 2026: founding year, investors), <a href=\"https://www.cyber.gov.au/business-government/secure-design/operational-technology-environments/principles-for-the-secure-integration-of-artificial-intelligence-in-operational-technology\" target=\"_blank\" rel=\"noopener\">ASD’s ACSC / CISA</a> (Dec 3, 2025: four principles for AI in operational technology). Accessed Dec 23, 2026.",
+  "who": [
+   {
+    "t": "Who is Minoic",
+    "dl": [
+     [
+      "HQ",
+      "Cambridge, Massachusetts"
+     ],
+     [
+      "Founded",
+      "2025"
+     ],
+     [
+      "Founders",
+      "Charis Georgiou (CEO), Yun Chang (CTO, MIT PhD), Jingnan Shi"
+     ],
+     [
+      "Team",
+      "Not disclosed"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/\" target=\"_blank\" rel=\"noopener\">SiliconANGLE</a>, <a href=\"https://www.finsmes.com/2026/12/minoic-intelligence-raises-5-9m-in-pre-seed-and-seed-funding.html\" target=\"_blank\" rel=\"noopener\">FinSMEs</a>. Accessed Dec 23, 2026."
+   },
+   {
+    "t": "Funding & customers",
+    "dl": [
+     [
+      "This round",
+      "US$5.9M pre-seed and seed (out of stealth Dec 17, 2026)"
+     ],
+     [
+      "Investors",
+      "A*, Sunflower, Valkyrie Ventures, Karman Ventures, Bobcat, Aether VC, 1616 Ventures, 33 East"
+     ],
+     [
+      "Lead",
+      "Not disclosed"
+     ],
+     [
+      "Named customers",
+      "Not disclosed"
+     ]
+    ],
+    "src": "Sources: <a href=\"https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/\" target=\"_blank\" rel=\"noopener\">SiliconANGLE</a>, <a href=\"https://www.finsmes.com/2026/12/minoic-intelligence-raises-5-9m-in-pre-seed-and-seed-funding.html\" target=\"_blank\" rel=\"noopener\">FinSMEs</a>. Accessed Dec 23, 2026."
+   },
+   {
+    "t": "What it does",
+    "dl": [
+     [
+      "Product",
+      "AI Super Operator: pulls site-wide sensor data, supervises production and material quality, operates existing heavy equipment"
+     ],
+     [
+      "Humans",
+      "Supervise from a safer distance and decide with the system when to slow down or prevent overflows"
+     ],
+     [
+      "First site",
+      "Open-pit limestone quarries (e.g. particle-size monitoring)"
+     ],
+     [
+      "Next",
+      "Cement, metals, food and other plants"
+     ]
+    ],
+    "src": "Source: <a href=\"https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/\" target=\"_blank\" rel=\"noopener\">SiliconANGLE</a>. No Taiwan mention and no performance figures. Accessed Dec 23, 2026."
+   },
+   {
+    "t": "Why levels",
+    "dl": [
+     [
+      "Guidance",
+      "Led by US CISA and Australia's ASD's ACSC, co-signed by NSA, FBI, Germany's BSI, UK NCSC and others: nine agencies"
+     ],
+     [
+      "Date",
+      "Dec 3, 2025"
+     ],
+     [
+      "Key point",
+      "Keep a human in the loop for critical actions; build fail-safes and a known safe state"
+     ],
+     [
+      "So",
+      "Whether AI may act is decided machine by machine"
+     ]
+    ],
+    "src": "Source: <a href=\"https://www.cyber.gov.au/business-government/secure-design/operational-technology-environments/principles-for-the-secure-integration-of-artificial-intelligence-in-operational-technology\" target=\"_blank\" rel=\"noopener\">ASD’s ACSC / CISA</a>. Accessed Dec 23, 2026."
+   }
+  ],
+  "steps": [
+   {
+    "t": "1. List the equipment",
+    "p": "Pick one line and list every machine: name, controller make and model (PLC, temperature controller, drive), existing sensors and cameras, and where the data lives. Photograph nameplates you can't read."
+   },
+   {
+    "t": "2. Give each machine a level",
+    "p": "Read: AI only reads data and sends no commands. Suggest: AI proposes a setting and a person confirms. Act: AI may change it directly. Food sterilization temperatures, metal-shop safety interlocks and injection holding pressure start at read or suggest."
+   },
+   {
+    "t": "3. Name who can stop it",
+    "p": "Write one name per machine: who can stop the AI at any time and who approves moving it up to act. Every shift needs someone. Before moving up, run at suggest for a while and log how often people reject its suggestions, and why."
+   },
+   {
+    "t": "4. Write the fallback",
+    "p": "If the AI disconnects, data looks wrong or someone presses stop, define the safe state and who switches back to manual. Post the steps at the machine and rehearse once before go-live, then add the senior operators' list of moves that must never happen."
+   }
+  ],
+  "faq": [
+   {
+    "t": "Does Minoic work in Taiwan?",
+    "p": "Reports say it starts with US quarries and then cement, metals and food plants; Taiwan isn't mentioned. We have no relationship with Minoic."
+   },
+   {
+    "t": "Do small plants need this?",
+    "p": "Yes. One line with under ten machines takes an afternoon, and the same sheet works for every AI vendor you talk to."
+   },
+   {
+    "t": "What if old machines aren't networked?",
+    "p": "Stay at read: add sensors or cameras to collect data without touching the original controls. Minoic says it uses commercially available sensors."
+   },
+   {
+    "t": "What does it cost?",
+    "p": "Pricing isn't public. Ask the vendor, with your equipment list and levels ready so quotes are comparable."
+   }
+  ],
+  "next_h": "Looking for a Taiwan plant to pilot with?",
+  "next_p": "Takeaway: ask a pilot plant for its equipment list with a read, suggest or act level for each machine, plus who can stop the AI. Email us your industry, the controllers you integrate with and the level you need; we look for Taiwan food, metal and plastics plants willing to run a supervised pilot.",
+  "next": [
+   [
+    "Email your request",
+    "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20AI%20operator%20pilot%20site&body=Hi%20B2BWorks%2C%0A%0AWe%20build%20AI%20that%20works%20with%20existing%20plant%20equipment%20and%20want%20a%20pilot%20site%20in%20Taiwan.%0AIndustry%20%28food%20/%20metal%20/%20plastics%20/%20other%29%3A%0AEquipment%20and%20controllers%20we%20can%20integrate%20with%3A%0ARead-only%2C%20suggest%2C%20or%20act%20in%20the%20pilot%3A%0A"
+   ],
+   [
+    "See Minoic's full record",
+    "../track.html?en#p3-10"
+   ],
+   [
+    "See other startups",
+    "../en.html"
+   ],
+   [
+    "More articles",
+    "index.html#en"
+   ]
+  ],
+  "next_src": "This page summarizes public reports. We have no relationship with Minoic Intelligence or its investors."
+ }
+}
