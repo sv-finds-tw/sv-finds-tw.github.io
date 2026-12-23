@@ -30,7 +30,7 @@
  },
  "line": "@119czdud（賦展 LINE，工廠登記）",
  "mail": "bin@flowchaintech.com（英文頁新創詢問）",
- "startups_tracked": 24,
+ "startups_tracked": 25,
  "topics_done": [
   "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
   "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）",
@@ -42,7 +42,8 @@
   "食品包材代工廠報價要寫哪些數字：OAASIS（荷蘭，累計 740 萬歐元）AI 排計畫會算產能、倉容、最小訂購量、保存期限；報價寫 3 段 MOQ＋幣別 FOB、出貨時剩餘效期、月產能含旺季、3 種交期（中英文章）",
   "工廠可以賣機器人訓練資料嗎：Aktoria Robotics（舊金山，種子輪 600 萬美元，每月逾 1 萬小時可用資料）；錄前確認客戶合約、畫面機密、驗收標準、按錄到或通過的時數付錢；台灣和椿 12/16 啟用 250 坪資料收集中心（中英文章）",
   "台灣無人機零件廠怎麼接美國訂單：Bloom（底特律，種子輪 360 萬美元，140 多家、2,000 多次媒合，主要找美國廠）；料源清單＋工研院 Green UAS 評估（20 多家申請；整機出口 Q1 36.4 億）（中英文章）",
-  "化工廠導入 AI 能少停機多少：Aleph（新加坡，pre-Series A 200 萬美元，累計 275 萬；說單一化工廠非計畫停機降 35%）；試點前量停機時數、每噸能耗、良率＋停機原因分類＋誰能改參數（中英文章）"
+  "化工廠導入 AI 能少停機多少：Aleph（新加坡，pre-Series A 200 萬美元，累計 275 萬；說單一化工廠非計畫停機降 35%）；試點前量停機時數、每噸能耗、良率＋停機原因分類＋誰能改參數（中英文章）",
+  "工廠舊設備能讓 AI 直接操作嗎：Minoic Intelligence（麻州劍橋，2025 年成立，種子前輪＋種子輪 590 萬美元，AI Super Operator 操作現有重型設備；採石場→水泥、金屬、食品）；逐台標看／建議／動手、誰能叫停、退回手動；CISA/ASD 等 9 機關 2025-12-03 指引（中英文章）"
  ],
  "topics_plan": [
   "CNC／鈑金打樣多少錢、多久（要先找到公開報價）",
@@ -203,8 +204,8 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "tag": "🔴",
+   "read_at": "2026-12-23 12:10（資料到 12/21，滿 7 天 0 曝光）",
    "asof": ""
   },
   {
@@ -220,8 +221,8 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "tag": "🔴",
+   "read_at": "2026-12-23 12:10（資料到 12/21，滿 7 天 0 曝光）",
    "asof": ""
   },
   {
@@ -233,12 +234,15 @@
    "shorts": [
     "t0OyIPImHAs"
    ],
-   "impr": 0,
+   "impr": 1,
    "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
-   "asof": ""
+   "pos": 1,
+   "tag": "🟡",
+   "read_at": "2026-12-23 12:10（資料到 12/21）",
+   "asof": "",
+   "title_old": "線束打樣要多久、多少錢？",
+   "title_new": "線束打樣多少錢？6 芯一條 50.74 美元、3–6 個工作天（美國公開報價）",
+   "retitle": "2026-12-23"
   },
   {
    "d": "2026-12-17",
@@ -254,7 +258,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
    "asof": ""
   },
   {
@@ -268,7 +272,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
    "debate": {
     "d": "2026-12-18",
     "ais": [
@@ -317,7 +321,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
    "debate": {
     "d": "2026-12-18",
     "ais": [
@@ -366,7 +370,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
    "debate": {
     "d": "2026-12-19",
     "ais": [],
@@ -404,7 +408,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20 12:10（Search Console 資料到 12/18，本篇 0 曝光）",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
    "debate": {
     "d": "2026-12-19",
     "ais": [],
@@ -442,7 +446,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（新發布）",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
    "debate": {
     "d": "2026-12-20",
     "ais": [
@@ -480,7 +484,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（新發布）",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
    "debate": {
     "d": "2026-12-20",
     "ais": [
@@ -518,7 +522,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（新上線）",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
    "debate": {
     "d": "2026-12-20",
     "ais": [
@@ -548,7 +552,7 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read_at": "2026-12-20（新上線）",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
    "debate": {
     "d": "2026-12-20",
     "ais": [
@@ -595,7 +599,9 @@
      "能追蹤": 8
     },
     "note": "未完整辯論：ChatGPT 輸入框有別的排程未送出的草稿，第一次送出併到那段草稿、回答答非所問，之後不覆蓋該草稿；Grok 送出被自動模式擋下"
-   }
+   },
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+   "index_req": "2026-12-23"
   },
   {
    "d": "2026-12-21",
@@ -625,7 +631,9 @@
      "能追蹤": 8
     },
     "note": "未完整辯論：ChatGPT 輸入框有別的排程未送出的草稿，第一次送出併到那段草稿、回答答非所問，之後不覆蓋該草稿；Grok 送出被自動模式擋下"
-   }
+   },
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+   "index_req": "2026-12-23"
   },
   {
    "d": "2026-12-21",
@@ -659,7 +667,8 @@
      "能追蹤": 8
     },
     "note": "ChatGPT 沒用：輸入框有別的項目（全職媽媽題）未送出的草稿，不覆蓋；本趟把那個分頁導去 Grok，草稿是否保留未確認"
-   }
+   },
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
   },
   {
    "d": "2026-12-21",
@@ -693,7 +702,8 @@
      "能追蹤": 8
     },
     "note": "ChatGPT 沒用：輸入框有別的項目（全職媽媽題）未送出的草稿，不覆蓋；本趟把那個分頁導去 Grok，草稿是否保留未確認"
-   }
+   },
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
   },
   {
    "d": "2026-12-22",
@@ -716,7 +726,8 @@
     "note": "未辯論：Gemini 輸入後送出鈕按了沒有反應（頁面空白、讀不到回答）；ChatGPT、Grok 本趟沒開。Claude 照四條件自審：原創（Bloom 只找美國廠＋台灣 Green UAS 的組合角度）、可查證（數字都有來源）、有人搜（無人機零件 美國訂單）、能追蹤（Green UAS 評估進度）"
    },
    "url": "https://sv-finds-tw.github.io/a/taiwan-drone-parts-us-orders.html",
-   "title": "台灣無人機零件廠怎麼接美國訂單？先備好料源清單"
+   "title": "台灣無人機零件廠怎麼接美國訂單？先備好料源清單",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
   },
   {
    "d": "2026-12-22",
@@ -739,7 +750,8 @@
     "note": "未辯論：Gemini 輸入後送出鈕按了沒有反應（頁面空白、讀不到回答）；ChatGPT、Grok 本趟沒開。Claude 照四條件自審：原創（Bloom 只找美國廠＋台灣 Green UAS 的組合角度）、可查證（數字都有來源）、有人搜（無人機零件 美國訂單）、能追蹤（Green UAS 評估進度）"
    },
    "url": "https://sv-finds-tw.github.io/a/en-taiwan-drone-parts-us-orders.html",
-   "title": "Need non-China drone parts? How to vet Taiwan suppliers"
+   "title": "Need non-China drone parts? How to vet Taiwan suppliers",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
   },
   {
    "d": "2026-12-22",
@@ -769,7 +781,8 @@
     "note": "只問 ChatGPT 1 輪（Gemini、Grok 本趟沒開）；ChatGPT 補充：停機原因分類、產品組合與負載，已採用"
    },
    "url": "https://sv-finds-tw.github.io/a/process-plant-ai-downtime-baseline.html",
-   "title": "化工廠導入 AI 能少停機多少？試點前先量好 3 個基準數字"
+   "title": "化工廠導入 AI 能少停機多少？試點前先量好 3 個基準數字",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
   },
   {
    "d": "2026-12-22",
@@ -799,7 +812,60 @@
     "note": "只問 ChatGPT 1 輪（Gemini、Grok 本趟沒開）；ChatGPT 補充：停機原因分類、產品組合與負載，已採用"
    },
    "url": "https://sv-finds-tw.github.io/a/en-process-plant-ai-downtime-baseline.html",
-   "title": "AI for chemical plant downtime: what to measure before a pilot"
+   "title": "AI for chemical plant downtime: what to measure before a pilot",
+   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
+  },
+  {
+   "d": "2026-12-23",
+   "lang": "zh",
+   "kw": "AI 接 工廠 舊設備",
+   "startup": "Minoic Intelligence",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "asof": "新文章",
+   "byline": true,
+   "debate": {
+    "d": "2026-12-23",
+    "ais": [
+     "ChatGPT"
+    ],
+    "rounds": 1,
+    "idea": "AI 接舊設備前，逐台標『看／建議／動手』三級，指定誰能叫停、斷線怎麼退回手動；對照 CISA 與 ASD 等 9 機關 2025-12-03 AI 接 OT 指引",
+    "killed": [],
+    "score": null,
+    "note": "只問 ChatGPT 1 輪（原創觀點：先盤點誰有權讓機器停下來；自評弱點：低估老師傅的隱性知識→已併入第 4 步）；Gemini、Grok 本趟沒開。Claude 查證：指引日期與 9 個聯名機關"
+   },
+   "url": "https://sv-finds-tw.github.io/a/ai-operator-existing-equipment-permissions.html",
+   "title": "工廠舊設備能讓 AI 直接操作嗎？先把每台機器分成「看、建議、動手」三級",
+   "indexnow": "2026-12-23"
+  },
+  {
+   "d": "2026-12-23",
+   "lang": "en",
+   "kw": "AI operator existing plant equipment",
+   "startup": "Minoic Intelligence",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "asof": "新文章",
+   "byline": true,
+   "debate": {
+    "d": "2026-12-23",
+    "ais": [
+     "ChatGPT"
+    ],
+    "rounds": 1,
+    "idea": "AI 接舊設備前，逐台標『看／建議／動手』三級，指定誰能叫停、斷線怎麼退回手動；對照 CISA 與 ASD 等 9 機關 2025-12-03 AI 接 OT 指引",
+    "killed": [],
+    "score": null,
+    "note": "只問 ChatGPT 1 輪（原創觀點：先盤點誰有權讓機器停下來；自評弱點：低估老師傅的隱性知識→已併入第 4 步）；Gemini、Grok 本趟沒開。Claude 查證：指引日期與 9 個聯名機關"
+   },
+   "url": "https://sv-finds-tw.github.io/a/en-ai-operator-existing-equipment-permissions.html",
+   "title": "Can AI run a factory's existing machines? Sort each into read, suggest, act",
+   "indexnow": "2026-12-23"
   }
  ],
  "music_used": [
@@ -861,20 +927,24 @@
  "music_missing": 0,
  "queue": [
   {
-   "what": "12/23 要求建立索引：a/moq-shelf-life-quote-ai-planning.html、a/en-moq-shelf-life-quote-ai-planning.html（滿 3 天仍 0 曝光才送）",
-   "why": "12/21 12:00 那趟：管路兩篇網址檢查已顯示『已要求建立索引』，從 queue 移除"
-  },
-  {
    "what": "12/25 無人機零件兩篇滿 3 天，0 曝光就要求建立索引",
    "why": "規則：第 3 天 0 曝光"
   },
   {
-   "what": "12/23 12/16 兩篇（Vision Lab 影片授權）滿 7 天，仍 0 曝光就換主題方向",
-   "why": "規則：滿 7 天"
-  },
-  {
    "what": "12/25 Aleph 兩篇滿 3 天，0 曝光就要求建立索引",
    "why": "規則：第 3 天 0 曝光"
+  },
+  {
+   "what": "12/26 Minoic 兩篇（ai-operator-existing-equipment-permissions）滿 3 天，0 曝光就要求建立索引",
+   "why": "規則：第 3 天 0 曝光"
+  },
+  {
+   "what": "12/24 比線束中文篇改標題前後曝光（改前 28 天曝光 1、排名 1、點擊 0）",
+   "why": "改一件事：隔天比"
+  },
+  {
+   "what": "12/25 sitemap 12/22 重送滿 3 天仍無法擷取就再重送",
+   "why": "規則"
   }
  ],
  "metrics": [
@@ -1201,6 +1271,45 @@
     "d": "2026-12-22",
     "urls": 5
    }
+  },
+  {
+   "d": "2026-12-23",
+   "read_at": "12:10",
+   "run": "12:00",
+   "site": {
+    "svfindstw": "1（12:10 讀，當天未過完）",
+    "svfindstw-en": "0（12:10 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 0,
+    "svfindstw-en": 0
+   },
+   "yt": "停更（不讀）",
+   "gsc": {
+    "impr": 2,
+    "clicks": 0,
+    "pos": 5.5,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0
+     },
+     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 1
+     }
+    },
+    "asof": "資料到 2026-12-21（28 天）",
+    "sitemap": "12/22 重送，仍顯示『無法擷取』（第 1 天）",
+    "index_request": "食品包材中英兩篇：不在 Google 服務中，已要求建立索引"
+   },
+   "line": "未檢查（LINE 後台需要創辦人重新登入）",
+   "email_inquiry": 0,
+   "indexnow": {
+    "d": "2026-12-23",
+    "urls": 6
+   }
   }
  ],
  "gate": {
@@ -1209,7 +1318,7 @@
   "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
   "best_site_day": 27,
   "note": "2026-12-18 起只看網站",
-  "last_check": "2026-12-22"
+  "last_check": "2026-12-23"
  },
  "run": [
   {
@@ -1277,6 +1386,12 @@
    "t": "12:00（13:55 啟動）",
    "ok": true,
    "why": "中英新文章上線（化工廠導入 AI 能少停機多少／Aleph）；YT 停更不算。辯論只有 ChatGPT 1 輪"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "12:00",
+   "ok": true,
+   "why": "中英新文章上線（工廠舊設備能讓 AI 直接操作嗎／Minoic）；YT 停更不算。辯論只有 ChatGPT 1 輪"
   }
  ],
  "log": [
@@ -1377,6 +1492,15 @@
    "next": "12/23 比頁尾改動前後造訪；12/23 12/16 兩篇滿 7 天看曝光；12/23 食品包材兩篇滿 3 天；12/25 無人機、Aleph 兩篇滿 3 天",
    "fix": "旁觀建議採用：英文結尾加可直接引用的一句『試點前向工廠要這三個基準』並列 NDA。不採用：改用車縫廠例子與每件工時（本文對象是製程廠）。",
    "note": "不收：Persim Labs（種子輪 1,200 萬美元超過門檻、12/16 已過 72 小時）、Vound AI（12/9 舊聞）、Farmevo（農業遙測、2025 舊聞）"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "12:00",
+   "done": "量造訪（12/22 全天中 0 英 0；12/23 到 12:10 中 1 英 0）與 Search Console（到 12/21，28 天曝光 2：首頁 1、線束中文 1 排名 1）；食品包材中英兩篇要求建立索引；新增 Minoic Intelligence（25 家）；中英文章《工廠舊設備能讓 AI 直接操作嗎？》；文章產生器補 og:image、twitter:card、Article image 與 citation（第三十一、三十二節）；改一件事：線束中文篇標題與描述（🟡），改前 28 天曝光 1、點擊 0；首頁與英文首頁頁尾『最新』改連今天文章；Gmail 無 SV Finds Taiwan 新信；IndexNow 送 6 個網址；上線 11 檔 SHA-256 全部相符；追蹤文件加 Minoic 一列",
+   "stuck": "LINE 後台未檢查（要創辦人重新登入）",
+   "next": "12/24 比線束改標題前後；12/25 無人機、Aleph 兩篇滿 3 天；12/25 sitemap 滿 3 天；12/26 Minoic 兩篇滿 3 天",
+   "fix": "旁觀建議採用：車縫廠二代『叫停與退回手動的步驟貼在機台旁』、矽谷創辦人『升級成動手前先在建議級記錄被否決幾次』，中英第 3、4 步已改。不採用：補每台設備付費客戶與回收期（報導沒有，不估）。12/16 影片授權兩篇滿 7 天 0 曝光→🔴，『工廠影片授權收入』方向暫停往下寫。",
+   "note": "不收：Persim Labs（種子 1,200 萬美元超過門檻）、Vertical（1,500 萬）、Nexus Additive（已收）；Minoic 12/17 出關、FinSMEs 12/21 報導在 72 小時內"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"

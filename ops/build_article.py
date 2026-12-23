@@ -42,6 +42,12 @@ def page(D,L):
     ld=[{"@type":"Article","headline":d['h1'],"description":d['desc'],"inlanguage":None,"datePublished":D['date'],"dateModified":D.get('mod',D['date']),"mainEntityOfPage":B+f[L],"author":({"@type":"Person","name":"Bin Chang","alternateName":"張原賓","url":B+"author-en.html"} if en else {"@type":"Person","name":"張原賓","alternateName":"Bin Chang","url":B+"author.html"}),"publisher":{"@type":"Organization","name":"B2BWorks","url":"https://b2bworks.ai/"},"articleBody":plain(d['answer'])},
         {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q['t'],"acceptedAnswer":{"@type":"Answer","text":plain(q['p'])}} for q in d['faq']]}]
     del ld[0]["inlanguage"]; ld[0]["inLanguage"]='en' if en else 'zh-TW'
+    ld[0]["image"]=B+('og-en.jpg' if en else 'og.jpg')
+    cit=[];seen=set()
+    for u,n in re.findall(r'<a href="(https?://[^"]+)"[^>]*>([^<]+)</a>',json.dumps(d,ensure_ascii=False).replace('\\"','"')):
+        if u.startswith(B) or u in seen or 'line.me' in u: continue
+        seen.add(u);cit.append({"@type":"CreativeWork","name":n,"url":u})
+    ld[0]["citation"]=cit[:10]
     rail=''.join(f'<button data-go="{i}"><b>{i+1}</b>{e(x)}</button>' for i,x in enumerate(d['rail']))
     big=''.join(f'<div><b>{e(a)}</b><span>{e(b)}</span></div>' for a,b in d['big'])
     jump=''.join(f'<button data-go="{i}">{e(t)}</button>' for i,t in d['jump'])
@@ -50,7 +56,7 @@ def page(D,L):
 <html lang="{'en' if en else 'zh-TW'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(d['title'])}</title><meta name="description" content="{e(d['desc'])}">
 <link rel="canonical" href="{B+f[L]}"><link rel="alternate" hreflang="zh-TW" href="{B+f['zh']}"><link rel="alternate" hreflang="en" href="{B+f['en']}">
-<meta property="og:type" content="article"><meta property="og:title" content="{e(d['title'])}"><meta property="og:description" content="{e(d['desc'])}"><meta property="og:url" content="{B+f[L]}"><meta name="theme-color" content="#07080b">
+<meta property="og:type" content="article"><meta property="og:title" content="{e(d['title'])}"><meta property="og:description" content="{e(d['desc'])}"><meta property="og:url" content="{B+f[L]}"><meta property="og:image" content="{B+('og-en.jpg' if en else 'og.jpg')}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#07080b">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":ld},ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body>
