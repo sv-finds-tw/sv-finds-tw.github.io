@@ -939,12 +939,16 @@
    "why": "規則：第 3 天 0 曝光"
   },
   {
-   "what": "12/24 比線束中文篇改標題前後曝光（改前 28 天曝光 1、排名 1、點擊 0）",
-   "why": "改一件事：隔天比"
-  },
-  {
    "what": "12/25 sitemap 12/22 重送滿 3 天仍無法擷取就再重送",
    "why": "規則"
+  },
+  {
+   "what": "12/25 起：us-rfq-quote-response-time（中）要求建立索引（12/24 被 Google 每日配額擋）",
+   "why": "網址審查：不在 Google 服務中，Google 還不知道這個網址"
+  },
+  {
+   "what": "12/31 比首頁加全部文章連結前後：Google 已編入頁數（改前 3 頁）",
+   "why": "seo_edits 12/24"
   }
  ],
  "metrics": [
@@ -1310,6 +1314,45 @@
     "d": "2026-12-23",
     "urls": 6
    }
+  },
+  {
+   "d": "2026-12-24",
+   "read_at": "10:30",
+   "run": "10:23",
+   "site": {
+    "svfindstw": "1（10:30 讀，當天未過完）",
+    "svfindstw-en": "0（10:30 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 3,
+    "svfindstw-en": 2
+   },
+   "yt": "停更（不讀）",
+   "gsc": {
+    "impr": 2,
+    "clicks": 0,
+    "pos": 5.5,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0
+     },
+     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 1
+     }
+    },
+    "asof": "資料到 2026-12-22（28 天）",
+    "indexed_pages": 3,
+    "sitemap": "12/22 重送，仍『無法擷取』（第 2 天）",
+    "inspect": {
+     "en-custom-wire-harness-cost-lead-time": "已編入索引",
+     "us-rfq-quote-response-time": "不在 Google 服務中（Google 無法辨識的網址，未偵測到 sitemap 或參照網頁）；要求建立索引被每日配額擋"
+    }
+   },
+   "line": "未檢查（要創辦人重新登入）",
+   "email_inquiry": "未查"
   }
  ],
  "gate": {
@@ -1318,7 +1361,7 @@
   "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
   "best_site_day": 27,
   "note": "2026-12-18 起只看網站",
-  "last_check": "2026-12-23"
+  "last_check": "2026-12-24"
  },
  "run": [
   {
@@ -1392,6 +1435,12 @@
    "t": "12:00",
    "ok": true,
    "why": "中英新文章上線（工廠舊設備能讓 AI 直接操作嗎／Minoic）；YT 停更不算。辯論只有 ChatGPT 1 輪"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "10:23",
+   "ok": true,
+   "why": "新創已查（72 小時內沒有符合的新創）；SEO B 類：首頁加全部文章連結（本週第 2 頁）；YT 停更不算"
   }
  ],
  "log": [
@@ -1501,7 +1550,41 @@
    "next": "12/24 比線束改標題前後；12/25 無人機、Aleph 兩篇滿 3 天；12/25 sitemap 滿 3 天；12/26 Minoic 兩篇滿 3 天",
    "fix": "旁觀建議採用：車縫廠二代『叫停與退回手動的步驟貼在機台旁』、矽谷創辦人『升級成動手前先在建議級記錄被否決幾次』，中英第 3、4 步已改。不採用：補每台設備付費客戶與回收期（報導沒有，不估）。12/16 影片授權兩篇滿 7 天 0 曝光→🔴，『工廠影片授權收入』方向暫停往下寫。",
    "note": "不收：Persim Labs（種子 1,200 萬美元超過門檻）、Vertical（1,500 萬）、Nexus Additive（已收）；Minoic 12/17 出關、FinSMEs 12/21 報導在 72 小時內"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "10:23",
+   "done": "量造訪（12/23 全天中 3 英 2；12/24 到 10:30 中 1 英 0）與 Search Console（到 12/22，28 天曝光 2，已編入 3 頁）；網址審查：英文線束篇已編入、中文詢價篇未編入（要求建立索引被配額擋）；72 小時內沒有新的符合條件新創；SEO B：首頁與英文首頁『新創總表』彈窗加全部文章連結（facts.js）；sitemap 首頁 lastmod 12/24；IndexNow 2 個網址",
+   "stuck": "Google 要求建立索引今日配額已滿；LINE 後台未檢查（要創辦人重新登入）",
+   "next": "12/25 無人機、Aleph 滿 3 天；12/25 sitemap 滿 3 天再重送；12/25 中文詢價篇要求建立索引；12/26 Minoic；12/31 比收錄頁數",
+   "fix": "旁觀建議：連結藏在彈窗、多數訪客看不到→本次目的是讓 Google 爬得到，不移到首屏（版面大改要創辦人確認）；每篇補一行數字摘要、分『給工廠主／給客戶』兩組→記下，鎖 14 天後再考慮。",
+   "note": "不收：Artly（累計 2,300 萬美元、咖啡機器人、12/17）、Flexxbotics（12/16，已收）、Physicl（模擬資料，非工廠）、Isomorph（印度企業 AI）"
   }
  ],
- "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒"
+ "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
+ "seo_edits": [
+  {
+   "d": "2026-12-23",
+   "url": "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html",
+   "w": "改標題與描述（12/23 記在『改一件事』，補記）",
+   "b": {
+    "impr": 1,
+    "clicks": 0,
+    "pos": 1
+   },
+   "due": "2027-01-06"
+  },
+  {
+   "d": "2026-12-24",
+   "url": "https://sv-finds-tw.github.io/ ＋ /en.html",
+   "w": "首頁『新創總表』彈窗加『全部文章』純 HTML 連結（中 11 篇、英 11 篇），改 facts.js 產生器；讓 Google 從已收錄的首頁找到還沒收錄的文章",
+   "b": {
+    "impr": 1,
+    "clicks": 0,
+    "pos": 10,
+    "google_indexed_pages": 3
+   },
+   "due": "2027-01-07"
+  }
+ ]
 }
