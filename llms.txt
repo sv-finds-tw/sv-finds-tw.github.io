@@ -31,7 +31,7 @@
 - [What should a Taiwan food or packaging supplier put in a quote?](https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html)
 
 - [Bin Chang](https://sv-finds-tw.github.io/author-en.html): Bin Chang is the editor responsible for SV Finds Taiwan: 10 years on factory floors in 5 countries. Who he is, how this site is put together, and how to report an error.
-- [張原賓](https://sv-finds-tw.github.io/author.html): 矽谷找台廠的內容負責人張原賓：製造業現場 10 年、待過 5 個國家。這一頁說明他是誰、本站內容怎麼整理、發現錯誤怎麼回報。
+- [Bin Chang](https://sv-finds-tw.github.io/author.html): Who edits this site, how the content is checked, and how to report an error.
 
 ## Related sites (same editor)
 - [海外螺絲採購單庫](https://b2bworks-taiwan.github.io/): 每天找海外扣件標案
