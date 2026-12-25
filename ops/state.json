@@ -927,27 +927,27 @@
  "music_missing": 0,
  "queue": [
   {
-   "what": "12/25 無人機零件兩篇滿 3 天，0 曝光就要求建立索引",
-   "why": "規則：第 3 天 0 曝光"
+   "what": "12/26 起：Aleph 中英（process-plant-ai-downtime-baseline）要求建立索引（每站每天最多 2 頁）",
+   "why": "未編入：Google 無法辨識的網址"
   },
   {
-   "what": "12/25 Aleph 兩篇滿 3 天，0 曝光就要求建立索引",
-   "why": "規則：第 3 天 0 曝光"
+   "what": "12/26 起：無人機英文（en-taiwan-drone-parts-us-orders）、詢價英文（en-us-rfq-quote-response-time）要求建立索引",
+   "why": "未編入"
+  },
+  {
+   "what": "之後：en.html、track.html 要求建立索引",
+   "why": "未編入：Google 無法辨識的網址"
   },
   {
    "what": "12/26 Minoic 兩篇（ai-operator-existing-equipment-permissions）滿 3 天，0 曝光就要求建立索引",
    "why": "規則：第 3 天 0 曝光"
   },
   {
-   "what": "12/25 sitemap 12/22 重送滿 3 天仍無法擷取就再重送",
+   "what": "12/28 sitemap 12/25 重送滿 3 天仍無法擷取就再重送",
    "why": "規則"
   },
   {
-   "what": "12/25 起：us-rfq-quote-response-time（中）要求建立索引（12/24 被 Google 每日配額擋）",
-   "why": "網址審查：不在 Google 服務中，Google 還不知道這個網址"
-  },
-  {
-   "what": "12/31 比首頁加全部文章連結前後：Google 已編入頁數（改前 3 頁）",
+   "what": "12/31 比首頁加全部文章連結前後：Google 已編入頁數（改前 3 頁，12/25 已 5 頁）",
    "why": "seo_edits 12/24"
   }
  ],
@@ -1353,6 +1353,58 @@
    },
    "line": "未檢查（要創辦人重新登入）",
    "email_inquiry": "未查"
+  },
+  {
+   "d": "2026-12-25",
+   "read_at": "10:35",
+   "run": "10:23",
+   "site": {
+    "svfindstw": "0（10:35 讀，當天未過完）",
+    "svfindstw-en": "0（10:35 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 3,
+    "svfindstw-en": 0
+   },
+   "site_7d": {
+    "d": "12/18–12/24",
+    "zh": 15,
+    "en": 6,
+    "total": 21,
+    "prev_7d_total": "45（12/11–12/17 有記錄的天數）",
+    "trend": "↓"
+   },
+   "yt": "本站排程不碰（12/26 起由 YT 新風格排程做，RULES 第四十三節）",
+   "gsc": {
+    "impr": 2,
+    "clicks": 0,
+    "pos": 5.5,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 10
+     },
+     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 1
+     }
+    },
+    "asof": "資料到 2026-12-22（28 天；來源：SEO 官方資料試算表，第四十五節）",
+    "indexed_pages": 5,
+    "indexed_list": [
+     "/",
+     "/a/custom-wire-harness-cost-lead-time.html",
+     "/a/en-custom-wire-harness-cost-lead-time.html",
+     "/a/moq-shelf-life-quote-ai-planning.html",
+     "/a/en-moq-shelf-life-quote-ai-planning.html"
+    ],
+    "sitemap": "12/25 重送（12/22 那次滿 3 天仍『無法擷取』）",
+    "index_request": "已要求建立索引：taiwan-drone-parts-us-orders（中）、us-rfq-quote-response-time（中）；今天本站 2 頁額度用完"
+   },
+   "line": "未檢查（LINE 後台轉登入頁，要創辦人重新登入）",
+   "email_inquiry": 0
   }
  ],
  "gate": {
@@ -1361,7 +1413,7 @@
   "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
   "best_site_day": 27,
   "note": "2026-12-18 起只看網站",
-  "last_check": "2026-12-24"
+  "last_check": "2026-12-25"
  },
  "run": [
   {
@@ -1441,6 +1493,12 @@
    "t": "10:23",
    "ok": true,
    "why": "新創已查（72 小時內沒有符合的新創）；SEO B 類：首頁加全部文章連結（本週第 2 頁）；YT 停更不算"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "10:23",
+   "ok": true,
+   "why": "新創已查（72 小時內沒有符合的新創）；SEO B：本週已改滿 2 頁，今天只做收錄（2 頁要求建立索引＋sitemap 重送）；YT 不在本排程"
   }
  ],
  "log": [
@@ -1559,6 +1617,15 @@
    "next": "12/25 無人機、Aleph 滿 3 天；12/25 sitemap 滿 3 天再重送；12/25 中文詢價篇要求建立索引；12/26 Minoic；12/31 比收錄頁數",
    "fix": "旁觀建議：連結藏在彈窗、多數訪客看不到→本次目的是讓 Google 爬得到，不移到首屏（版面大改要創辦人確認）；每篇補一行數字摘要、分『給工廠主／給客戶』兩組→記下，鎖 14 天後再考慮。",
    "note": "不收：Artly（累計 2,300 萬美元、咖啡機器人、12/17）、Flexxbotics（12/16，已收）、Physicl（模擬資料，非工廠）、Isomorph（印度企業 AI）"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "10:23",
+   "done": "量造訪（12/24 全天中 3 英 0；12/25 到 10:35 中 0 英 0；7 天 21 人 ↓）與 Search Console（讀官方資料試算表，到 12/22，28 天曝光 2，已編入 5 頁＝首頁、線束中英、包材中英）；要求建立索引：無人機中文、詢價中文；sitemap 重送；Gmail 3 天內無 SV Finds Taiwan 來信；72 小時內沒有新的符合條件新創；網站檔案今天沒改（不需上線、不送 IndexNow）",
+   "stuck": "LINE 後台要創辦人重新登入",
+   "next": "12/26 Aleph 中英要求建立索引、Minoic 滿 3 天；12/28 sitemap；12/28 週一新的一週可再改 1–2 頁；12/31 比收錄頁數",
+   "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比），造訪太少隔天比不出差別",
+   "note": "不收：Kintai（€2.5 億）、Persim Labs（1,200 萬美元超過門檻）、Vertical（1,500 萬）、Vound AI（1,500 萬、12/9）、Manudata.ai（印度，查不到募資新聞與日期）"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
