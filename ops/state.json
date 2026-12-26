@@ -927,11 +927,11 @@
  "music_missing": 0,
  "queue": [
   {
-   "what": "12/26 起：Aleph 中英（process-plant-ai-downtime-baseline）要求建立索引（每站每天最多 2 頁）",
-   "why": "未編入：Google 無法辨識的網址"
+   "what": "12/27 起：Aleph 英文（en-process-plant-ai-downtime-baseline）網址審查確認是否已要求建立索引，沒有就送",
+   "why": "12/26 畫面沒切換成功，未確認"
   },
   {
-   "what": "12/26 起：無人機英文（en-taiwan-drone-parts-us-orders）、詢價英文（en-us-rfq-quote-response-time）要求建立索引",
+   "what": "12/27 起：無人機英文（en-taiwan-drone-parts-us-orders）、詢價英文（en-us-rfq-quote-response-time）要求建立索引",
    "why": "未編入"
   },
   {
@@ -939,12 +939,12 @@
    "why": "未編入：Google 無法辨識的網址"
   },
   {
-   "what": "12/26 Minoic 兩篇（ai-operator-existing-equipment-permissions）滿 3 天，0 曝光就要求建立索引",
-   "why": "規則：第 3 天 0 曝光"
-  },
-  {
    "what": "12/28 sitemap 12/25 重送滿 3 天仍無法擷取就再重送",
    "why": "規則"
+  },
+  {
+   "what": "12/28 週一新的一週：SEO B 可再改 1–2 頁",
+   "why": "本週 12/23、12/24 已改滿 2 頁"
   },
   {
    "what": "12/31 比首頁加全部文章連結前後：Google 已編入頁數（改前 3 頁，12/25 已 5 頁）",
@@ -1405,6 +1405,51 @@
    },
    "line": "未檢查（LINE 後台轉登入頁，要創辦人重新登入）",
    "email_inquiry": 0
+  },
+  {
+   "d": "2026-12-26",
+   "read_at": "13:00",
+   "run": "10:23（12:59 才啟動）",
+   "site": {
+    "svfindstw": "0（13:00 讀，當天未過完）",
+    "svfindstw-en": "0（13:00 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 9,
+    "svfindstw-en": 8
+   },
+   "site_7d": {
+    "d": "12/19–12/25",
+    "zh": 22,
+    "en": 12,
+    "total": 34,
+    "prev_7d_total": "49（12/12–12/18 有記錄的天數）",
+    "trend": "↓"
+   },
+   "yt": "停更",
+   "gsc": {
+    "impr": 2,
+    "clicks": 0,
+    "pos": 5.5,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 10
+     },
+     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 1
+     }
+    },
+    "asof": "資料到 2026-12-23（28 天；SEO 官方資料試算表）",
+    "indexed_pages": 5,
+    "sitemap": "等待中，上次讀取：從未（12/25 重送）",
+    "index_request": "已要求建立索引：ai-operator-existing-equipment-permissions（中、英）；Aleph 中文早已送過（顯示『已要求建立索引』），Aleph 英文狀態待確認"
+   },
+   "line": "未檢查（要創辦人重新登入）",
+   "email_inquiry": 0
   }
  ],
  "gate": {
@@ -1413,7 +1458,7 @@
   "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
   "best_site_day": 27,
   "note": "2026-12-18 起只看網站",
-  "last_check": "2026-12-25"
+  "last_check": "2026-12-26"
  },
  "run": [
   {
@@ -1499,6 +1544,12 @@
    "t": "10:23",
    "ok": true,
    "why": "新創已查（72 小時內沒有符合的新創）；SEO B：本週已改滿 2 頁，今天只做收錄（2 頁要求建立索引＋sitemap 重送）；YT 不在本排程"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:23（12:59 才啟動）",
+   "ok": true,
+   "why": "新創已查（72 小時內沒有新的符合條件）；SEO B：本週已改滿 2 頁（12/23、12/24），今天不改；YT 停更不算"
   }
  ],
  "log": [
@@ -1626,6 +1677,15 @@
    "next": "12/26 Aleph 中英要求建立索引、Minoic 滿 3 天；12/28 sitemap；12/28 週一新的一週可再改 1–2 頁；12/31 比收錄頁數",
    "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比），造訪太少隔天比不出差別",
    "note": "不收：Kintai（€2.5 億）、Persim Labs（1,200 萬美元超過門檻）、Vertical（1,500 萬）、Vound AI（1,500 萬、12/9）、Manudata.ai（印度，查不到募資新聞與日期）"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:23",
+   "done": "量造訪（12/25 全天中 9 英 8；12/26 到 13:00 中 0 英 0；7 天 34 人 ↓）與 Search Console（試算表，到 12/23，28 天曝光 2、點擊 0，已編入 5 頁，sitemap 等待中）；Minoic 中英兩篇要求建立索引（本站今天 2 頁額度用完）；Gmail 3 天內無 SV Finds Taiwan 來信；72 小時內沒有新的符合條件新創；SEO B 本週已改 2 頁，今天不改；網站檔案沒改（不需上線、不送 IndexNow）",
+   "stuck": "LINE 後台要創辦人重新登入",
+   "next": "12/27 確認 Aleph 英文、送無人機／詢價英文；12/28 sitemap、新的一週可改 1–2 頁；12/31 比收錄頁數",
+   "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比）",
+   "note": "不收：Aktoria Robotics（種子 600 萬美元，12/15–16 發布，超過 72 小時，且已在追蹤）、Westmag（A 輪 8,000 萬美元）、Tera AI（定位軟體，非三類主題）、Dynolt（自有工廠的充電樁廠）、Syntro（硬體採購 AI，查不到募資金額與日期）"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
