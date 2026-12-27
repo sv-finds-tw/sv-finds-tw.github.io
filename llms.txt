@@ -1,10 +1,18 @@
 # 矽谷找台廠（SV Finds Taiwan）
 
-> 每天追蹤在找台灣工廠、或在買工廠數據的海外新創（多在矽谷）：他們要買工廠的什麼、募資多少、投資人與客戶是誰，以及台灣工廠怎麼接上。只收規模和台灣中小工廠接近、真的可能合作的新創。每筆附日期與原始報導。屬於 B2BWorks（b2bworks.ai）。
+> 兩個方向。中文：幫台灣工廠看穿海外詐騙（換匯款帳號、假老闆叫匯款、假買家騙貨、先付費才成交），每個案例附日期與出處。English: helps overseas buyers check whether a Taiwan supplier has a registered factory, using the official list of 101,674 factories. A registration shows that a factory exists, not that it is good. 屬於 B2BWorks（b2bworks.ai）。
 
-- [首頁](https://sv-finds-tw.github.io/)：新創與台灣工廠類型的對照圖；工廠可選類型後用 LINE 登記想被媒合。
-- [English](https://sv-finds-tw.github.io/en.html)：for startups that need Taiwan factories for video data capture, pilot runs or parts.
-- [完整追蹤](https://sv-finds-tw.github.io/track.html)：四個主題——工廠影片換收入、AI 幫買方找工廠、工廠數據與品質、工廠怎麼接；每家新創的募資、投資人、客戶與來源。
+- [首頁：找上門的，是真是假？](https://sv-finds-tw.github.io/)：點出信上的破綻，付款前先查。
+- [English: Is this Taiwan factory real?](https://sv-finds-tw.github.io/en.html): free check by 8-digit tax ID or English company name.
+- [案例與查法](https://sv-finds-tw.github.io/track.html)：4 種海外詐騙的破綻、真實案例與金額、檢查步驟；海外買家怎麼查台灣工廠。
+- [How to check a Taiwan supplier](https://sv-finds-tw.github.io/track-en.html): clues in a quote, factory or trader, changed bank details.
+- [供應商要換匯款帳號，怎麼確認是真的？](https://sv-finds-tw.github.io/a/supplier-changed-bank-account.html)：不回信，打舊名片上的號碼；戶名或國家變了就先不付。
+- [Your Taiwan supplier emailed new bank details. Is it real?](https://sv-finds-tw.github.io/a/en-supplier-changed-bank-account.html)
+- [老闆在 LINE 叫會計匯款，怎麼確認是本人？](https://sv-finds-tw.github.io/a/boss-line-group-transfer-check.html)：打老闆本來的手機；嘉義縣約 3,370 萬台幣被擋下的經過。
+- [The boss wants a wire, in a chat group. Is it really the boss?](https://sv-finds-tw.github.io/a/en-boss-line-group-transfer-check.html)
+- [海外買家怎麼確認你的工廠是真的？](https://sv-finds-tw.github.io/a/how-buyers-verify-taiwan-factory.html)：統編、工廠登記、英文名、匯款戶名。
+- [How do you check that a Taiwan factory is real?](https://sv-finds-tw.github.io/a/en-how-buyers-verify-taiwan-factory.html)
+- [海外新創在找台灣工廠：追蹤表](https://sv-finds-tw.github.io/startups.html)：25 家新創的募資、投資人、客戶與來源。
 - [隱私說明](https://sv-finds-tw.github.io/privacy.html)
 - [文章目錄](https://sv-finds-tw.github.io/a/)
 - [工廠作業影片授權給 AI 公司，能賺多少？](https://sv-finds-tw.github.io/a/factory-video-licensing-income.html)：Vision Lab 的 2,000 多家合作工廠合計賺逾 100 萬美元，平均一家約 500 美元（本站換算）；誰在買、錄之前要問什麼。

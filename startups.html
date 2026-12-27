@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海外新創在找台灣工廠：25 家追蹤表｜矽谷找台廠</title>
+<meta name="description" content="在找台灣工廠或工廠數據的矽谷新創：募資、投資人、客戶，以及台灣工廠怎麼接上。每筆附日期與原始報導。">
+<link rel="canonical" href="https://sv-finds-tw.github.io/startups.html"><meta property="og:title" content="海外新創在找台灣工廠：25 家追蹤表"><meta property="og:description" content="在找台灣工廠或工廠數據的矽谷新創：募資、投資人、客戶，以及台灣工廠怎麼接上。每筆附日期與原始報導。"><meta property="og:url" content="https://sv-finds-tw.github.io/startups.html"><meta property="og:image" content="https://sv-finds-tw.github.io/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07080b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<script src="data.js"></script>
+<style>
+:root{--bg:#07080b;--panel:#101218;--fg:#f4efe2;--mut:#a9a596;--gold:#e9b949;--teal:#38d1c5;--line:#ffffff14}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--fg);font-family:Inter,"Noto Sans TC","Noto Sans CJK TC",sans-serif}
+body{display:grid;grid-template-rows:minmax(176px,18fr) 67fr minmax(52px,15fr);height:100dvh;gap:8px;padding:8px}
+.top{display:grid;grid-template-columns:1fr 2fr;gap:8px;min-height:0}
+.goal{position:relative;border-radius:16px;border:1px solid var(--line);background:linear-gradient(135deg,#e9b9491f,#101218 60%);display:flex;align-items:center;gap:12px;padding:10px 14px;min-height:0}
+.home{position:absolute;top:8px;left:10px;color:var(--fg);text-decoration:none;font-weight:900;font-size:12px;border:1px solid var(--gold);padding:4px 10px;border-radius:999px}
+.lang{position:absolute;top:8px;right:10px;color:var(--mut);text-decoration:none;font-weight:700;font-size:12px}
+.ring{width:66px;height:66px;flex:none;margin-top:14px}
+.goal div{margin-top:14px}.goal small{font-size:11px;color:var(--teal);letter-spacing:.16em;font-weight:900}
+.goal b{display:block;font-size:clamp(13px,1.15vw,17px);font-weight:900;line-height:1.3}
+.goal span{font-size:12px;color:var(--mut)}
+/* syllabus: route rail with ship */
+.syl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px 8px 8px;min-height:0;overflow:hidden}
+.rail{position:absolute;left:6%;right:6%;top:15px;height:3px;background:repeating-linear-gradient(90deg,#e9b94966 0 8px,transparent 8px 14px)}
+.ship{position:absolute;top:4px;width:26px;height:24px;transition:left .6s cubic-bezier(.6,.1,.2,1);filter:drop-shadow(0 0 8px #e9b949)}
+.col{display:flex;flex-direction:column;gap:3px;min-width:0}
+.col h3{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:900;padding:4px 6px;border-radius:10px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.col h3 em{flex:none;font-style:normal;width:24px;height:24px;border-radius:8px;display:grid;place-items:center;background:#ffffff12;color:var(--gold);font:900 13px Inter,sans-serif}
+.col.on h3 em{background:var(--gold);color:#140f00;box-shadow:0 0 16px var(--gold)}
+.pill{font:600 12px Inter,"Noto Sans TC",sans-serif;text-align:left;color:var(--mut);background:none;border:0;padding:2px 8px 2px 26px;border-radius:999px;cursor:pointer;position:relative;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill:before{content:"";position:absolute;left:12px;top:50%;width:6px;height:6px;border-radius:50%;background:#ffffff30;transform:translateY(-50%)}
+.pill.on{background:var(--gold);color:#140f00;font-weight:900}.pill.on:before{background:#140f00}
+.pill.seen:not(.on):before{background:var(--teal)}
+/* middle */
+.mid{display:grid;grid-template-columns:minmax(240px,1fr) 1.5fr minmax(220px,.8fr);gap:8px;min-height:0}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;min-height:0;overflow:auto}
+.box h2{font-size:clamp(20px,2vw,30px);font-weight:900;margin-bottom:10px}
+.tl{list-style:none;position:relative;padding-left:18px}
+.tl:before{content:"";position:absolute;left:5px;top:4px;bottom:4px;width:2px;background:linear-gradient(var(--gold),var(--teal))}
+.tl li{position:relative;padding:10px 12px;margin-bottom:8px;border-radius:12px;cursor:pointer;border:1px solid transparent}
+.tl li:before{content:"";position:absolute;left:-18px;top:16px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+.tl li.on{background:#ffffff0a;border-color:var(--gold)}.tl li.on:before{background:var(--gold)}
+.tl time{font-size:12px;color:var(--gold);font-weight:800}
+.tl p{font-size:14px;font-weight:800;margin-top:2px;line-height:1.45}
+.det .q{font-size:clamp(18px,1.7vw,26px);font-weight:900;line-height:1.4}
+.det .d{color:var(--mut);margin-top:12px;line-height:1.75;font-size:15px}
+.det .src{margin-top:14px;font-size:13px;color:var(--mut)}.det .src a{color:var(--gold)}
+.need{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}.need h4{font-size:11px;color:var(--teal);letter-spacing:.16em;margin-bottom:10px}.need span{display:inline-block;margin:0 6px 6px 0;padding:6px 11px;border-radius:999px;border:1px solid #38d1c566;color:var(--fg);font-size:13px;font-weight:700}.need span.on{background:var(--teal);color:#05201e;border-color:var(--teal)}.need p{margin-top:8px;color:var(--mut);font-size:14px;line-height:1.6}
+.det .cta{display:inline-block;margin-top:16px;background:var(--gold);color:#140f00;text-decoration:none;font-weight:900;padding:10px 14px;border-radius:12px;font-size:14px}
+.kpi{display:grid;gap:8px;align-content:start}
+.kpi h4{font-size:11px;color:var(--teal);letter-spacing:.16em}
+.kpi div{background:#ffffff08;border-radius:12px;padding:10px 12px;border-left:3px solid var(--gold)}
+.kpi b{display:block;font:900 clamp(20px,2vw,30px)/1.15 Inter,"Noto Sans TC",sans-serif;color:var(--gold)}
+.kpi span{font-size:12px;color:var(--mut)}
+/* bottom */
+.bot{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;min-height:0}
+details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:8px 12px;min-height:0;overflow:auto}
+summary{cursor:pointer;font-weight:900;font-size:14px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"▸ ";color:var(--gold)}details[open] summary:before{content:"▾ "}
+summary em{font-style:normal;color:var(--gold);margin-right:6px}
+details li{font-size:13px;color:var(--mut);margin:4px 0 0 18px}
+#alltext{position:fixed;right:18px;bottom:16px;z-index:5;padding:4px 10px;border-radius:999px;background:#ffffff0d}
+#alltext[open]{border-radius:16px;padding:12px 16px;top:8px;bottom:8px;width:min(560px,92vw);background:var(--panel);border:1.5px solid var(--gold);overflow:auto}
+#alltext summary{font-size:12px;color:var(--mut)}
+#alltext h3{font-size:15px;margin:12px 0 4px}#alltext p{font-size:13px;color:var(--mut);margin:4px 0}
+@media (max-width:900px){
+ html,body{overflow:auto}body{display:block;height:auto;padding:8px}
+ .top,.mid,.bot{grid-template-columns:1fr;margin-bottom:8px}
+ .goal{min-height:96px}
+ .syl{grid-template-columns:repeat(4,minmax(150px,1fr));overflow-x:auto}
+ .rail{right:auto;width:600px}
+ .box{max-height:none}
+ #alltext{position:static;margin-top:8px;display:block}
+}
+</style>
+</head>
+<body><h1 style="position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)">完整追蹤</h1>
+<section class="top">
+ <div class="goal"><a class="home" href="index.html" id="home"></a><a class="lang" id="lang"></a>
+  <svg class="ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="#ffffff18" stroke-width="4"/><circle id="arc" cx="18" cy="18" r="15.5" fill="none" stroke="#38d1c5" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 100" transform="rotate(-90 18 18)" pathLength="100"/><text id="pct" x="18" y="21" text-anchor="middle" font-size="9" font-weight="900" fill="#f4efe2"></text></svg>
+  <div><small id="goalK"></small><b id="goal"></b><span id="goalSub"></span></div></div>
+ <nav class="syl" id="syl" aria-label="outline"><div class="rail"></div><svg class="ship" id="ship" viewBox="0 0 26 24" aria-hidden="true"><path d="M2 15 H24 L20 22 H6 Z" fill="#e9b949"/><rect x="7" y="8" width="5" height="6" fill="#38d1c5"/><rect x="13" y="5" width="5" height="9" fill="#e9b949"/></svg></nav>
+</section>
+<section class="mid">
+ <div class="box"><h2 id="subTitle"></h2><ol class="tl" id="tl"></ol></div>
+ <div class="box det" id="det" aria-live="polite"></div>
+ <div class="box kpi" id="kpi"></div>
+</section>
+<section class="bot" id="bot"></section>
+<script>
+(function(){
+const S=window.SITE,$=i=>document.getElementById(i);
+const L=/[?&]en\b/.test(location.search)?'en':'zh';
+if(L==='en'){document.documentElement.lang='en';document.title='Full tracker | SV Finds Taiwan'}
+const T={zh:{home:'← 首頁',homeU:'index.html',lang:'English',goalK:'目標',now:'目前 ',unit:' 家',dash:'重點數字',src:'來源',cta:'用 LINE 登記我的工廠 →',ctaU:'https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E6%8E%A5%E6%B5%B7%E5%A4%96%E6%96%B0%E5%89%B5%E7%9A%84%E8%A8%82%E5%96%AE%E3%80%82%0A%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%0A%E8%83%BD%E5%81%9A%E7%9A%84%E6%9D%B1%E8%A5%BF%EF%BC%9A',need:'它需要的台灣工廠'},
+ en:{home:'← Home',homeU:'en.html',lang:'中文',goalK:'GOAL',now:'Now ',unit:'',dash:'KEY NUMBERS',src:'Source',cta:'Find Taiwan factories →',ctaU:'mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20request',need:'TAIWAN FACTORIES IT NEEDS'}}[L];
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('home').textContent=T.home;$('home').href=T.homeU;$('lang').textContent=T.lang;
+const G=S.goal,pc=Math.min(100,Math.round(G.current/G.target*100));
+$('goalK').textContent=T.goalK;$('goal').textContent=G[L];$('goalSub').textContent=T.now+G.current+' / '+G.target+T.unit;
+$('arc').setAttribute('stroke-dasharray',pc+' 100');$('pct').textContent=pc+'%';
+$('syl').insertAdjacentHTML('beforeend',S.sections.map(s=>'<div class="col" data-s="'+s.id+'"><h3 data-go="'+s.subs[0].id+'"><em>'+s.id+'</em>'+esc(s[L])+'</h3>'+s.subs.map(u=>'<button class="pill" data-go="'+u.id+'">'+esc(u[L])+'</button>').join('')+'</div>').join(''));
+$('bot').innerHTML=S.bottom.map((b,i)=>'<details><summary><em>'+(i+1)+'</em>'+esc(b[L])+'</summary><ul>'+b.items[L].map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></details>').join('');
+const seen=new Set(JSON.parse(localStorage.getItem('svf-seen')||'[]'));let sub,rec;
+function find(id){for(const s of S.sections)for(const u of s.subs)if(u.id===id)return [s,u];return null}
+function detail(i){rec=i;const r=sub.rec[i],t=r[L];document.querySelectorAll('.tl li').forEach((li,k)=>li.classList.toggle('on',k===i));
+ $('det').innerHTML='<div class="q">'+esc(t[0])+'</div><div class="d">'+esc(t[1])+'</div><div class="src">'+(r.d?esc(r.d)+'・':'')+(r.u?'<a href="'+esc(r.u)+'" target="_blank" rel="noopener">'+esc(r.s)+'</a>':esc(r.s))+'</div><a class="cta" href="'+T.ctaU+'">'+T.cta+'</a>'+needs()}
+function needs(){const st=S.startups.find(x=>x.sec===sub.id);if(!st)return '';return '<div class="need"><h4>'+T.need+'</h4>'+S.factories.map(f=>'<span class="'+(st.needs.includes(f.id)?'on':'')+'">'+esc(f[L])+'</span>').join('')+'<p>'+esc(st[L].buy)+'・'+esc(st[L].how)+'</p></div>'}
+function go(id){const f=find(id)||find('1-1'),[s,u]=f;sub=u;seen.add(u.id);try{localStorage.setItem('svf-seen',JSON.stringify([...seen]))}catch(e){}
+ document.querySelectorAll('.col').forEach(c=>c.classList.toggle('on',c.dataset.s===s.id));
+ document.querySelectorAll('.pill').forEach(p=>{p.classList.toggle('on',p.dataset.go===u.id);p.classList.toggle('seen',seen.has(p.dataset.go))});
+ const col=document.querySelector('.col[data-s="'+s.id+'"]');$('ship').style.left=(col.offsetLeft+8)+'px';
+ $('subTitle').textContent=u[L];
+ $('tl').innerHTML=u.rec.map(r=>'<li tabindex="0"><time>'+esc(r.d)+'</time><p>'+esc(r[L][0])+'</p></li>').join('');
+ $('kpi').innerHTML='<h4>'+T.dash+'</h4>'+u.kpis[L].map(k=>'<div><b>'+esc(k[0])+'</b><span>'+esc(k[1])+'</span></div>').join('');
+ detail(0);const h='#p'+u.id;if(location.hash!==h)history.replaceState(null,'',location.pathname+location.search+h)}
+$('lang').href=(L==='en'?'startups.html':'startups.html?en')+location.hash;
+$('syl').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){go(b.dataset.go);$('lang').href=(L==='en'?'startups.html':'startups.html?en')+location.hash}});
+$('tl').addEventListener('click',e=>{const li=e.target.closest('li');if(li)detail([...li.parentNode.children].indexOf(li))});
+addEventListener('hashchange',()=>go(location.hash.replace('#p','')));
+go(location.hash.replace('#p',''));
+})();
+</script>
+<details id="alltext"><summary>全部紀錄文字版 / All records</summary>
+<h3 id="t1-1">工廠影片換收入・Hermai / Factory video → income · Hermai</h3>
+<p>2026-12-15 台灣人在矽谷創辦，請工廠作業員戴雙目相機帽錄下雙手操作，清洗標註後交給矽谷 AI 實驗室。最初做「網頁轉 API」工具，營收未達目標後轉向 AI 訓練資料；台灣工廠是最大的資料來源。產線分析等附加服務目前不收費。 <a href="https://meet.bnext.com.tw/articles/view/53725">數位時代 Meet</a></p>
+<p lang="en">Founded in Silicon Valley by Taiwanese founders; operators wear stereo-camera caps to record hand work, which is cleaned, labeled and delivered to frontier AI labs. It pivoted from a web-to-API tool to AI training data. Taiwan factories are its largest data source; line-analysis add-ons are currently free.</p>
+<h3 id="t1-2">工廠影片換收入・Vision Lab / Factory video → income · Vision Lab</h3>
+<p>2026-06-16 2,000 多家合作工廠，合計賺了逾 100 萬美元的影片授權收入。平均一家約 500 美元（本站換算，報導沒有寫期間與每家金額）。工廠主要在中國、印度，正往東南亞擴張，沒有提到台灣。 <a href="https://www.backscoop.com/newsletter-posts/vision-labs-raises-6m-to-teach-robots">BackScoop</a></p>
+<p lang="en">2,000+ partner factories have earned over US$1M combined in data licensing. That averages about US$500 each (our arithmetic; no time period or per-factory figures given). Factories are mainly in China and India, expanding into Southeast Asia; Taiwan is not mentioned.</p>
+<p>2026-06 種子輪 600 萬美元，Race Capital 領投，YC、Foothill、500 Global 參與。在真實產線錄第一人稱與外部影片，搭配 SOP 等級的流程知識，給機器人與 AI 實驗室訓練。 <a href="https://runtimewire.com/article/startup-spotlight-praxis-robotics-robot-training-data">Runtime Wire</a></p>
+<p lang="en">US$6M seed led by Race Capital with YC, Foothill and 500 Global. Records first-person and external video on live lines, paired with SOP-level process knowledge for robotics and AI labs.</p>
+<p>2025 宣稱 27 國、2,000 多家工廠網絡，工廠夥伴可拿資料授權收入。工廠主與作業員在錄製現場一起確認每個步驟、工具與手法，資料才算正確。 <a href="https://www.ycombinator.com/companies/vision-lab">Y Combinator</a></p>
+<p lang="en">Claims a 2,000+ factory network in 27 countries; factory partners earn licensing revenue. Owners and operators take part in capture so each step, tool and technique is recorded correctly.</p>
+<h3 id="t1-3">工廠影片換收入・Allus AI / Factory video → income · Allus AI</h3>
+<p>2026-12 2026 春完成 600 萬美元種子輪（YC、Transpose、Pioneer）。模型在客戶工廠本地執行，客戶可選擇不分享自家資料；正與一家知名實體 AI 公司合作，2027 年要擴大客戶。 <a href="https://www.automate.org/ai/industry-insights/allus-is-building-a-bridge-to-physical-ai">A3 Automate</a></p>
+<p lang="en">Closed a US$6M seed in spring 2026 (YC, Transpose, Pioneer). Models run on-site and customers can opt out of sharing data; working with a prominent physical-AI company, scaling customers in 2027.</p>
+<p>2025 客戶橫跨電子、汽車、食品飲料、快消與高性能材料工廠。用製造業專用的視覺基礎模型看機器、人與流程。 <a href="https://ycombinator.com/companies/allus-ai">Y Combinator</a></p>
+<p lang="en">Customers span electronics, automotive, food &amp; beverage, FMCG and advanced materials. A vision foundation model built for machines, people and processes on the floor.</p>
+<h3 id="t1-4">工廠影片換收入・Praxis・Memories.ai / Factory video → income · Praxis · Memories.ai</h3>
+<p>2026 Praxis Robotics：YC 2026 夏季，3 人，錄第一人稱示範給機器人學。目前只確認 YC 投資，未公布金額與客戶。 <a href="https://runtimewire.com/article/startup-spotlight-praxis-robotics-robot-training-data">Runtime Wire</a></p>
+<p lang="en">Praxis Robotics: YC Summer 2026, three people, records first-person demonstrations. Only YC is confirmed as an investor; no amount or customers disclosed.</p>
+<p>2026-11-10 Memories.ai：付費請一般人戴相機錄做菜、上架、維修，累計募資 1,600 萬美元。首月錄到逾 100 萬小時第一人稱影片，目標 2027 年 3 月前 1,000 萬小時。 <a href="https://fortune.com/2026/11/10/exclusive-in-the-race-for-robot-training-data-ex-meta-researchers-startup-turns-to-gig-workers-with-cameras/">Fortune</a></p>
+<p lang="en">Memories.ai pays people to record cooking, shelving and repairs; US$16M raised. 1M+ hours in its first month; aims for 10M hours by March 2027.</p>
+<h3 id="t1-5">工廠影片換收入・Aktoria Robotics / Factory video → income · Aktoria Robotics</h3>
+<p>2026-12-15 舊金山，種子輪 600 萬美元，Accel 領投，YC、Pioneer Fund、Duke Capital Partners 參與。作業員遠端操作機械手臂與人形機器人，在工廠、倉庫、醫院、實驗室做真實任務，收遠端操作、人工介入、第一人稱影片、手持夾爪 4 種資料；約 50 人多在印度，資料來自自己部署與合作場地，沒有提到台灣。 <a href="https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec">Analytics India Magazine</a></p>
+<p lang="en">San Francisco; US$6M seed led by Accel with YC, Pioneer Fund and Duke Capital Partners. Operators remotely run arms and humanoids on real tasks in factories, warehouses, hospitals and labs, capturing teleop, intervention, egocentric video and handheld-gripper data. ~50 staff, mostly in India; uses its own deployments and partner sites; Taiwan not mentioned.</p>
+<p>2026-12-15 成立約半年，每月交出逾 1 萬小時通過品質檢查的資料。公司說已獲利、每週簽約營收六位數美元（未經第三方驗證）；客戶名稱未公開。 <a href="https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/">Forbes</a></p>
+<p lang="en">About six months old; delivers 10,000+ hours a month that pass quality checks. Says it is profitable with six figures of weekly contracted revenue (unverified); customers unnamed.</p>
+<h3 id="t2-1">AI 幫買方找工廠・Bloom / AI sourcing · Bloom</h3>
+<p>2026-10 底特律，自稱美國製造版的 AI 阿里巴巴。用 AI 處理需求、媒合、報價與議價，客戶是無人機、機器人、移動載具公司；也提供 BloomPay 融資。 <a href="https://techcrunch.com/?p=3174527">TechCrunch</a></p>
+<p lang="en">Detroit; calls itself an AI-native Alibaba for American manufacturing. AI handles intake, matching, quoting and negotiation for drone, robotics and mobility companies; offers BloomPay financing.</p>
+<p>2026-09-05 Bloom 主要找美國廠；台灣這邊，工研院 6 月起可在台灣做美國 AUVSI 的 Green UAS 評估，20 多家業者申請。台灣零件廠接美國無人機、機器人訂單，先備好每個關鍵料的來源清單（本站 12/22 文章）。 <a href="https://taiwannews.com.tw/en/news/6434577">Taiwan News</a></p>
+<p lang="en">Bloom mainly sources US suppliers; in Taiwan, ITRI has run AUVSI Green UAS assessments since June, with 20+ applicants. Buyers vetting Taiwan parts makers should ask for a component-origin list first (our Dec 22 article).</p>
+<h3 id="t2-2">AI 幫買方找工廠・工廠端 AI 業務 / AI sourcing · AI sales for factories</h3>
+<p>2026 Forgepoint 種子輪 980 萬美元，替工廠做 AI 報價與業務。工廠接到詢價常常來不及報價，這是它要解的問題。 <a href="https://hackernoon.com/forgepoint-raises-$98m-from-primary-and-a16z-speedrun-to-give-factories-an-ai-sales-team">HackerNoon</a></p>
+<p lang="en">Forgepoint raised a US$9.8M seed to give factories an AI sales team. Factories often can't quote as fast as requests arrive.</p>
+<p>2026-11-26 Modern Industrials 種子輪 600 萬美元。不換既有系統，直接疊上 AI 處理報價、接單、預測與供應商管理。 <a href="https://theaiinsider.tech/2026/11/26/modern-industrials-announces-6m-in-funding-to-deploy-custom-ai-solutions-to-manufacturers-and-distributors">The AI Insider</a></p>
+<p lang="en">Modern Industrials raised a US$6M seed. Custom AI on top of existing systems for quoting, orders, forecasting and suppliers.</p>
+<p>2026-11 Pedestal AI 種子輪 470 萬美元。AI 直接在企業既有系統上執行供應鏈與物流任務。 <a href="https://www.industrialbriefs.com/pedestal-ai-secures-funding-supply-chain/">Industrial Briefs</a></p>
+<p lang="en">Pedestal AI raised a US$4.7M seed. AI agents run supply-chain tasks inside existing systems.</p>
+<h3 id="t2-3">AI 幫買方找工廠・Atmospheric AI / AI sourcing · Atmospheric AI</h3>
+<p>2026-11 用約 5 萬座工廠模型推算原物料「應該多少錢」。買方用它判斷漲價是否合理；已與 Haleon 合作。賣方報價時也要說得出自己的成本結構。 <a href="https://www.unite.ai/atmospheric-ai-secures-10m-seed-for-procurement-modeling-push/">Unite.AI</a></p>
+<p lang="en">Models ~50,000 factories to estimate what materials should cost. Buyers use it to test price increases; works with Haleon. Sellers need to explain their own cost structure.</p>
+<h3 id="t2-4">AI 幫買方找工廠・Loombotic / AI sourcing · Loombotic</h3>
+<p>2026-12-08 線上報價的線束廠，種子輪 500 萬美元，Root Ventures 領投。總部在美國奧斯汀，客戶是資料中心、機器人、醫療器材公司，名稱未公開。執行長說單價還比不過海外工廠；官網寫明不做隔離線、雙絞線、多芯線。沒有提到向台灣採購。 <a href="https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/">BetaKit</a></p>
+<p lang="en">Wire harness maker with instant online quotes; US$5M seed led by Root Ventures. Based in Austin; sells to data-center, robotics and medical-device companies (unnamed). Its CEO says it can't yet beat overseas makers on unit price, and its site rules out shielded, twisted-pair and multi-conductor cable. No mention of sourcing from Taiwan.</p>
+<h3 id="t2-5">AI 幫買方找工廠・Rapidflare / AI sourcing · Rapidflare</h3>
+<p>2026-12-20 Rapidbench：116 題選型題，AI 單靠模型約 17%、加網路搜尋約 48%、接上整理好的規格資料約 92%。題目是 NVIDIA 實體 AI 相關電子產品，標準答案是 2,130 項產品的型錄；測試由 Rapidflare 自己設計。工廠怎麼做，看 12/20 的文章。 <a href="https://fireworks.ai/specialized-intelligence-index/benchmarks/electronics/rapidbench">Fireworks AI</a></p>
+<p lang="en">Rapidbench: 116 selection questions; AI alone ~17%, with web search ~48%, with curated spec data ~92%. Questions cover NVIDIA Physical AI electronics against a 2,130-product catalog; Rapidflare designed the test.</p>
+<p>2026-12-16 種子輪 570 萬美元，把電子零件規格書整理成 AI 答得對的資料。總部在美國聖荷西，Mucker Capital 領投，客戶有 AMD、Amphenol、Qorvo；團隊人數未公開，沒有提到台灣。工廠可以先做一件事：把型錄從圖片改成文字規格表，買方的 AI 才查得到你。 <a href="https://www.prnewswire.com/news-releases/rapidflare-raises-5-7-million-to-build-the-product-intelligence-network-for-the-electronics-industry-302969045.html">PR Newswire</a></p>
+<p lang="en">US$5.7M seed to turn electronics datasheets into answers AI can get right. San Jose; led by Mucker Capital, with AMD, Amphenol and Qorvo as customers. Team size not disclosed; Taiwan not mentioned. A first step for factories: publish specs as text tables, not images, so a buyer's AI can find them.</p>
+<h3 id="t2-6">AI 幫買方找工廠・Uptool / AI sourcing · Uptool</h3>
+<p>2026-12-02 美國小型加工廠的 AI 報價，五軸與車銑複合也能自動算。總部在矽谷 San Mateo，種子輪 600 萬美元（Khosla、Eclipse、Bessemer、Kleiner Perkins），團隊人數未公開。客戶是美國本地加工廠，沒有提到台灣。它讓美國工廠報價變快，台灣工廠要在收到當天回，才不會落後。 <a href="https://www.webull.com/news/16024502337299456">PR Newswire</a></p>
+<p lang="en">AI quoting for small US machine shops, now including 5-axis and mill-turn. Based in San Mateo; US$6M seed from Khosla, Eclipse, Bessemer and Kleiner Perkins; team size not disclosed. It serves US shops and does not mention Taiwan. Faster US quotes raise the bar for Taiwan shops to answer the same day.</p>
+<h3 id="t2-7">AI 幫買方找工廠・assemblean / AI sourcing · assemblean</h3>
+<p>2026-12-15 德國帕德博恩的整機代工新創，A 輪 1,750 萬歐元，BMW i Ventures、Move Capital 共同領投。2021 年成立、35 人，年經常性收入 1,000 萬歐元，300 多家客戶多在德奧瑞（名稱未公開）。客戶上傳產品資料就給初步報價，報價對照真實供應商成本、用供應商回饋訓練 AI；在自家工廠或歐洲、亞洲合作工廠生產，沒有提到台灣。台灣加工廠報價把材料、工時、表面處理、測試分開列。 <a href="https://techfundingnews.com/assemblean-17-5m-series-a-bmw-i-ventures/">Tech Funding News</a></p>
+<p lang="en">German contract-manufacturing startup; €17.5M Series A co-led by BMW i Ventures and Move Capital. Founded 2021, 35 people, €10M ARR, 300+ customers mostly in DACH (unnamed). Quotes from an upload, checks estimates against real supplier costs and trains its AI on supplier feedback; builds in its own plant or at partners in Europe and Asia. Taiwan not mentioned.</p>
+<h3 id="t3-1">工廠數據與品質・SixSense / Factory data &amp; quality · SixSense</h3>
+<p>2025-08 Peak XV 旗下 Surge 領投 850 萬美元。把缺陷影像與機台訊號變成即時良率洞察，資金用於拓展台灣、馬來西亞與美國。 <a href="https://india.entrepreneur.com/?p=84112">Entrepreneur</a></p>
+<p lang="en">US$8.5M led by Peak XV's Surge. Turns defect images and tool signals into real-time yield insight; expanding to Taiwan, Malaysia and the US.</p>
+<h3 id="t3-2">工廠數據與品質・NCredible / Factory data &amp; quality · NCredible</h3>
+<p>2026-11-26 Kakao Ventures 種子輪，做食品廠的生產管理 AI。一套系統處理收料、庫存、生產，並自動產出食品安全與履歷文件。 <a href="https://view.asiae.co.kr/en/article/stock-etc/2026112608283353403">The Asia Business Daily</a></p>
+<p lang="en">Seed from Kakao Ventures for food-plant production AI. One system for receiving, stock and production, with food-safety records generated automatically.</p>
+<h3 id="t3-3">工廠數據與品質・Tristar AI / Factory data &amp; quality · Tristar AI</h3>
+<p>2026-11 A 輪 1,240 萬美元，產線即時抓瑕疵並通知作業員。客戶是 Toyota、Honda、Mercedes 的大型供應商，直接接既有攝影機與生產系統。 <a href="https://www.tristar.ai/press/tristar-ai-raises-12-4m-series-a-to-give-manufacturers-a-quality-inspector-that-never-blinks">Tristar AI</a></p>
+<p lang="en">US$12.4M Series A for real-time defect detection on the line. Serves large suppliers to Toyota, Honda and Mercedes using existing cameras and systems.</p>
+<h3 id="t3-4">工廠數據與品質・JISHIN / Factory data &amp; quality · JISHIN</h3>
+<p>2026-12-10 韓國新創，A 輪前募到約 150 萬美元，Gravity Ventures 領投。用 AI 排生產計畫和訂料，減少換模損失；接在工廠原本的 ERP、MES 和倉儲系統上。客戶是汽車零件廠，名稱未公開，團隊人數未公開。 <a href="https://platum.kr/archives/300696">Platum</a></p>
+<p lang="en">Korean startup raised about US$1.5M pre-Series A led by Gravity Ventures. AI plans production and material orders to cut mold-change losses, on top of a factory's existing ERP, MES and warehouse systems. Customers are auto-parts makers (unnamed); team size not disclosed.</p>
+<h3 id="t3-5">工廠數據與品質・Flexxbotics / Factory data &amp; quality · Flexxbotics</h3>
+<p>2026-12-16 種子輪 600 萬美元，Momenta 領投，讓不同廠牌的機台和機器人互通。客戶有 Miba、Orizon Aerostructures、SITES Medical；新聞稿沒有寫累計募資和團隊人數，也沒有提到台灣。CNC 廠可以先列出自己的機台廠牌、控制器和量測點，談導入時用得到。 <a href="https://finance.yahoo.com/technology/ai/articles/flexxbotics-announces-investment-round-led-140000417.html">Yahoo Finance</a></p>
+<p lang="en">US$6M seed led by Momenta to connect machines and robots from different brands. Customers include Miba, Orizon Aerostructures and SITES Medical. The release gives no total funding or team size and does not mention Taiwan. CNC shops can start by listing machine brands, controllers and inspection points.</p>
+<h3 id="t3-6">工廠數據與品質・Nexus Additive / Factory data &amp; quality · Nexus Additive</h3>
+<p>2026-12-08 金屬 3D 列印時邊印邊抓瑕疵，種子輪 460 萬美元，Empirical Ventures 領投。2024 年從倫敦帝國學院成立，正在和英國航太國防大廠試用（名稱未公開），預計 2027 年量產導入；團隊人數未公開，沒有提到台灣。它說安全關鍵零件的檢驗費最高占成本 30–50%。做金屬列印的工廠，可以先把每次列印的感測紀錄存下來。 <a href="https://www.businesswire.com/news/home/20261208973276/en/Nexus-Additive-Closes-$4.6-Million-to-Accelerate-Digital-Inspection-of-Metal-3D-Printing">Business Wire</a></p>
+<p lang="en">Flags defects while metal parts are being 3D-printed; US$4.6M seed led by Empirical Ventures. Spun out of Imperial College London in 2024; piloting with UK aerospace and defense primes (unnamed), aiming for production use in 2027. Team size not disclosed; no mention of Taiwan. It says QA can reach 30–50% of a safety-critical part's cost. Metal AM shops can start by keeping each build's sensor logs.</p>
+<h3 id="t3-7">工廠數據與品質・Autofac / Factory data &amp; quality · Autofac</h3>
+<p>2026-12-17 自動化生產金屬油管、冷卻管、氣體管，種子前輪 450 萬美元，Root Ventures 領投。總部在美國華盛頓州 Kent，2026 年夏天成立、3 人，執行長曾是 SpaceX 焊工。說檢驗占管路生產一半以上時間、交期可縮短 60%，2027 年開工；客戶未公開，沒有提到台灣。台灣彎管廠可以先做一件事：每條管附上壓力、洩漏與清潔度紀錄。 <a href="https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/">GeekWire</a></p>
+<p lang="en">Automated production of metal fuel, coolant and gas lines; US$4.5M pre-seed led by Root Ventures. Kent, Washington; founded summer 2026, three people, CEO a former SpaceX welder. Says inspection is over half the cycle and lead times can drop 60%; production starts 2027. No named customers; no mention of Taiwan. Taiwan tube shops can start shipping per-line pressure, leak and cleanliness records.</p>
+<h3 id="t3-8">工廠數據與品質・OAASIS / Factory data &amp; quality · OAASIS</h3>
+<p>2026-12-17 荷蘭新創，HGT Invest 再投 450 萬歐元，累計 740 萬歐元。2024 年成立、25 人，替中型消費品牌用 AI 預測需求並排採購、生產與庫存；具名客戶有 Lemonaid、Marcel's Green Soap、e-Luscious。輪次名稱與台灣都沒有提到。 <a href="https://techfundingnews.com/oaasis-4-5m-hgt-invest-ai-supply-chain-planning/">Tech Funding News</a></p>
+<p lang="en">Dutch startup; HGT Invest added €4.5M, bringing the total to €7.4M. Founded 2024, 25 people; AI demand forecasting plus purchase, production and inventory planning for mid-size consumer brands. Named customers: Lemonaid, Marcel's Green Soap, e-Luscious. Round name and Taiwan not mentioned.</p>
+<p>2026-12-17 它排出的計畫會算進產能、倉容、最小訂購量與保存期限。要往歐洲與美國擴張。對台灣食品、包材代工廠的意思：品牌的 AI 會照你的最小訂購量與交期下單，報價時這幾個數字要寫清楚。 <a href="https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/">Tech.eu</a></p>
+<p lang="en">Plans account for production and storage capacity, minimum order quantities and shelf life. Expanding across Europe and the US. For Taiwan food and packaging suppliers: brands' planning tools will order against your MOQ and lead time, so state them clearly.</p>
+<h3 id="t3-9">工廠數據與品質・Aleph / Factory data &amp; quality · Aleph</h3>
+<p>2026-12-22 新加坡工業 AI 新創，pre-Series A 200 萬美元，累計募資與補助 275 萬美元。投資人有 The Radical Fund、ADB Ventures 等；2023 年成立，產品 Aleph Omega 給化工、製藥、焚化發電與公用事業。具名客戶 Pfizer、Evonik、AVR、ACWA Power；說在一家全球化工廠把非計畫停機降了 35%（目標 10%），公司自己公布。團隊人數未公開，沒有提到台灣。台灣製程廠想試，先量好停機時數、每噸能耗、良率。 <a href="https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684">DealStreetAsia</a></p>
+<p lang="en">Singapore industrial AI startup; US$2M pre-Series A, US$2.75M total funding and grants. Investors include The Radical Fund and ADB Ventures; founded 2023. Aleph Omega serves chemicals, pharma, energy-from-waste and utilities. Named customers: Pfizer, Evonik, AVR, ACWA Power. Says it cut unplanned downtime 35% (vs a 10% target) at one global chemical plant, company-reported. Team size not disclosed; no mention of Taiwan. Taiwan process plants should baseline downtime, energy per ton and yield first.</p>
+<h3 id="t3-10">工廠數據與品質・Minoic Intelligence / Factory data &amp; quality · Minoic Intelligence</h3>
+<p>2026-12-17 美國麻州劍橋，帶著種子前輪＋種子輪 590 萬美元出關，讓 AI 操作工廠現有的重型設備。2025 年由 MIT 機器人研究出身的 Charis Georgiou、Yun Chang 與 Jingnan Shi 創立；投資人有 A*、Sunflower、Valkyrie Ventures、Bobcat 等，領投未公開。產品 AI Super Operator 彙整廠區感測資料，監看生產與物料品質，人從遠處監督。先做露天石灰石採石場，下一步是水泥、金屬、食品廠。團隊人數、具名客戶與成效數字都未公開，沒有提到台灣。台灣工廠先把每台機器分成「看、建議、動手」三級。 <a href="https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/">SiliconANGLE</a></p>
+<p lang="en">Cambridge, Massachusetts; out of stealth with US$5.9M pre-seed and seed to let AI operate a plant's existing heavy equipment. Founded in 2025 by MIT robotics researchers Charis Georgiou and Yun Chang with Jingnan Shi; investors include A*, Sunflower, Valkyrie Ventures and Bobcat, lead not disclosed. Its AI Super Operator pulls site-wide sensor data, supervises production and material quality, and lets crews supervise from a safer distance. Quarries first, then cement, metals and food plants. Team size, named customers and results not disclosed; no mention of Taiwan. Taiwan plants should sort each machine into read, suggest or act first.</p>
+<h3 id="t4-1">工廠怎麼接・錄影前要準備什麼 / How to partner · Before recording</h3>
+<p> 先把每一站的步驟、工具與標準時間寫清楚。買方要的不是隨便錄的影片，而是「每一步在做什麼」都對得上的資料。先把工序拆清楚，錄出來才值錢。 本站整理</p>
+<p lang="en">Write down every station's steps, tools and standard time first. Buyers want footage where every step is labeled correctly. Breaking the process down first is what makes the data valuable.</p>
+<p> 作業員同意、客戶機密與個資要先處理。錄影前取得作業員書面同意、說明用途與報酬；客戶的圖面、商標與臉部先遮蔽。不確定的地方請先問法律專業人士。 本站整理</p>
+<p lang="en">Handle operator consent, client secrets and privacy first. Get written consent from operators and explain use and pay; mask client drawings, logos and faces. Ask a legal professional when unsure.</p>
+<h3 id="t4-2">工廠怎麼接・登記方式 / How to partner · Get listed</h3>
+<p> 工廠：在首頁選工廠類型，按「用 LINE 登記」。我們會用 LINE 回覆，了解你的產線與可錄的工序；有新創在找這一類工廠時優先通知你。 本站</p>
+<p lang="en">Factories: pick your type on the homepage and register on LINE. We reply on LINE to learn your line and processes, and alert you first when a startup needs your kind of factory.</p>
+<p> 海外新創：在英文首頁寫下需要的工廠類型與數量。我們協助找廠、先做工序與 SOP 標準化，再安排錄製或試產。 本站</p>
+<p lang="en">Startups: tell us the factory type and how many you need on the English homepage. We find factories, standardize processes and SOPs first, then arrange capture or pilot runs.</p>
+</details>
+<script>(function(){try{var S='svfindstw',q=location.search;if(/[?&]nt=1/.test(q))localStorage.setItem('vc-nt','1');if(localStorage.getItem('vc-nt'))return;var d=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'}),k='vc-'+S+'-'+d;if(localStorage.getItem(k))return;localStorage.setItem(k,'1');fetch('https://script.google.com/macros/s/AKfycbwaaGDeiywcLvpfQLHhl3dVi9zabM7cCq-796dW2G9WqoSPL6oQMo26179zSe8xPeps/exec',{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({s:S})});}catch(e){}})();</script>
+</body>
+</html>
