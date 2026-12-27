@@ -1,7 +1,7 @@
 window.SITE = {
   updated: "2026-12-23",
   line: "https://line.me/R/oaMessage/%40119czdud/?",
-  mail: "mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20request",
+  mail: "mailto:b2blinktw@gmail.com?subject=SV%20Finds%20Taiwan%20-%20factory%20request",
   yt: { zh: "https://www.youtube.com/@svfindstw", en: "https://www.youtube.com/@svfindstaiwan" },
   goal: { zh: "2027-01-31 前 30 家台灣工廠登記想被媒合", en: "30 Taiwan factories ready to partner by Jan 31, 2027", target: 30, current: 0 },
   factories: [

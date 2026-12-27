@@ -98,7 +98,7 @@ const S=window.SITE,$=i=>document.getElementById(i);
 const L=/[?&]en\b/.test(location.search)?'en':'zh';
 if(L==='en'){document.documentElement.lang='en';document.title='Full tracker | SV Finds Taiwan'}
 const T={zh:{home:'← 首頁',homeU:'index.html',lang:'English',goalK:'目標',now:'目前 ',unit:' 家',dash:'重點數字',src:'來源',cta:'用 LINE 登記我的工廠 →',ctaU:'https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E6%8E%A5%E6%B5%B7%E5%A4%96%E6%96%B0%E5%89%B5%E7%9A%84%E8%A8%82%E5%96%AE%E3%80%82%0A%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%0A%E8%83%BD%E5%81%9A%E7%9A%84%E6%9D%B1%E8%A5%BF%EF%BC%9A',need:'它需要的台灣工廠'},
- en:{home:'← Home',homeU:'en.html',lang:'中文',goalK:'GOAL',now:'Now ',unit:'',dash:'KEY NUMBERS',src:'Source',cta:'Find Taiwan factories →',ctaU:'mailto:bin@flowchaintech.com?subject=SV%20Finds%20Taiwan%20-%20factory%20request',need:'TAIWAN FACTORIES IT NEEDS'}}[L];
+ en:{home:'← Home',homeU:'en.html',lang:'中文',goalK:'GOAL',now:'Now ',unit:'',dash:'KEY NUMBERS',src:'Source',cta:'Find Taiwan factories →',ctaU:'mailto:b2blinktw@gmail.com?subject=SV%20Finds%20Taiwan%20-%20factory%20request',need:'TAIWAN FACTORIES IT NEEDS'}}[L];
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 $('home').textContent=T.home;$('home').href=T.homeU;$('lang').textContent=T.lang;
 const G=S.goal,pc=Math.min(100,Math.round(G.current/G.target*100));
