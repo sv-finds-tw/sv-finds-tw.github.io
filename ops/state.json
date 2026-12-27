@@ -927,16 +927,8 @@
  "music_missing": 0,
  "queue": [
   {
-   "what": "12/27 起：Aleph 英文（en-process-plant-ai-downtime-baseline）網址審查確認是否已要求建立索引，沒有就送",
-   "why": "12/26 畫面沒切換成功，未確認"
-  },
-  {
-   "what": "12/27 起：無人機英文（en-taiwan-drone-parts-us-orders）、詢價英文（en-us-rfq-quote-response-time）要求建立索引",
-   "why": "未編入"
-  },
-  {
-   "what": "之後：en.html、track.html 要求建立索引",
-   "why": "未編入：Google 無法辨識的網址"
+   "what": "12/28 起：要求建立索引（每天本站最多 2 頁，看到超過配額就停）：先 a/ 目錄、en.html，再 Aleph 英文、無人機英文、track.html",
+   "why": "12/27 網址審查確認都還沒送過；en.html 送出時超過配額"
   },
   {
    "what": "12/28 sitemap 12/25 重送滿 3 天仍無法擷取就再重送",
@@ -947,7 +939,7 @@
    "why": "本週 12/23、12/24 已改滿 2 頁"
   },
   {
-   "what": "12/31 比首頁加全部文章連結前後：Google 已編入頁數（改前 3 頁，12/25 已 5 頁）",
+   "what": "12/31 比首頁加全部文章連結前後：Google 已編入頁數（改前 3 頁，12/25 已 5 頁，12/26 已 9 頁）",
    "why": "seo_edits 12/24"
   }
  ],
@@ -1450,6 +1442,63 @@
    },
    "line": "未檢查（要創辦人重新登入）",
    "email_inquiry": 0
+  },
+  {
+   "d": "2026-12-27",
+   "read_at": "11:00",
+   "run": "10:23（10:54 啟動）",
+   "site": {
+    "svfindstw": "0（11:00 讀，當天未過完）",
+    "svfindstw-en": "0（11:00 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 5,
+    "svfindstw-en": 3
+   },
+   "site_7d": {
+    "d": "12/20–12/26",
+    "zh": 24,
+    "en": 15,
+    "total": 39,
+    "prev_7d_total": "52（12/13–12/19 有記錄的天數）",
+    "trend": "↓"
+   },
+   "yt": "停更",
+   "gsc": {
+    "impr": 2,
+    "clicks": 0,
+    "pos": 5.5,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 10
+     },
+     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 1
+     }
+    },
+    "asof": "資料到 2026-12-24（28 天 11/27–12/24；SEO 官方資料試算表）",
+    "indexed_pages": 9,
+    "indexed_list": [
+     "/",
+     "/a/custom-wire-harness-cost-lead-time.html",
+     "/a/en-custom-wire-harness-cost-lead-time.html",
+     "/a/moq-shelf-life-quote-ai-planning.html",
+     "/a/en-moq-shelf-life-quote-ai-planning.html",
+     "/a/us-rfq-quote-response-time.html",
+     "/a/en-us-rfq-quote-response-time.html",
+     "/a/ai-operator-existing-equipment-permissions.html",
+     "/a/en-ai-operator-existing-equipment-permissions.html"
+    ],
+    "sitemap": "等待中，上次讀取：從未（12/25 重送）",
+    "index_request": "網址審查：a/、Aleph 英文、無人機英文、en.html 都還沒要求過（12/26 記錄有誤）；en.html 按『要求建立索引』跳『超過配額』（帳號共用配額已被前面排程用完），今天 0 頁送出"
+   },
+   "line": "未檢查（LINE 後台轉登入頁，要創辦人重新登入）",
+   "email_inquiry": 0,
+   "agents_inbound": "未檢查（站上無智能體入口紀錄）"
   }
  ],
  "gate": {
@@ -1458,7 +1507,7 @@
   "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
   "best_site_day": 27,
   "note": "2026-12-18 起只看網站",
-  "last_check": "2026-12-26"
+  "last_check": "2026-12-27"
  },
  "run": [
   {
@@ -1550,6 +1599,12 @@
    "t": "10:23（12:59 才啟動）",
    "ok": true,
    "why": "新創已查（72 小時內沒有新的符合條件）；SEO B：本週已改滿 2 頁（12/23、12/24），今天不改；YT 停更不算"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "10:23（10:54 啟動）",
+   "ok": true,
+   "why": "新創已查（72 小時內沒有符合條件的）；SEO B 本週（12/21–12/27）已改滿 2 頁，今天不改；YT 停更不算"
   }
  ],
  "log": [
@@ -1686,6 +1741,15 @@
    "next": "12/27 確認 Aleph 英文、送無人機／詢價英文；12/28 sitemap、新的一週可改 1–2 頁；12/31 比收錄頁數",
    "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比）",
    "note": "不收：Aktoria Robotics（種子 600 萬美元，12/15–16 發布，超過 72 小時，且已在追蹤）、Westmag（A 輪 8,000 萬美元）、Tera AI（定位軟體，非三類主題）、Dynolt（自有工廠的充電樁廠）、Syntro（硬體採購 AI，查不到募資金額與日期）"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "10:23（10:54 啟動）",
+   "done": "量造訪（12/26 全天中 5 英 3；12/27 到 11:00 中 0 英 0；7 天 39 人 ↓）與 Search Console（試算表，到 12/24，28 天曝光 2、點擊 0，已編入 9 頁＝多了詢價中英、Minoic 中英）；Gmail 3 天內無 SV Finds Taiwan 來信；72 小時內沒有新的符合條件新創；SEO B 本週已改 2 頁，今天不改；網站檔案沒改（不需上線、不送 IndexNow）",
+   "stuck": "Google 要求建立索引超過配額（帳號共用）；LINE 後台要創辦人重新登入",
+   "next": "12/28 a/ 與 en.html 要求建立索引、sitemap 滿 3 天、新的一週可改 1–2 頁；12/31 比收錄頁數",
+   "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比）；更正 12/26 紀錄：Aleph 英文、無人機英文其實還沒送過（之前把頁面上隱藏的『已要求』字樣看成狀態）",
+   "note": "不收：Maxinsights（種子 3,000 萬美元，超過 1,000 萬門檻）、LatentWorlds（種子 3,100 萬，12/9）、Rapidflare（12/15，超過 72 小時）、Foundry Robotics（12/24 債務融資 4,000 萬，自建工廠）、Cenotian（機器人專案融資，日期與金額未查到）"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
