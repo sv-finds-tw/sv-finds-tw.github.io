@@ -1,0 +1,370 @@
+{
+ "slug": "boss-line-group-transfer-check",
+ "date": "2026-12-28",
+ "zh": {
+  "title": "老闆在 LINE 群組叫會計匯款？先打這通電話｜矽谷找台廠",
+  "desc": "老闆寄信叫員工開 LINE 群組、拉會計進來、要看帳戶餘額再匯款，是近年常見的假老闆手法。看嘉義縣約 3,370 萬元被擋下的經過，和會計匯款前要做的 4 件事。",
+  "eyebrow": "海外詐騙・假老闆",
+  "h1": "老闆在 LINE 叫會計匯款，怎麼確認是本人？",
+  "cta": "用 LINE 問",
+  "cta_url": "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%9C%89%E4%BA%BA%E7%94%A8%E8%80%81%E9%97%86%E7%9A%84%E5%90%8D%E7%BE%A9%E5%9C%A8%20LINE%20%E5%8F%AB%E6%88%91%E5%8C%AF%E6%AC%BE%EF%BC%8C%E6%88%91%E4%B8%8D%E7%A2%BA%E5%AE%9A%E6%98%AF%E4%B8%8D%E6%98%AF%E6%9C%AC%E4%BA%BA%E3%80%82%0A%E6%88%91%E6%83%B3%E5%95%8F%E7%9A%84%E6%98%AF%EF%BC%9A",
+  "rail": [
+   "答案",
+   "真實案例",
+   "怎麼做",
+   "常問",
+   "下一步"
+  ],
+  "answer": "打老闆本來的手機，聽到本人說要匯才匯。剛開的群組、不准加別人、要你拍帳戶餘額，這三件事出現一件就先停。不要在那個群組裡問，因為群組裡的「老闆」就是假的。",
+  "big": [
+   [
+    "3,370 萬",
+    "台幣，會計求證後擋下"
+   ],
+   [
+    "3 個",
+    "最早出現的警訊"
+   ],
+   [
+    "1 通",
+    "打給老闆的電話"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "看別人怎麼遇到"
+   ],
+   [
+    2,
+    "匯款前做 4 件事"
+   ],
+   [
+    3,
+    "怎麼跟老闆開口"
+   ]
+  ],
+  "answer_src": "3,370 萬是警方說的合計。來源：<a href=\"https://udn.com/news/story/124490/9296204\" target=\"_blank\" rel=\"noopener\">聯合報</a>（2026-01）、<a href=\"https://www.cio.com.tw/103637/\" target=\"_blank\" rel=\"noopener\">中華數位與 ASRC</a>。查閱日 2026-12-28。",
+  "who": [
+   {
+    "t": "嘉義縣的公司",
+    "dl": [
+     [
+      "開頭",
+      "掛老闆名字的信，叫員工開 LINE 群組"
+     ],
+     [
+      "中間",
+      "真老闆進群後被踢出，換上同名的假帳號"
+     ],
+     [
+      "要錢",
+      "先拍餘額，再匯 11.5 萬美元和 3,025 萬台幣"
+     ],
+     [
+      "結果",
+      "會計覺得不對，報警，擋下來了"
+     ]
+    ],
+    "src": "來源：<a href=\"https://udn.com/news/story/124490/9296204\" target=\"_blank\" rel=\"noopener\">聯合報</a>（2026-01）。"
+   },
+   {
+    "t": "新加坡的執行長",
+    "dl": [
+     [
+      "開頭",
+      "假董事長用 WhatsApp 打給他"
+     ],
+     [
+      "中間",
+      "說有併購案要他負責"
+     ],
+     [
+      "匯了多少",
+      "3,630 萬美元"
+     ],
+     [
+      "結果",
+      "問了真董事長才知道，警方扣住一部分"
+     ]
+    ],
+    "src": "2026 年 4 月。來源：<a href=\"https://mothership.sg/2026/05/scammers-trick-ceo-transfer-money/\" target=\"_blank\" rel=\"noopener\">Mothership</a>（2026-05-21）。"
+   },
+   {
+    "t": "臨床心理學會",
+    "dl": [
+     [
+      "開頭",
+      "假理事長用 Gmail 寄信"
+     ],
+     [
+      "中間",
+      "叫員工自己開 LINE 群組"
+     ],
+     [
+      "匯了多少",
+      "陸續 350 萬台幣"
+     ],
+     [
+      "結果",
+      "攔下 200 萬，損失 150 萬"
+     ]
+    ],
+    "src": "來源：<a href=\"https://news.ltn.com.tw/news/society/paper/1772414\" target=\"_blank\" rel=\"noopener\">自由時報</a>。"
+   },
+   {
+    "t": "這種信長什麼樣子",
+    "dl": [
+     [
+      "寄件人",
+      "免費信箱，名字是負責人"
+     ],
+     [
+      "寄到",
+      "info@、service@ 這種公開信箱"
+     ],
+     [
+      "內容",
+      "沒有連結、沒有附件，防毒擋不到"
+     ],
+     [
+      "下一步",
+      "把財務人員加進群組"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.cio.com.tw/103637/\" target=\"_blank\" rel=\"noopener\">中華數位與 ASRC</a>。"
+   }
+  ],
+  "steps": [
+   {
+    "t": "打老闆本來的手機",
+    "p": "用你手機裡原本的號碼。老闆在開會就等，或走過去問。對方說「不方便接」，就更不能匯。"
+   },
+   {
+    "t": "不拍餘額、不拍存摺",
+    "p": "老闆知道去哪裡看帳。用 LINE 要你拍餘額，是在算能騙多少。"
+   },
+   {
+    "t": "照原本的簽核走",
+    "p": "要有單據、要有第二個人簽名。先匯後補的，一律不匯。"
+   },
+   {
+    "t": "離開群組前先截圖",
+    "p": "把那封信、群組成員和對話截圖留下，再告訴老闆和同事，最後打 165。"
+   }
+  ],
+  "faq": [
+   {
+    "t": "真的是老闆，會不會被罵？",
+    "p": "所以要先講好。今天就跟老闆約一句話：只要是急著匯款，會計一定會打電話確認。老闆自己點過頭，會計才敢問。"
+   },
+   {
+    "t": "群組裡有老闆的照片和名字，還會是假的嗎？",
+    "p": "會。名字和頭像都可以複製。嘉義縣那個案子，真老闆進了群組還被踢出去，再換上同名的假帳號。",
+    "src": "來源：<a href=\"https://udn.com/news/story/124490/9296204\" target=\"_blank\" rel=\"noopener\">聯合報</a>（2026-01）。"
+   },
+   {
+    "t": "對方打視訊或語音來，可以相信嗎？",
+    "p": "不能只看這個。新加坡的案子就是用 WhatsApp 通話。掛掉，再用你手上原本的號碼打回去。",
+    "src": "來源：<a href=\"https://mothership.sg/2026/05/scammers-trick-ceo-transfer-money/\" target=\"_blank\" rel=\"noopener\">Mothership</a>（2026-05-21）。"
+   },
+   {
+    "t": "已經匯了怎麼辦？",
+    "p": "馬上打匯款銀行請它止付，再打 165、去報案。匯到國外的錢還在路上，早一小時都有差。"
+   }
+  ],
+  "next_h": "把這一頁傳給會計",
+  "next_p": "這件事最好在發生之前講。傳給會計和老闆，兩個人一起約好那通電話。",
+  "next": [
+   [
+    "看群組的 5 個破綻",
+    "../track.html#p2-1"
+   ],
+   [
+    "供應商換帳號怎麼查",
+    "supplier-changed-bank-account.html"
+   ],
+   [
+    "用 LINE 問",
+    "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%9C%89%E4%BA%BA%E7%94%A8%E8%80%81%E9%97%86%E7%9A%84%E5%90%8D%E7%BE%A9%E5%9C%A8%20LINE%20%E5%8F%AB%E6%88%91%E5%8C%AF%E6%AC%BE%EF%BC%8C%E6%88%91%E4%B8%8D%E7%A2%BA%E5%AE%9A%E6%98%AF%E4%B8%8D%E6%98%AF%E6%9C%AC%E4%BA%BA%E3%80%82%0A%E6%88%91%E6%83%B3%E5%95%8F%E7%9A%84%E6%98%AF%EF%BC%9A"
+   ],
+   [
+    "更多文章",
+    "index.html"
+   ]
+  ],
+  "next_src": "我們不是警察也不是銀行，錢已經匯出去請先打銀行和 165。"
+ },
+ "en": {
+  "title": "Boss asks for a wire in a chat group? Verify it first | SV Finds Taiwan",
+  "desc": "A new LINE or WhatsApp group, a request for the bank balance, then an urgent overseas wire. See how a Taiwan accountant stopped a loss of about NT$33.7 million.",
+  "eyebrow": "Company payments",
+  "h1": "The boss wants a wire, in a chat group. Is it really the boss?",
+  "cta": "See real cases",
+  "cta_url": "../track-en.html#p3-2",
+  "rail": [
+   "Answer",
+   "Cases",
+   "Checks",
+   "Questions",
+   "Next"
+  ],
+  "answer": "Call the number you already have for your boss, and send nothing until you hear a yes. A brand-new group, a rule against adding others, and a request for a photo of the bank balance are each a reason to stop. Do not ask inside the group.",
+  "big": [
+   [
+    "NT$33.7M",
+    "stopped by one accountant"
+   ],
+   [
+    "US$36.3M",
+    "sent after a fake chairman’s call"
+   ],
+   [
+    "1",
+    "phone call to make"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "What happened to others"
+   ],
+   [
+    2,
+    "Before you wire"
+   ],
+   [
+    3,
+    "I already paid"
+   ]
+  ],
+  "answer_src": "Sources: <a href=\"https://udn.com/news/story/124490/9296204\" target=\"_blank\" rel=\"noopener\">UDN</a> (Jan 2026, in Chinese), <a href=\"https://mothership.sg/2026/05/scammers-trick-ceo-transfer-money/\" target=\"_blank\" rel=\"noopener\">Mothership</a> (May 21, 2026). Checked Dec 28, 2026.",
+  "who": [
+   {
+    "t": "A company in Chiayi, Taiwan",
+    "dl": [
+     [
+      "Start",
+      "An email in the owner’s name: open a LINE group"
+     ],
+     [
+      "Middle",
+      "The real owner was removed and replaced by a copy"
+     ],
+     [
+      "Ask",
+      "A photo of the balance, then two transfers"
+     ],
+     [
+      "Result",
+      "The accountant called the police; nothing was lost"
+     ]
+    ],
+    "src": "Source: <a href=\"https://udn.com/news/story/124490/9296204\" target=\"_blank\" rel=\"noopener\">UDN</a> (Jan 2026, in Chinese)."
+   },
+   {
+    "t": "A CEO in Singapore",
+    "dl": [
+     [
+      "Start",
+      "A WhatsApp call from a fake chairman"
+     ],
+     [
+      "Middle",
+      "A secret acquisition to look after"
+     ],
+     [
+      "Paid",
+      "US$36.3 million"
+     ],
+     [
+      "Result",
+      "The real chairman knew nothing; police seized part of it"
+     ]
+    ],
+    "src": "April 2026. Source: <a href=\"https://mothership.sg/2026/05/scammers-trick-ceo-transfer-money/\" target=\"_blank\" rel=\"noopener\">Mothership</a> (May 21, 2026)."
+   },
+   {
+    "t": "What the email looks like",
+    "dl": [
+     [
+      "From",
+      "A free mailbox with the owner’s name"
+     ],
+     [
+      "To",
+      "A public address such as info@"
+     ],
+     [
+      "Inside",
+      "No link and no attachment, so filters miss it"
+     ],
+     [
+      "Next",
+      "Add the finance person to the group"
+     ]
+    ],
+    "src": "Source: <a href=\"https://www.cio.com.tw/103637/\" target=\"_blank\" rel=\"noopener\">ASRC via CIO Taiwan</a> (in Chinese)."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Call the number you already have",
+    "p": "Not the group, and not a number someone sends you. If the boss is in a meeting, wait."
+   },
+   {
+    "t": "Never send a photo of the balance",
+    "p": "Your boss can see the accounts another way. Someone who asks in chat is working out how much to take."
+   },
+   {
+    "t": "Keep the normal approval",
+    "p": "An invoice and a second signature come first. “Pay now, paperwork later” means no."
+   },
+   {
+    "t": "Save the evidence",
+    "p": "Take screenshots of the email, the members and the chat. Then tell your boss, your colleagues and the police."
+   }
+  ],
+  "faq": [
+   {
+    "t": "The name and photo are right. Can it still be fake?",
+    "p": "Yes. Both can be copied in seconds. In the Chiayi case, the real owner was in the group first, then removed and replaced.",
+    "src": "Source: <a href=\"https://udn.com/news/story/124490/9296204\" target=\"_blank\" rel=\"noopener\">UDN</a> (Jan 2026, in Chinese)."
+   },
+   {
+    "t": "They called me. Is that enough?",
+    "p": "No. The Singapore case began with a WhatsApp call. Hang up, then dial the number you already had.",
+    "src": "Source: <a href=\"https://mothership.sg/2026/05/scammers-trick-ceo-transfer-money/\" target=\"_blank\" rel=\"noopener\">Mothership</a> (May 21, 2026)."
+   },
+   {
+    "t": "What if my boss gets angry?",
+    "p": "Agree on it now. Tell your boss that every urgent wire gets a call from you, with no exceptions."
+   },
+   {
+    "t": "The money has gone. What now?",
+    "p": "Call your bank and ask it to stop or recall the wire. Then report it. Hours matter."
+   }
+  ],
+  "next_h": "Send this to whoever pays the bills",
+  "next_p": "The best time for this talk is before it happens.",
+  "next": [
+   [
+    "Supplier sent new bank details?",
+    "en-supplier-changed-bank-account.html"
+   ],
+   [
+    "Check a Taiwan supplier",
+    "../en.html"
+   ],
+   [
+    "See all checks",
+    "../track-en.html"
+   ],
+   [
+    "More guides",
+    "index.html#en"
+   ]
+  ],
+  "next_src": "This page is general information, not legal advice."
+ }
+}

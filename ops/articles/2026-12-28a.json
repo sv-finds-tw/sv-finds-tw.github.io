@@ -1,0 +1,368 @@
+{
+ "slug": "supplier-changed-bank-account",
+ "date": "2026-12-28",
+ "zh": {
+  "title": "供應商突然換匯款帳號？付款前查 5 件事｜矽谷找台廠",
+  "desc": "供應商來信要換匯款帳號，先不要回信，打舊名片上的號碼確認。3 個有出處的真實案例：660 萬美元追回、105 萬美元凍結、17.5 萬美元匯出，加上付款前的 5 個檢查。",
+  "eyebrow": "海外詐騙・換匯款帳號",
+  "h1": "供應商要換匯款帳號，怎麼確認是真的？",
+  "cta": "用 LINE 問",
+  "cta_url": "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E4%BE%9B%E6%87%89%E5%95%86%E4%BE%86%E4%BF%A1%E8%A6%81%E6%8F%9B%E5%8C%AF%E6%AC%BE%E5%B8%B3%E8%99%9F%EF%BC%8C%E6%88%91%E4%B8%8D%E7%A2%BA%E5%AE%9A%E6%98%AF%E4%B8%8D%E6%98%AF%E7%9C%9F%E7%9A%84%E3%80%82%0A%E6%88%91%E6%83%B3%E5%95%8F%E7%9A%84%E6%98%AF%EF%BC%9A",
+  "rail": [
+   "答案",
+   "真實案例",
+   "怎麼查",
+   "常問",
+   "下一步"
+  ],
+  "answer": "不要回那封信，也不要打信裡的電話。找出以前合約或名片上的號碼打過去，請對方親口念一次新帳號。戶名和合約上的公司不一樣，或銀行換了國家，就先不付。",
+  "big": [
+   [
+    "660 萬",
+    "美元，網域對調 2 個字母"
+   ],
+   [
+    "第 2 天",
+    "才發現匯錯，隔天報警"
+   ],
+   [
+    "5 件",
+    "付款前要查的事"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "看 3 個真實案例"
+   ],
+   [
+    2,
+    "照著查一次"
+   ],
+   [
+    3,
+    "已經匯了怎麼辦"
+   ]
+  ],
+  "answer_src": "來源：<a href=\"https://www.police.gov.sg/media-hub/news/2026/05/20260505_international_cooperation_leads_to_the_recovery_of_over\" target=\"_blank\" rel=\"noopener\">新加坡警方</a>（2026-05-05）、<a href=\"https://harris-sliwoski.com/blog/the-bank-account-switch-scam-what-to-do-before-and-after-it-happens-to-you/\" target=\"_blank\" rel=\"noopener\">Harris Sliwoski</a>。查閱日 2026-12-28。",
+  "who": [
+   {
+    "t": "新加坡貿易公司",
+    "dl": [
+     [
+      "怎麼騙",
+      "假信的網域對調兩個字母"
+     ],
+     [
+      "匯了多少",
+      "660 萬美元，到阿曼的銀行"
+     ],
+     [
+      "怎麼發現",
+      "真的供應商說沒換過帳號"
+     ],
+     [
+      "結果",
+      "2026-04-30 報警，全數追回"
+     ]
+    ],
+    "src": "信在 4/28 收到，4/29 匯出。來源：<a href=\"https://www.police.gov.sg/media-hub/news/2026/05/20260505_international_cooperation_leads_to_the_recovery_of_over\" target=\"_blank\" rel=\"noopener\">新加坡警方</a>（2026-05-05）。"
+   },
+   {
+    "t": "崴寶精密的客戶",
+    "dl": [
+     [
+      "怎麼騙",
+      "假冒東莞子公司通知客戶改帳號"
+     ],
+     [
+      "匯了多少",
+      "約 105 萬美元，到香港帳戶"
+     ],
+     [
+      "怎麼發現",
+      "一個多月後查逾期帳款"
+     ],
+     [
+      "結果",
+      "香港警方凍結帳戶，循法律途徑追回"
+     ]
+    ],
+    "src": "這一案被騙的是客戶，收不到錢的是台灣公司。來源：<a href=\"https://www.ithome.com.tw/news/163841\" target=\"_blank\" rel=\"noopener\">iThome</a>（2024-07-09）。"
+   },
+   {
+    "t": "台中肉品貿易商",
+    "dl": [
+     [
+      "怎麼騙",
+      ".com.py 的網域變成 -py.com"
+     ],
+     [
+      "匯了多少",
+      "17.5 萬美元，約 540 萬台幣"
+     ],
+     [
+      "怎麼發現",
+      "供應商來電說沒收到錢"
+     ],
+     [
+      "提醒",
+      "對方看過公司往來信件，語氣很像"
+     ]
+    ],
+    "src": "來源：<a href=\"https://www.ithome.com.tw/news/126447\" target=\"_blank\" rel=\"noopener\">iThome</a>（2018-10-16）。"
+   },
+   {
+    "t": "反過來：你的客戶被騙",
+    "dl": [
+     [
+      "情況",
+      "有人假冒你，叫客戶改匯別的帳號"
+     ],
+     [
+      "影響",
+      "貨出了，錢沒進來"
+     ],
+     [
+      "先做",
+      "跟客戶講好：換帳號一定會打電話"
+     ],
+     [
+      "寫在哪裡",
+      "報價單和發票都印一行"
+     ]
+    ],
+    "src": "台灣廠商被冒名的例子：<a href=\"https://www.ithome.com.tw/news/116961\" target=\"_blank\" rel=\"noopener\">iThome 聯防案例</a>，刑事局打電話來才知道。"
+   }
+  ],
+  "steps": [
+   {
+    "t": "停下來，不要按回覆",
+    "p": "信箱可能已經被看過，回信會回到騙子手上。信裡的電話也不要打。"
+   },
+   {
+    "t": "打舊名片上的號碼",
+    "p": "用以前合約、名片或通話紀錄裡的號碼。請對方念出新帳號、戶名和換帳號的原因，兩邊各留一份紀錄。"
+   },
+   {
+    "t": "把兩個網域並排看",
+    "p": "一個字一個字對：有沒有對調、多一個字、l 變成 1、w 變成 vv。只看寄件人名字看不出來。"
+   },
+   {
+    "t": "戶名、國家、第二個人",
+    "p": "戶名要和合約一樣；換了國家要有正式文件。最後讓第二個人看過再付。金額大的先匯一小筆，對方用電話確認收到，再匯其餘。"
+   }
+  ],
+  "faq": [
+   {
+    "t": "已經匯出去了，現在要做什麼？",
+    "p": "馬上打給匯款銀行，請它止付或退匯，再打 165 並到派出所報案。銀行一般會要報案證明。匯到歐洲約需要 2 到 3 天，越早打越有機會。能不能追回要看個案。",
+    "src": "來源：<a href=\"https://www.taitra.org.tw/News_Content.aspx?n=104&s=43124\" target=\"_blank\" rel=\"noopener\">外貿協會倫敦</a>（2022-08-11）、<a href=\"https://www.ithome.com.tw/news/116970\" target=\"_blank\" rel=\"noopener\">iThome</a>。"
+   },
+   {
+    "t": "供應商說真的有換，還要查嗎？",
+    "p": "要。換帳號的公司也有真的，但每一次都要用舊號碼確認。真的供應商會願意花這一分鐘。"
+   },
+   {
+    "t": "可以用 LINE 或 WhatsApp 確認嗎？",
+    "p": "如果那個帳號是這封信裡給的，不行。用你原本就有的聯絡方式，最好聽到對方的聲音。"
+   },
+   {
+    "t": "怎麼讓客戶不會被假冒我的人騙？",
+    "p": "在報價單和發票印一行：「我們換匯款帳號，一定會打電話給你，不會只寄信。」再把公司的電話和統編寫上去。"
+   }
+  ],
+  "next_h": "手上正好有一封這樣的信？",
+  "next_p": "用 LINE 告訴我們發生什麼事，我們一起看哪裡不對。不要傳帳號、密碼或存摺。",
+  "next": [
+   [
+    "用 LINE 問",
+    "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E4%BE%9B%E6%87%89%E5%95%86%E4%BE%86%E4%BF%A1%E8%A6%81%E6%8F%9B%E5%8C%AF%E6%AC%BE%E5%B8%B3%E8%99%9F%EF%BC%8C%E6%88%91%E4%B8%8D%E7%A2%BA%E5%AE%9A%E6%98%AF%E4%B8%8D%E6%98%AF%E7%9C%9F%E7%9A%84%E3%80%82%0A%E6%88%91%E6%83%B3%E5%95%8F%E7%9A%84%E6%98%AF%EF%BC%9A"
+   ],
+   [
+    "看信上的 5 個破綻",
+    "../track.html#p1-1"
+   ],
+   [
+    "老闆在 LINE 叫匯款",
+    "boss-line-group-transfer-check.html"
+   ],
+   [
+    "更多文章",
+    "index.html"
+   ]
+  ],
+  "next_src": "我們不是警察也不是銀行，錢已經匯出去請先打銀行和 165。"
+ },
+ "en": {
+  "title": "Taiwan supplier changed bank details? Check before you pay | SV Finds Taiwan",
+  "desc": "Do not reply. Call the number on an old invoice and ask your Taiwan supplier to read the new account aloud. Five checks and three real cases, with sources.",
+  "eyebrow": "Paying a Taiwan supplier",
+  "h1": "Your Taiwan supplier emailed new bank details. Is it real?",
+  "cta": "Check the supplier",
+  "cta_url": "../en.html",
+  "rail": [
+   "Answer",
+   "Cases",
+   "Checks",
+   "Questions",
+   "Next"
+  ],
+  "answer": "Treat it as false until a phone call says otherwise. Use the number on an old invoice, not the one in the email, and ask your contact to read the new account aloud. If the payee is not the company on your contract, do not pay.",
+  "big": [
+   [
+    "US$1.05M",
+    "paid by a Taiwan firm’s customer"
+   ],
+   [
+    "47 days",
+    "from fake email to first report"
+   ],
+   [
+    "5",
+    "checks before you pay"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "What happened to others"
+   ],
+   [
+    2,
+    "Run the checks"
+   ],
+   [
+    3,
+    "I already paid"
+   ]
+  ],
+  "answer_src": "May 7 to June 23, 2024, our count. Sources: <a href=\"https://www.ithome.com.tw/news/163841\" target=\"_blank\" rel=\"noopener\">iThome</a> (Jul 9, 2024, in Chinese), <a href=\"https://harris-sliwoski.com/blog/the-bank-account-switch-scam-what-to-do-before-and-after-it-happens-to-you/\" target=\"_blank\" rel=\"noopener\">Harris Sliwoski</a>. Checked Dec 28, 2026.",
+  "who": [
+   {
+    "t": "A Taiwan factory’s customer",
+    "dl": [
+     [
+      "The trick",
+      "Someone posed as Wei Bao Precision’s Dongguan unit"
+     ],
+     [
+      "Paid",
+      "About US$1.05 million, to Hong Kong"
+     ],
+     [
+      "Found",
+      "Six weeks later, during an overdue-payment check"
+     ],
+     [
+      "Result",
+      "Account frozen; the firm is pursuing it in court"
+     ]
+    ],
+    "src": "Source: <a href=\"https://www.ithome.com.tw/news/163841\" target=\"_blank\" rel=\"noopener\">iThome</a> (Jul 9, 2024, in Chinese)."
+   },
+   {
+    "t": "A trading firm in Singapore",
+    "dl": [
+     [
+      "The trick",
+      "Two letters swapped in the sender’s domain"
+     ],
+     [
+      "Paid",
+      "US$6.6 million, to a bank in Oman"
+     ],
+     [
+      "Found",
+      "The real supplier said it had not changed banks"
+     ],
+     [
+      "Result",
+      "Reported Apr 30, 2026; fully recovered"
+     ]
+    ],
+    "src": "Source: <a href=\"https://www.police.gov.sg/media-hub/news/2026/05/20260505_international_cooperation_leads_to_the_recovery_of_over\" target=\"_blank\" rel=\"noopener\">Singapore Police</a> (May 5, 2026)."
+   },
+   {
+    "t": "A Russian buyer of a Taiwan firm",
+    "dl": [
+     [
+      "The trick",
+      "Fake sender, new account, then a fake receipt"
+     ],
+     [
+      "At risk",
+      "About US$90,000"
+     ],
+     [
+      "Found",
+      "A security company saw the altered emails"
+     ],
+     [
+      "Result",
+      "Police phoned the Taiwan firm; payment stopped"
+     ]
+    ],
+    "src": "November 2016. Source: <a href=\"https://www.ithome.com.tw/news/116961\" target=\"_blank\" rel=\"noopener\">iThome</a> (in Chinese)."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Stop, and do not reply",
+    "p": "A reply goes to whoever sent the email. The phone number in it may be theirs too."
+   },
+   {
+    "t": "Call a number you already had",
+    "p": "Use an old contract, invoice or call log. Ask your contact to read the account number, the payee and the reason for the change."
+   },
+   {
+    "t": "Compare the two domains",
+    "p": "Put an old email and the new one side by side. Look for swapped letters, one extra letter, l and 1, or w and vv."
+   },
+   {
+    "t": "Match the payee, then ask a second person",
+    "p": "The account name must match the contract. A payee in another country needs a written reason. For a large sum, send a small test and confirm it by phone."
+   }
+  ],
+  "faq": [
+   {
+    "t": "I already paid. What now?",
+    "p": "Call your bank at once and ask it to recall or freeze the wire. Then report it to the police where you are, and tell the real supplier. Keep every email and receipt. The first hours count most.",
+    "src": "Source: <a href=\"https://harris-sliwoski.com/blog/the-bank-account-switch-scam-what-to-do-before-and-after-it-happens-to-you/\" target=\"_blank\" rel=\"noopener\">Harris Sliwoski</a>."
+   },
+   {
+    "t": "Can a Taiwan company use a Hong Kong account?",
+    "p": "Some do. Ask why, get the answer by phone, and make sure the account holder is the company on your contract. If it is not, do not pay."
+   },
+   {
+    "t": "How do I know the company itself is real?",
+    "p": "Ask for its 8-digit tax ID and look it up. You can see the company record and whether it has a registered factory. This does not tell you whether the email is real, so call as well."
+   },
+   {
+    "t": "Who loses the money, me or the supplier?",
+    "p": "It depends on your contract and on whose email was broken into. Ask a lawyer before you pay a second time."
+   }
+  ],
+  "next_h": "Not sure about this supplier?",
+  "next_p": "Look up the tax ID or English name on Taiwan’s official factory list. It is free. Still unsure? Email us what you know.",
+  "next": [
+   [
+    "Check the supplier",
+    "../en.html"
+   ],
+   [
+    "See the five warning signs",
+    "../track-en.html#p3-1"
+   ],
+   [
+    "Is the factory real?",
+    "en-how-buyers-verify-taiwan-factory.html"
+   ],
+   [
+    "Ask by email",
+    "mailto:bin@flowchaintech.com?subject=Taiwan%20supplier%3A%20new%20bank%20details&body=Supplier%20name%20or%20tax%20ID%3A%0AWhat%20I%20buy%3A%0AMy%20question%3A%0A"
+   ]
+  ],
+  "next_src": "This page is general information, not legal advice."
+ }
+}

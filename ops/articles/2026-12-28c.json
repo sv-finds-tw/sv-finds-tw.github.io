@@ -1,0 +1,358 @@
+{
+ "slug": "how-buyers-verify-taiwan-factory",
+ "date": "2026-12-28",
+ "zh": {
+  "title": "海外買家怎麼查台灣工廠是真的？4 個地方先補好｜矽谷找台廠",
+  "desc": "海外買家會用 8 碼統編查公司登記和工廠登記、比對英文名、戶名和工廠地址。先查查自己，把報價單少的 4 個地方補上，買家不用再問。",
+  "eyebrow": "讓海外買家放心",
+  "h1": "海外買家怎麼確認你的工廠是真的？",
+  "cta": "查查自己",
+  "cta_url": "../track.html#p5-2",
+  "rail": [
+   "答案",
+   "他們查什麼",
+   "怎麼補",
+   "常問",
+   "下一步"
+  ],
+  "answer": "買家多半從 8 碼統編開始查：公司在不在、有沒有工廠登記、登記做什麼。再比對英文名和匯款戶名。把這幾項直接寫在報價單上，買家就少問一次，也比較不怕你是假的。",
+  "big": [
+   [
+    "101,674",
+    "間在公開名單上的工廠"
+   ],
+   [
+    "376,294",
+    "個登記過的英文公司名"
+   ],
+   [
+    "4 個",
+    "報價單要補的地方"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "看他們查什麼"
+   ],
+   [
+    2,
+    "把報價單補好"
+   ],
+   [
+    3,
+    "查不到登記怎麼辦"
+   ]
+  ],
+  "answer_src": "工廠名單 2026-12-21、英文名 2026-12-27。來源：<a href=\"https://binchang2026.github.io/taiwan-factory-check/\" target=\"_blank\" rel=\"noopener\">Taiwan Factory Check</a>（整理自政府公開資料）。查閱日 2026-12-28。",
+  "who": [
+   {
+    "t": "統一編號",
+    "dl": [
+     [
+      "在哪裡查",
+      "經濟部商工登記，有英文介面"
+     ],
+     [
+      "看到什麼",
+      "公司名稱、狀態、登記日期"
+     ],
+     [
+      "常見問題",
+      "報價單沒寫，買家要再問一次"
+     ]
+    ],
+    "src": "來源：<a href=\"https://findbiz.nat.gov.tw/fts/query/QueryBar/queryInit.do?fhl=en\" target=\"_blank\" rel=\"noopener\">商工登記公示資料</a>。"
+   },
+   {
+    "t": "工廠登記",
+    "dl": [
+     [
+      "看到什麼",
+      "地區、登記的產品、登記年月"
+     ],
+     [
+      "能證明",
+      "工廠存在"
+     ],
+     [
+      "不能證明",
+      "品質、產能、價格"
+     ]
+    ],
+    "src": "來源：<a href=\"https://binchang2026.github.io/taiwan-factory-check/\" target=\"_blank\" rel=\"noopener\">Taiwan Factory Check</a>。"
+   },
+   {
+    "t": "英文公司名",
+    "dl": [
+     [
+      "在哪裡查",
+      "貿易署的出進口廠商資料"
+     ],
+     [
+      "比什麼",
+      "報價單、網站和登記是不是同一個寫法"
+     ],
+     [
+      "常見問題",
+      "Co., Ltd. 前面的拼音每次寫不一樣"
+     ]
+    ],
+    "src": "來源：<a href=\"https://binchang2026.github.io/taiwan-factory-check/\" target=\"_blank\" rel=\"noopener\">Taiwan Factory Check</a>。"
+   },
+   {
+    "t": "匯款戶名",
+    "dl": [
+     [
+      "比什麼",
+      "戶名和合約上的公司一樣"
+     ],
+     [
+      "會怕什麼",
+      "個人戶、換了國家的帳戶"
+     ],
+     [
+      "為什麼",
+      "國外律師教買家：戶名不對就先不要付"
+     ]
+    ],
+    "src": "來源：<a href=\"https://harris-sliwoski.com/blog/the-bank-account-switch-scam-what-to-do-before-and-after-it-happens-to-you/\" target=\"_blank\" rel=\"noopener\">Harris Sliwoski</a>。"
+   }
+  ],
+  "steps": [
+   {
+    "t": "先查自己",
+    "p": "到「查查自己」輸入統編，看買家會看到什麼。產品和你現在做的不一樣，就先記下來。"
+   },
+   {
+    "t": "報價單加一行",
+    "p": "寫上統編、登記的英文名、工廠地址。例：Tax ID 12345678・Factory registered in Changhua, Taiwan。"
+   },
+   {
+    "t": "拍一段走廠影片",
+    "p": "從大門招牌開始，走到做這個零件的機台，手機拍 1 分鐘就夠。買家要看時直接給連結。"
+   },
+   {
+    "t": "先講好帳號規則",
+    "p": "第一次付款前就告訴買家：戶名一定是公司名，換帳號一定會打電話。買家放心，也不會被假冒你的人騙。"
+   }
+  ],
+  "faq": [
+   {
+    "t": "查不到我的工廠登記，買家會以為我是假的嗎？",
+    "p": "不一定，但他會問。可能是工廠登記在別的統編，或規模小、依規定不用登記。先寫一句說明，並附上工廠地址和影片。",
+    "src": "來源：<a href=\"https://binchang2026.github.io/taiwan-factory-check/\" target=\"_blank\" rel=\"noopener\">Taiwan Factory Check</a>。"
+   },
+   {
+    "t": "我是貿易商，沒有工廠，怎麼說？",
+    "p": "直接說。寫清楚你負責什麼、哪一間工廠做、買家可不可以去看。很多買家願意跟貿易商合作，怕的是被瞞。"
+   },
+   {
+    "t": "登記的產品和現在做的不一樣？",
+    "p": "買家會問東西是誰做的。先在報價單說明，再問工廠所在縣市要不要更新登記。"
+   },
+   {
+    "t": "這樣就能接到國外訂單嗎？",
+    "p": "不能保證。這只是讓買家少一個不放心的理由，價格、品質和交期還是要靠你自己。"
+   }
+  ],
+  "next_h": "想接海外新創的單？",
+  "next_p": "用 LINE 告訴我們你在哪裡、能做什麼。免費，沒有你同意不會公開。",
+  "next": [
+   [
+    "用 LINE 登記",
+    "https://line.me/R/oaMessage/%40119czdud/?%E7%9F%BD%E8%B0%B7%E6%89%BE%E5%8F%B0%E5%BB%A0%EF%BC%9A%E6%88%91%E6%98%AF%E5%B7%A5%E5%BB%A0%EF%BC%8C%E6%83%B3%E8%AE%93%E6%B5%B7%E5%A4%96%E8%B2%B7%E5%AE%B6%E6%9F%A5%E5%BE%97%E5%88%B0%E6%88%91%E3%80%82%0A%E6%89%80%E5%9C%A8%E7%B8%A3%E5%B8%82%EF%BC%9A%0A%E8%83%BD%E5%81%9A%E7%9A%84%E6%9D%B1%E8%A5%BF%EF%BC%9A"
+   ],
+   [
+    "查查自己",
+    "../track.html#p5-2"
+   ],
+   [
+    "看誰在找工廠",
+    "../startups.html"
+   ],
+   [
+    "更多文章",
+    "index.html"
+   ]
+  ],
+  "next_src": "我們只整理公開登記資料，不替工廠掛保證。"
+ },
+ "en": {
+  "title": "How to verify a Taiwan factory is real: tax ID and register | SV Finds Taiwan",
+  "desc": "Ask for the 8-digit tax ID, then check the company record and the official factory list. What each result proves, what it does not, and what to ask next.",
+  "eyebrow": "Checking a Taiwan supplier",
+  "h1": "How do you check that a Taiwan factory is real?",
+  "cta": "Check a supplier",
+  "cta_url": "../en.html",
+  "rail": [
+   "Answer",
+   "Sources",
+   "Steps",
+   "Questions",
+   "Next"
+  ],
+  "answer": "Ask for the 8-digit tax ID. It opens two free records in English: the company, and any factory registered under it. Then match the English name and the name on the bank account. A record proves the factory exists. It does not prove quality.",
+  "big": [
+   [
+    "8 digits",
+    "the tax ID, 統一編號"
+   ],
+   [
+    "101,674",
+    "registered factories to search"
+   ],
+   [
+    "376,294",
+    "English company names"
+   ]
+  ],
+  "jump": [
+   [
+    1,
+    "What each source shows"
+   ],
+   [
+    2,
+    "Do it in four steps"
+   ],
+   [
+    3,
+    "No factory on record?"
+   ]
+  ],
+  "answer_src": "Factory list dated Dec 21, 2026; English names dated Dec 27, 2026. Source: <a href=\"https://binchang2026.github.io/taiwan-factory-check/\" target=\"_blank\" rel=\"noopener\">Taiwan Factory Check</a>. Checked Dec 28, 2026.",
+  "who": [
+   {
+    "t": "Company record",
+    "dl": [
+     [
+      "Where",
+      "The Ministry of Economic Affairs search, in English"
+     ],
+     [
+      "Shows",
+      "Name, status, date of registration"
+     ],
+     [
+      "Misses",
+      "Whether the company has a factory you can visit"
+     ]
+    ],
+    "src": "Source: <a href=\"https://findbiz.nat.gov.tw/fts/query/QueryBar/queryInit.do?fhl=en\" target=\"_blank\" rel=\"noopener\">official company register</a>."
+   },
+   {
+    "t": "Factory register",
+    "dl": [
+     [
+      "Where",
+      "The official list, searchable by tax ID"
+     ],
+     [
+      "Shows",
+      "City, product groups, month of registration"
+     ],
+     [
+      "Misses",
+      "Quality, capacity and price"
+     ]
+    ],
+    "src": "Source: <a href=\"https://binchang2026.github.io/taiwan-factory-check/\" target=\"_blank\" rel=\"noopener\">Taiwan Factory Check</a>."
+   },
+   {
+    "t": "Trade register",
+    "dl": [
+     [
+      "Where",
+      "The importers and exporters list"
+     ],
+     [
+      "Shows",
+      "The English name the company registered"
+     ],
+     [
+      "Use it to",
+      "Compare with the name on the quote"
+     ]
+    ],
+    "src": "Source: <a href=\"https://binchang2026.github.io/taiwan-factory-check/\" target=\"_blank\" rel=\"noopener\">Taiwan Factory Check</a>."
+   },
+   {
+    "t": "The bank account",
+    "dl": [
+     [
+      "Compare",
+      "Account holder and company on the contract"
+     ],
+     [
+      "Warning",
+      "A person, another firm or another country"
+     ],
+     [
+      "Then",
+      "Ask why, by phone, before you pay"
+     ]
+    ],
+    "src": "Source: <a href=\"https://harris-sliwoski.com/blog/the-bank-account-switch-scam-what-to-do-before-and-after-it-happens-to-you/\" target=\"_blank\" rel=\"noopener\">Harris Sliwoski</a>."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Ask for two things",
+    "p": "The 8-digit tax ID and the full Chinese company name. A company that refuses to give them has told you enough."
+   },
+   {
+    "t": "Look up both records",
+    "p": "Type the number on our front page. You will see if a factory is on record, and a link to the official company page."
+   },
+   {
+    "t": "Compare the product",
+    "p": "The register lists product groups. If yours is missing, ask which factory makes it and check that number too."
+   },
+   {
+    "t": "See it before the deposit",
+    "p": "Ask for a live video walk from the gate to the machine. For a large order, send someone."
+   }
+  ],
+  "faq": [
+   {
+    "t": "No factory on record. Is it a scam?",
+    "p": "Not by itself. It can be a trading company, a group whose plant uses another tax ID, or a workshop too small to register. Ask who makes your goods and look that company up.",
+    "src": "Source: <a href=\"https://binchang2026.github.io/taiwan-factory-check/\" target=\"_blank\" rel=\"noopener\">Taiwan Factory Check</a>."
+   },
+   {
+    "t": "The supplier says it is a factory, but I think it is a trader.",
+    "p": "Ask for the tax ID of the plant that makes your part. An honest trader will tell you. Many are worth paying for, as long as they do not hide it."
+   },
+   {
+    "t": "Do I need to read Chinese?",
+    "p": "No. The company search has an English page, and our check shows the city and products in English. The legal name stays in Chinese."
+   },
+   {
+    "t": "Does a registration mean the factory is good?",
+    "p": "No. It means a factory in operation is registered under that number. For quality, ask for samples, inspection records and a visit."
+   }
+  ],
+  "next_h": "Have a tax ID or a name?",
+  "next_p": "Check it now. It takes a few seconds and needs no login.",
+  "next": [
+   [
+    "Check a supplier",
+    "../en.html"
+   ],
+   [
+    "Factory or trader?",
+    "../track-en.html#p2-1"
+   ],
+   [
+    "New bank details?",
+    "en-supplier-changed-bank-account.html"
+   ],
+   [
+    "Startups sourcing in Taiwan",
+    "../startups.html?en"
+   ]
+  ],
+  "next_src": "We show public records. We do not certify suppliers."
+ }
+}
