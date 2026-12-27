@@ -3,8 +3,8 @@ const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelecto
 E=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),
 IC={bank:'M3 9l9-6 9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 21h18',boss:'M12 11a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-7 8-7s8 3 8 7M10 14l2 4 2-4',buyer:'M3 8l9-5 9 5v9l-9 5-9-5zM3 8l9 5 9-5M12 13v9',fee:'M12 3a9 9 0 100 18 9 9 0 000-18zM15 8.5c-1-1-5-1.200-5 .9s5 1.300 5 3.600-4 2-5.500.8M12 6v12',fac:'M3 21V9l6 4V9l6 4V4h6v17zM8 17h2M14 17h2'},
 ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[k]}"/></svg>`,
-C={lost:'var(--red)',stop:'var(--teal)',back:'var(--teal)',hold:'var(--gold)',warn:'#c9a7ff'},
-O=Z?{lost:'損失',stop:'擋下來了',back:'全數追回',hold:'帳戶凍結',warn:'官方提醒'}:{lost:'Loss',stop:'Stopped in time',back:'Fully recovered',hold:'Account frozen',warn:'Official warning'},
+C={lost:'var(--red)',stop:'var(--teal)',back:'var(--teal)',hold:'var(--gold)',part:'var(--gold)',warn:'#c9a7ff'},
+O=Z?{lost:'損失',stop:'擋下來了',back:'全數追回',hold:'帳戶凍結',part:'扣住一部分',warn:'官方提醒'}:{lost:'Loss',stop:'Stopped in time',back:'Fully recovered',hold:'Account frozen',part:'Partly seized',warn:'Official warning'},
 src=k=>{const s=SR[k];return s?`<span class="src">${Z?'出處：':'Source: '}<a href="${E(s[2])}" target="_blank" rel="noopener">${E(s[Z?0:1])}</a></span>`:''},
 hot=s=>E(s).replace(/\{\{(\d)\|(.+?)\}\}/g,(_,n,t)=>`<span class="h" role="button" tabindex="0" data-h="${n-1}">${t}</span>`),
 store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('svf-'+k)||'[]');localStorage.setItem('svf-'+k,JSON.stringify(v))}catch(e){return[]}};
