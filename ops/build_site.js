@@ -2,7 +2,7 @@
 const fs=require('fs');require('../cases.js');const C=globalThis.CASES,H='https://sv-finds-tw.github.io/';
 const E=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const VC=s=>`<script>(function(){try{var S='${s}',q=location.search;if(/[?&]nt=1/.test(q))localStorage.setItem('vc-nt','1');if(localStorage.getItem('vc-nt'))return;var d=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'}),k='vc-'+S+'-'+d;if(localStorage.getItem(k))return;localStorage.setItem(k,'1');fetch('https://script.google.com/macros/s/AKfycbwaaGDeiywcLvpfQLHhl3dVi9zabM7cCq-796dW2G9WqoSPL6oQMo26179zSe8xPeps/exec',{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({s:S})});}catch(e){}})();</script>`;
-const O={zh:{lost:'損失',stop:'擋下來了',back:'全數追回',hold:'帳戶凍結',warn:'官方提醒'},en:{lost:'Loss',stop:'Stopped in time',back:'Fully recovered',hold:'Account frozen',warn:'Official warning'}};
+const O={zh:{lost:'損失',stop:'擋下來了',back:'全數追回',hold:'帳戶凍結',part:'扣住一部分',warn:'官方提醒'},en:{lost:'Loss',stop:'Stopped in time',back:'Fully recovered',hold:'Account frozen',part:'Partly seized',warn:'Official warning'}};
 const title=f=>((fs.readFileSync('a/'+f,'utf8').match(/<h1>(.*?)<\/h1>/)||[])[1]||f);
 const NEW=/supplier-changed-bank|boss-line|how-buyers-verify|fake-|fee-|factory-or-trading/;
 const arts=(l,anti)=>fs.readdirSync('a').filter(f=>f.endsWith('.html')&&f!=='index.html'&&(/^en-/.test(f)===(l==='en'))&&NEW.test(f)===anti).map(f=>`<li><a href="a/${f}">${title(f)}</a></li>`).join('');
