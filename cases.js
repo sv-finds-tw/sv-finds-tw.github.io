@@ -12,6 +12,7 @@ ith16:['iThome：聯防案例','iThome, two 2016 cases','https://www.ithome.com.
 ith17:['iThome：匯錯後怎麼做','iThome, what to do next','https://www.ithome.com.tw/news/116970'],
 ith14:['iThome：屏東水族公司','iThome, Pingtung exporter','https://www.ithome.com.tw/news/92519'],
 bali:['新北市八里區公所轉載警方資料','New Taipei City, police notice','https://www.bali.ntpc.gov.tw/userfiles/3180200/files/%E9%AD%94%E9%AC%BC%E8%97%8F%E5%9C%A8%E7%B4%B0%E7%AF%80%E8%A3%A1%EF%BC%8C%E5%81%87%E9%9B%BB%E9%83%B5%E9%A8%99%E5%8F%96%E4%BC%81%E6%A5%AD%E5%8C%AF%E6%AC%BE.pdf'],
+cnews:['烏日警分局（匯流新聞網 2026-03-19）','Taichung police via CNEWS, Mar 19, 2026','https://cnews.com.tw/204260319a07/'],
 udn:['聯合報 2026-01','UDN, Jan 2026','https://udn.com/news/story/124490/9296204'],
 cio:['中華數位與 ASRC（CIO Taiwan）','ASRC via CIO Taiwan','https://www.cio.com.tw/103637/'],
 ltn:['自由時報','Liberty Times','https://news.ltn.com.tw/news/society/paper/1772414'],
@@ -58,9 +59,10 @@ const zh=[
   ['要看帳戶餘額','真老闆知道去哪裡看帳。先問餘額，是在算能騙多少。','udn'],
   ['急著匯到國外','第一次出現的國外帳戶，又說今天就要，這兩件事同時發生就先停。','cio'],
   ['叫你保密','併購、大案子、先不要講，都是為了不讓你去問別人。新加坡那位執行長就是這樣被騙。','spf20']]},
- {k:'cases',n:'真的發生過',t:'4 個假老闆的真實案例',i:[
+ {k:'cases',n:'真的發生過',t:'5 個假老闆的真實案例',i:[
   ['新加坡公司的執行長','3,630 萬美元','part','2026-04','假董事長用 WhatsApp 打來，說有併購案。執行長匯出後問了真的董事長才知道，警方扣住一部分。','moth'],
   ['香港投資公司的會計','480 萬美元','part','2016-10','照著假負責人的信匯到台灣的帳戶。台新銀行行員覺得不對，通報 165，還沒領走的錢被凍結。','ith16'],
+  ['台中的公司','44 萬美元','stop','2026-03','騙子在群組裡一人演老闆和國外廠商，叫會計臨櫃匯款。行員覺得金額不像平常，通報警方；會計打給人在國外的真老闆，錢沒匯出去。','cnews'],
   ['嘉義縣的公司','約 3,370 萬台幣','stop','2026-01','對方要會計拍餘額，再匯美元和台幣。會計覺得不對，向警方求證，錢都沒出去。','udn'],
   ['某臨床心理學會','損失 150 萬台幣','lost','近期','假理事長用 Gmail 叫員工開群組，陸續匯出 350 萬，警方攔下 200 萬。','ltn']]},
  {k:'check',n:'匯款前做 4 件事',t:'老闆叫匯款，會計先做這 4 件事',i:[
