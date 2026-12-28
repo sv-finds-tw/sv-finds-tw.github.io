@@ -30,7 +30,7 @@
  },
  "line": "@119czdud（賦展 LINE，工廠登記）",
  "mail": "b2blinktw@gmail.com（英文頁新創詢問）",
- "startups_tracked": 25,
+ "startups_tracked": 27,
  "topics_done": [
   "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
   "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）",
@@ -927,20 +927,16 @@
  "music_missing": 0,
  "queue": [
   {
-   "what": "12/28 起：要求建立索引（每天本站最多 2 頁，看到超過配額就停）：先 a/ 目錄、en.html，再 Aleph 英文、無人機英文、track.html",
-   "why": "12/27 網址審查確認都還沒送過；en.html 送出時超過配額"
-  },
-  {
-   "what": "12/28 sitemap 12/25 重送滿 3 天仍無法擷取就再重送",
-   "why": "規則"
-  },
-  {
-   "what": "12/28 週一新的一週：SEO B 可再改 1–2 頁",
-   "why": "本週 12/23、12/24 已改滿 2 頁"
-  },
-  {
    "what": "12/31 比首頁加全部文章連結前後：Google 已編入頁數（改前 3 頁，12/25 已 5 頁，12/26 已 9 頁）",
    "why": "seo_edits 12/24"
+  },
+  {
+   "what": "12/29 起要求建立索引（每天 2 頁）：supplier-changed-bank-account 中英 → how-buyers-verify-taiwan-factory 中英 → track.html、track-en.html → boss-line-group-transfer-check 中英",
+   "why": "V3 順序"
+  },
+  {
+   "what": "sitemap 還是『等待中，從未讀取』，2027-01-04 看收錄時一起看",
+   "why": "12/28 沒有重送"
   }
  ],
  "metrics": [
@@ -1499,6 +1495,56 @@
    "line": "未檢查（LINE 後台轉登入頁，要創辦人重新登入）",
    "email_inquiry": 0,
    "agents_inbound": "未檢查（站上無智能體入口紀錄）"
+  },
+  {
+   "d": "2026-12-28",
+   "read_at": "10:49",
+   "run": "10:40",
+   "site": {
+    "svfindstw": "1（10:49 讀，當天未過完）",
+    "svfindstw-en": "1（10:49 讀）"
+   },
+   "site_prev_day": {
+    "svfindstw": 3,
+    "svfindstw-en": 2
+   },
+   "site_7d": {
+    "d": "12/21–12/27（沒有記錄的日子不補 0）",
+    "zh": 25,
+    "en": 15,
+    "total": 40,
+    "prev_7d_total": null,
+    "trend": null
+   },
+   "gsc": {
+    "impr": 3,
+    "clicks": 0,
+    "pos": 5.0,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 10
+     },
+     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 1
+     },
+     "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html": {
+      "impr": 1,
+      "clicks": 0,
+      "pos": 4
+     }
+    },
+    "asof": "資料到 2026-12-25（28 天 11/28–12/25；SEO 官方資料試算表）",
+    "indexed_pages": 9,
+    "sitemap": "等待中，上次讀取：從未",
+    "index_request": "12/28 已要求建立索引：/ 和 /en.html（本站今天 2 頁用完）"
+   },
+   "line": "未檢查（LINE 後台轉到登入頁，要創辦人重新登入）",
+   "email_inquiry": 0,
+   "email_note": "b2blinktw 信箱 3 天內只有 1 封 Google 安全性快訊"
   }
  ],
  "gate": {
@@ -1605,6 +1651,12 @@
    "t": "10:23（10:54 啟動）",
    "ok": true,
    "why": "新創已查（72 小時內沒有符合條件的）；SEO B 本週（12/21–12/27）已改滿 2 頁，今天不改；YT 停更不算"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "10:40",
+   "ok": true,
+   "why": "新創、公開站、內部雷達、LINE 按鈕都做了；影片由 14:40 那趟做"
   }
  ],
  "log": [
@@ -1750,6 +1802,15 @@
    "next": "12/28 a/ 與 en.html 要求建立索引、sitemap 滿 3 天、新的一週可改 1–2 頁；12/31 比收錄頁數",
    "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比）；更正 12/26 紀錄：Aleph 英文、無人機英文其實還沒送過（之前把頁面上隱藏的『已要求』字樣看成狀態）",
    "note": "不收：Maxinsights（種子 3,000 萬美元，超過 1,000 萬門檻）、LatentWorlds（種子 3,100 萬，12/9）、Rapidflare（12/15，超過 72 小時）、Foundry Robotics（12/24 債務融資 4,000 萬，自建工廠）、Cenotian（機器人專案融資，日期與金額未查到）"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "10:40",
+   "done": "新創：72 小時內沒有新的近身募資；補收 Saudara AI、Tenkara（公開站 27 家，內部雷達另加 Andustry）；網站：cases.js 換匯款帳號加新加坡石化公司 1,280 萬美元（2026-10，全數追回），換掉台灣鮮魚商 66 萬；9 檔上線 SHA-256 相符；IndexNow 送 5 個網址",
+   "stuck": "LINE 後台未檢查（要創辦人重新登入）",
+   "next": "12/29 比首頁破綻全點完後的 LINE 按鈕有沒有帶來訊息；收錄送兩篇換帳號文章；12/29 影片可用這個授權書案例或照計畫做假冒老闆",
+   "fix": "改一件拉 LINE 的事：中文首頁把一封信的破綻全部點完後，右下按鈕從『看案例和查法』變成『收過這種信？LINE 問』，訊息先填好類型。改前：LINE 登記 0 家（12/28 後台未檢查，沿用上次數字），按鈕點擊沒有量",
+   "note": "SEO B：整站 12/28 清晨才改版，今天不再改標題或舊文章；不收 H2Corporation（A 輪 23 億日圓、建設估價）、Mujin、Orboh（廢棄物分選，只記在內部雷達）"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
