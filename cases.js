@@ -3,6 +3,7 @@
 (function(w){
 const S={
 spf5:['新加坡警方 2026-05-05','Singapore Police, May 5, 2026','https://www.police.gov.sg/media-hub/news/2026/05/20260505_international_cooperation_leads_to_the_recovery_of_over'],
+spf29:['新加坡警方 2026-10-29','Singapore Police, Oct 29, 2026','https://www.police.gov.sg/Media-Hub/News/2026/10/20261029_usd_12_8_million_recovered_from_business_email_compromise_scam_through_strong'],
 spf20:['新加坡警方 2026-05-20','Singapore Police, May 20, 2026','https://www.police.gov.sg/media-hub/news/2026/05/20260520_operation_frontier_iii_joint_two_month_crackdown_on_transnational_scams'],
 moth:['Mothership 2026-05-21','Mothership, May 21, 2026','https://mothership.sg/2026/05/scammers-trick-ceo-transfer-money/'],
 ith18:['iThome 2018-10-16','iThome, Oct 16, 2018','https://www.ithome.com.tw/news/126447'],
@@ -40,7 +41,7 @@ const zh=[
   ['崴寶精密的客戶','105 萬美元','hold','2024-05','有人假冒東莞子公司，叫客戶改匯香港帳戶。崴寶 6 月查逾期帳款才發現，隔天報案，香港警方凍結帳戶。','ith24'],
   ['台中肉品貿易商','17.5 萬美元','lost','2018-09','假信箱只差在網域：.com.py 變成 -py.com。匯出後，供應商來電說沒收到錢。','ith18'],
   ['台灣傳產的俄羅斯客戶','9 萬美元','stop','2016-11','假冒台灣廠商通知客戶改帳號。資安公司先發現，刑事局打電話來，台灣廠商才知道，錢沒有匯出去。','ith16'],
-  ['台灣鮮魚商','66 萬台幣','lost','2018-09','跟美國供應商訂鯖魚，4 天後收到換帳號的信就匯了，等發現已經來不及。','ith18']]},
+  ['新加坡石化公司','1,280 萬美元','back','2026-10','公司看出付款文件有出入，對方補一張有簽名、有公司章的授權書，就匯到柬埔寨。13 天後真的供應商說沒收到錢，當天報警，全數追回。','spf29']]},
  {k:'check',n:'付款前查 5 件事',t:'換帳號的信，付款前查這 5 件事',i:[
   ['先停，不要回那封信','不按「回覆」，也不打信裡的電話，那都是對方準備好的。','spf5'],
   ['打舊名片上的號碼','找以前合約、名片或上次通話的號碼，請對方親口念一次新帳號。','spf5'],
@@ -170,7 +171,8 @@ const en=[
   ['New name, new country','If the payee or the country changed, stop.','har'],
   ['Today, or no shipment','The email lands when a payment is due, so you have no time to think.','ith18'],
   ['“Do not call”','A real supplier is happy to take the call. Use the number on an old invoice.','spf5']]},
- {k:'cases',n:'It has happened',t:'Four real cases',i:[
+ {k:'cases',n:'It has happened',t:'Five real cases',i:[
+  ['Singapore petrochemical company','US$12.8M','back','Oct 2026','Staff noticed a mismatch in the documents. The scammers sent a letter with a signature and company stamp, and the payment went to Cambodia. Reported 13 days later, fully recovered.','spf29'],
   ['A Taiwan factory’s customer','US$1.05M','hold','May 2024','Someone posed as Wei Bao Precision’s Dongguan unit and sent the customer to a Hong Kong account. Found in June, reported, account frozen.','ith24'],
   ['Singapore trading firm','US$6.6M','back','Apr 2026','Two letters swapped in the domain. Paid the next day, reported the day after, fully recovered from Oman.','spf5'],
   ['Russian buyer of a Taiwan firm','US$90,000','stop','Nov 2016','A security company spotted the fake email. Police phoned the Taiwan firm, and the payment was stopped.','ith16'],
