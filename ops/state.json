@@ -984,6 +984,14 @@
   {
    "what": "sitemap 還是『等待中，從未讀取』，2027-01-04 看收錄時一起看",
    "why": "12/28 沒有重送"
+  },
+  {
+   "what": "2027-01-04 更新 data.js：加 OpenGraph Labs（舊金山，2025-12，前種子 325 萬美元，Pear VC 領投）",
+   "why": "V3 新創每週一更新"
+  },
+  {
+   "what": "cases.js 換匯款帳號可換進奈米醫材子公司案（142.5 萬美元，公司重大訊息 2025-09-08，錢已被提領）",
+   "why": "有公司正式公告，今天只加 1 個案例"
   }
  ],
  "metrics": [
@@ -1592,6 +1600,59 @@
    "line": "未檢查（LINE 後台轉到登入頁，要創辦人重新登入）",
    "email_inquiry": 0,
    "email_note": "b2blinktw 信箱 3 天內只有 1 封 Google 安全性快訊"
+  },
+  {
+   "d": "2026-12-29",
+   "read_at": "10:47",
+   "run": "10:40",
+   "site": {
+    "svfindstw": "1（10:46 讀，當天未過完）",
+    "svfindstw-en": null
+   },
+   "site_prev_day": {
+    "svfindstw": 4,
+    "svfindstw-en": 4
+   },
+   "gsc": {
+    "impr": 4,
+    "clicks": 0,
+    "pos": 5.8,
+    "pages": {
+     "https://sv-finds-tw.github.io/": {
+      "impr": 1,
+      "clicks": 0
+     },
+     "https://sv-finds-tw.github.io/en.html": {
+      "impr": 1,
+      "clicks": 0
+     },
+     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+      "impr": 1,
+      "clicks": 0
+     },
+     "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html": {
+      "impr": 1,
+      "clicks": 0
+     }
+    },
+    "asof": "Search Console 28 天，圖表到 2026-12-27",
+    "indexed_pages": 9,
+    "indexed_asof": "2026-12-25",
+    "sitemap": "未檢查",
+    "index_request": "0 頁：中文換帳號文章按『要求建立索引』跳『超過配額』（帳號共用）；英文版沒再試"
+   },
+   "yt_views": {
+    "at": "10:47",
+    "Vhf_bLqJKcU": 30,
+    "Xxp1HydP9vo": 108,
+    "rJX7IAjOfrA": 98,
+    "FVY8Uple-0I": 63,
+    "H457uL9THxU": 157,
+    "TQAloxMM1NU": 167
+   },
+   "line": "未檢查（這一趟沒有打開 LINE 後台）",
+   "email_inquiry": 0,
+   "email_note": "b2blinktw 收件匣搜尋 3 天內：0 封"
   }
  ],
  "gate": {
@@ -1887,6 +1948,15 @@
    "next": "12/29 10:40 收錄送兩篇換帳號文章；14:40 做 12/30 的片（中文：假買家騙貨）",
    "fix": "影片學到：Retro、Sunny Travel、Local Elevator、Jazz In Paris 開頭會空 0.45 到 2.5 秒，不要直接用；Statement、Eyes of Glory、Above and Beyond、Sugar Zone 開頭就有聲音。編輯器會新舊波形輪流給，要重開到看見新歌才算數",
    "note": "互動：英文頻道線材報價那支（H457uL9THxU）有 @WiringHarnessFactory-b2b 留言，建議先買 1 條試裝再下批量，留言由『有人找你』那趟回。觀看 16:55：中文最新一支 63、英文最新一支 172、買來的長出來的最新一支 169"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "10:40",
+   "done": "新創：內部雷達加 OpenGraph Labs（前種子 325 萬美元）；網站：cases.js 假買家加彰化地院判決案（23 家供應商、1,768 萬台幣），現在 5 個；7 檔上線 SHA-256 相符；IndexNow 送 / 和 /track.html",
+   "stuck": "Google 要求建立索引超過配額（帳號共用），兩篇換帳號文章都還沒送；LINE 後台未檢查",
+   "next": "14:40 做 12/30 的片：中文假買家騙貨用同一個案例（1,768 萬、23 家，標題放損失金額；最慘一家 264 萬；報導沒寫有沒有追回，不可說追不回）；明天先送換帳號中英兩篇收錄",
+   "fix": "改一件拉 LINE 的事：追蹤頁的『用 LINE 問』改成照題目問（這封信是真的嗎？／這個買家是真的嗎？…LINE 問）。改前：LINE 登記 0 家（沿用舊數字，未重查），按鈕點擊沒有量",
+   "note": "SEO B：28 天曝光 4、點擊 0，每頁只有 1 次，整站 12/28 才改版，今天不改舊頁。data.js 照 V3 每週一才更新，OpenGraph Labs 排 2027-01-04 加進公開站。候選案例：奈米醫材美國子公司 142.5 萬美元（2025-09 重大訊息，已被提領），下次可換進換匯款帳號"
   }
  ],
  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
