@@ -16,6 +16,7 @@ cnews:['烏日警分局（匯流新聞網 2026-03-19）','Taichung police via CN
 udn:['聯合報 2026-01','UDN, Jan 2026','https://udn.com/news/story/124490/9296204'],
 cio:['中華數位與 ASRC（CIO Taiwan）','ASRC via CIO Taiwan','https://www.cio.com.tw/103637/'],
 ltn:['自由時報','Liberty Times','https://news.ltn.com.tw/news/society/paper/1772414'],
+ltn27:['彰化地院判決（自由時報 2026-12-27）','Changhua court ruling via Liberty Times, Dec 27, 2026','https://news.ltn.com.tw/news/society/paper/1783830'],
 lon:['外貿協會倫敦 2022-08-11','TAITRA London, Aug 11, 2022','https://www.taitra.org.tw/News_Content.aspx?n=104&s=43124'],
 lag:['外貿協會拉哥斯 2024-02-19','TAITRA Lagos, Feb 19, 2024','https://www.taitra.org.tw/News_Content.aspx?n=104&s=82878'],
 togo:['台灣經貿網 2014-08-21','Taiwantrade, Aug 21, 2014','https://info.taiwantrade.com/biznews/%E8%A5%BF%E9%9D%9E%E5%A4%9A%E5%93%A5%E8%A9%90%E9%A8%99%E6%A1%88%E4%BE%8B-2014-8-21-46560.html'],
@@ -80,7 +81,8 @@ const zh=[
   ['不看樣品就要出貨','沒確認過東西就急著要貨，要的是貨，不是合作。','lag'],
   ['出貨後才付款','有人冒用真公司名義申請 30 天或 60 天後付款，等你發現沒收到錢，貨早就不見了。','ic3'],
   ['收貨地址不是公司','倉庫、住家、貨代的地址要特別查。','fbi']]},
- {k:'cases',n:'真的發生過',t:'4 個假買家的真實案例',i:[
+ {k:'cases',n:'真的發生過',t:'5 個假買家的真實案例',i:[
+  ['23 家台灣供應商','1,768 萬台幣','lost','2017-07 到 11','有人接手一間沒在經營的真公司，找人頭當負責人，用公司支票訂水管蓋、螺絲、電線、不鏽鋼。交貨後支票跳票、公司停業。最慘的一家損失 264 萬。主謀判 4 年 6 月，報導沒寫錢有沒有追回。','ltn27'],
   ['屏東水族公司','貨已寄出','lost','','對方假冒公司信箱，叫客戶把錢匯到英國。公司收到「已匯款」通知就出貨，查帳才發現錢沒進來。','ith14'],
   ['多哥買家要記憶體','先出貨','warn','2014-08','說外匯管制不能先付款，要先看到出貨，24 小時內就匯。駐外館處查證，照片和文件都是修圖。','togo'],
   ['倫敦「買家」要樣品','護照影本','warn','2022-08','要負責人護照影本，還要台灣公司先付錢買樣品。外貿協會去查，當地沒有這家公司，登記號碼是別人的。','lon'],
@@ -186,5 +188,5 @@ const en=[
   ['Match the payee','The name must match the contract. A new country needs a written reason.','har'],
   ['Two people approve','For a large sum, send a small test first and wait for a yes by phone.','har']]}]}
 ];
-w.CASES={updated:'2026-12-28',S,zh,en};
+w.CASES={updated:'2026-12-29',S,zh,en};
 })(typeof window!=='undefined'?window:globalThis);
