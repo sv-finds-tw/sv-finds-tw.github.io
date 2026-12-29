@@ -1,1988 +1,2026 @@
 {
- "goal": {
-  "traffic": "共同規則流量門檻：網站與 YT 每天各 ≥1,000 連續 7 天，或單片 ≥10,000",
-  "small": "2027-01-31 前 30 家台灣工廠用 LINE 登記想被媒合",
-  "money_ladder": [
-   "0 流量",
-   "1 工廠登記名單",
-   "2 驗證需求（新創願付在地媒合／工序標準化費）",
-   "3 第一筆收入",
-   "4 穩定金流"
+  "goal": {
+    "traffic": "共同規則流量門檻：網站與 YT 每天各 ≥1,000 連續 7 天，或單片 ≥10,000",
+    "small": "2027-01-31 前 30 家台灣工廠用 LINE 登記想被媒合",
+    "money_ladder": [
+      "0 流量",
+      "1 工廠登記名單",
+      "2 驗證需求（新創願付在地媒合／工序標準化費）",
+      "3 第一筆收入",
+      "4 穩定金流"
+    ]
+  },
+  "money_step": 0,
+  "channel": {
+    "zh": {
+      "name": "矽谷找台廠",
+      "handle": "@svfindstw",
+      "id": "UCJMBM8MgTb09_CdKzMuQ9Pg"
+    },
+    "en": {
+      "name": "SV Finds Taiwan",
+      "handle": "@svfindstaiwan",
+      "id": "UCYImvxKZahvfzMQfoLrxa2w"
+    }
+  },
+  "site": "https://sv-finds-tw.github.io/",
+  "counter": {
+    "zh": "svfindstw",
+    "en": "svfindstw-en"
+  },
+  "line": "@119czdud（賦展 LINE，工廠登記）",
+  "mail": "b2blinktw@gmail.com（英文頁新創詢問）",
+  "startups_tracked": 27,
+  "topics_done": [
+    "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
+    "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）",
+    "線束打樣多久多少錢：Loombotic 公開報價、它不做的 3 種線（中英文章；Shorts A 價格版、B 不做的線版）",
+    "美國詢價要多快回：台灣下班前回、美國上班前到（Uptool；中英文章）",
+    "Autofac 管路新創：檢驗占一半以上工時，台灣彎管廠出貨附檢驗紀錄（中英文章）",
+    "怎麼讓買方的 AI 找得到你的工廠：規格寫成網頁文字表格、每月自己問 AI 10 題（Rapidflare Rapidbench 17%／48%／約 92%；中英文章）",
+    "AI 生產平台怎麼挑代工廠：assemblean 報價對照供應商成本，台灣加工廠報價分項列＋三段價（中英文章）",
+    "食品包材代工廠報價要寫哪些數字：OAASIS（荷蘭，累計 740 萬歐元）AI 排計畫會算產能、倉容、最小訂購量、保存期限；報價寫 3 段 MOQ＋幣別 FOB、出貨時剩餘效期、月產能含旺季、3 種交期（中英文章）",
+    "工廠可以賣機器人訓練資料嗎：Aktoria Robotics（舊金山，種子輪 600 萬美元，每月逾 1 萬小時可用資料）；錄前確認客戶合約、畫面機密、驗收標準、按錄到或通過的時數付錢；台灣和椿 12/16 啟用 250 坪資料收集中心（中英文章）",
+    "台灣無人機零件廠怎麼接美國訂單：Bloom（底特律，種子輪 360 萬美元，140 多家、2,000 多次媒合，主要找美國廠）；料源清單＋工研院 Green UAS 評估（20 多家申請；整機出口 Q1 36.4 億）（中英文章）",
+    "化工廠導入 AI 能少停機多少：Aleph（新加坡，pre-Series A 200 萬美元，累計 275 萬；說單一化工廠非計畫停機降 35%）；試點前量停機時數、每噸能耗、良率＋停機原因分類＋誰能改參數（中英文章）",
+    "工廠舊設備能讓 AI 直接操作嗎：Minoic Intelligence（麻州劍橋，2025 年成立，種子前輪＋種子輪 590 萬美元，AI Super Operator 操作現有重型設備；採石場→水泥、金屬、食品）；逐台標看／建議／動手、誰能叫停、退回手動；CISA/ASD 等 9 機關 2025-12-03 指引（中英文章）"
+  ],
+  "topics_plan": [
+    "CNC／鈑金打樣多少錢、多久（要先找到公開報價）",
+    "Allus AI 工廠影片抓瑕疵、按廠收月費",
+    "Forgepoint 工廠 AI 報價",
+    "SixSense 良率 AI 進台灣",
+    "NCredible 食品廠生管 AI",
+    "Atmospheric AI 買方算應有成本",
+    "Flexxbotics：CNC 機台和機器人怎麼接在一起"
+  ],
+  "shorts": [
+    {
+      "d": "2026-12-16",
+      "id": "NjXaqe8dFsg",
+      "ch": "zh",
+      "topic": "Hermai",
+      "style": "A",
+      "style_note": "問句開頭＋無聊清單變地圖",
+      "views_24h": 11,
+      "views_7d": null,
+      "music": "Tech Talk (Audionautix, CC BY 4.0，已在說明欄註明出處)",
+      "views_now": {
+        "2026-12-16 12:11": 6,
+        "2026-12-17 09:15": 11,
+        "2026-12-17 12:10": 11,
+        "2026-12-17 13:38": 13
+      }
+    },
+    {
+      "d": "2026-12-16",
+      "id": "mvs_D4lbkmg",
+      "ch": "en",
+      "topic": "Hermai",
+      "style": "A",
+      "style_note": "question hook + boring list to map",
+      "views_24h": 97,
+      "views_7d": null,
+      "music": "Statement (no attribution)",
+      "views_now": {
+        "2026-12-16 12:21": 90,
+        "2026-12-17 09:15": 97,
+        "2026-12-17 12:10": 97,
+        "2026-12-17 13:38": 97
+      }
+    },
+    {
+      "d": "2026-12-16",
+      "id": "g-O9htNov58",
+      "ch": "zh",
+      "topic": "Vision Lab 授權收入",
+      "style": "A",
+      "style_note": "問句開頭＋數字揭曉",
+      "views_24h": null,
+      "views_7d": null,
+      "music": "Beat Your Competition（不需註明出處）",
+      "views_now": {
+        "2026-12-17 09:15": 11,
+        "2026-12-17 12:10": 11,
+        "2026-12-17 13:38": 11
+      }
+    },
+    {
+      "d": "2026-12-17",
+      "id": "bZTPQ_fY58w",
+      "ch": "zh",
+      "topic": "Vision Lab 授權收入",
+      "style": "B",
+      "style_note": "數字開頭＋先問三件事",
+      "views_24h": null,
+      "views_7d": null,
+      "music": "Invisible（不需註明出處）",
+      "views_now": {
+        "2026-12-17 13:38": 1
+      }
+    },
+    {
+      "d": "2026-12-17",
+      "id": "t0OyIPImHAs",
+      "ch": "zh",
+      "topic": "線束 Loombotic",
+      "style": "A",
+      "style_note": "問句開頭＋價格長條",
+      "views_24h": null,
+      "views_7d": null,
+      "music": "Universal（不需註明出處）",
+      "views_now": {
+        "2026-12-17 13:38": 0
+      }
+    },
+    {
+      "d": "2026-12-17",
+      "id": "l3Mkgr8Vbuc",
+      "ch": "en",
+      "topic": "Vision Lab 授權收入",
+      "style": "A",
+      "style_note": "question hook + number reveal",
+      "views_24h": null,
+      "views_7d": null,
+      "music": "Alternate（不需註明出處）",
+      "views_now": {
+        "2026-12-17 13:38": 0
+      }
+    },
+    {
+      "d": "2026-12-17",
+      "id": "s82J7wRspJo",
+      "ch": "en",
+      "topic": "線束 Loombotic",
+      "style": "A",
+      "style_note": "question hook + price bars",
+      "views_24h": null,
+      "views_7d": null,
+      "music": "Subway Dreams（不需註明出處）",
+      "views_now": {
+        "2026-12-17 13:38": 159
+      }
+    },
+    {
+      "d": "2026-12-17",
+      "id": "_w0_0yMCxtI",
+      "ch": "en",
+      "topic": "線束 Loombotic",
+      "style": "B",
+      "style_note": "negative hook + 3 red crosses",
+      "views_24h": null,
+      "views_7d": null,
+      "music": "Lights（不需註明出處）",
+      "views_now": {
+        "2026-12-17 13:38": 24
+      }
+    },
+    {
+      "d": "2026-12-17",
+      "id": "HIlmJKvcoE8",
+      "ch": "en",
+      "topic": "Vision Lab 授權收入",
+      "style": "B",
+      "style_note": "number hook + 3 questions",
+      "views_24h": null,
+      "views_7d": null,
+      "music": "Festival（不需註明出處）",
+      "views_now": {
+        "2026-12-17 13:38": 0
+      }
+    },
+    {
+      "d": "2026-12-28",
+      "id": "Vhf_bLqJKcU",
+      "ch": "zh",
+      "topic": "換匯款帳號（新加坡 660 萬美元）",
+      "style": "5件事",
+      "publish": "2026-12-28 20:00",
+      "views_24h": null,
+      "views_7d": null,
+      "s5": true
+    },
+    {
+      "d": "2026-12-28",
+      "id": "Xxp1HydP9vo",
+      "ch": "en",
+      "topic": "Factory registration number",
+      "style": "5件事",
+      "publish": "2026-12-28 20:00",
+      "views_24h": null,
+      "views_7d": null,
+      "s5": true,
+      "music": "Statement（停在 9.4 秒；先加的 Retro 開頭約 0.85 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音）"
+    },
+    {
+      "d": "2026-12-29",
+      "id": "amCwxplZ97g",
+      "ch": "zh",
+      "topic": "假老闆群組（台中 44 萬美元）",
+      "style": "5件事",
+      "publish": "2026-12-29 20:00",
+      "views_24h": null,
+      "views_7d": null,
+      "s5": true,
+      "music": "Above and Beyond（停在 9.5 秒；先加的 Local Elevator 開頭約 0.45 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音，前 4 秒較小聲）"
+    },
+    {
+      "d": "2026-12-29",
+      "id": "ut-1416jDcg",
+      "ch": "en",
+      "topic": "T and S factory numbers",
+      "style": "5件事",
+      "publish": "2026-12-29 20:00",
+      "views_24h": null,
+      "views_7d": null,
+      "s5": true,
+      "music": "Eyes of Glory（停在 9.4 秒；先加的 Sunny Travel 開頭約 2.5 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音）"
+    },
+    {
+      "d": "2026-12-30",
+      "id": "f0vbefqgAYU",
+      "ch": "zh",
+      "topic": "假買家騙貨（23 家、1,768 萬）",
+      "style": "5件事",
+      "publish": "2026-12-30 20:00",
+      "views_24h": null,
+      "views_7d": null,
+      "s5": true,
+      "music": "Statement（停在 9.7 秒，看過波形）"
+    },
+    {
+      "d": "2026-12-30",
+      "id": "0ygOz4BrAo4",
+      "ch": "en",
+      "topic": "“Trading” companies with a registered factory (415)",
+      "style": "5件事",
+      "publish": "2026-12-30 20:00",
+      "views_24h": null,
+      "views_7d": null,
+      "s5": true,
+      "music": "Above and Beyond（停在 9.5 秒，看過波形）"
+    }
+  ],
+  "articles": [
+    {
+      "d": "2026-12-16",
+      "lang": "zh",
+      "url": "https://sv-finds-tw.github.io/a/factory-video-licensing-income.html",
+      "title": "工廠作業影片授權給 AI 公司，能賺多少？",
+      "keyword": "工廠影片 授權 收入",
+      "shorts": [
+        "g-O9htNov58",
+        "bZTPQ_fY58w"
+      ],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "🔴",
+      "read_at": "2026-12-23 12:10（資料到 12/21，滿 7 天 0 曝光）",
+      "asof": ""
+    },
+    {
+      "d": "2026-12-16",
+      "lang": "en",
+      "url": "https://sv-finds-tw.github.io/a/en-factory-video-licensing-income.html",
+      "title": "How much do factories earn licensing video to AI labs?",
+      "keyword": "factory video data licensing income",
+      "shorts": [
+        "l3Mkgr8Vbuc",
+        "HIlmJKvcoE8"
+      ],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "🔴",
+      "read_at": "2026-12-23 12:10（資料到 12/21，滿 7 天 0 曝光）",
+      "asof": ""
+    },
+    {
+      "d": "2026-12-17",
+      "lang": "zh",
+      "url": "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html",
+      "title": "線束打樣要多久、多少錢？",
+      "keyword": "線束打樣 價格 交期",
+      "shorts": [
+        "t0OyIPImHAs"
+      ],
+      "impr": 1,
+      "clicks": 0,
+      "pos": 1,
+      "tag": "🟡",
+      "read_at": "2026-12-23 12:10（資料到 12/21）",
+      "asof": "",
+      "title_old": "線束打樣要多久、多少錢？",
+      "title_new": "線束打樣多少錢？6 芯一條 50.74 美元、3–6 個工作天（美國公開報價）",
+      "retitle": "2026-12-23"
+    },
+    {
+      "d": "2026-12-17",
+      "lang": "en",
+      "url": "https://sv-finds-tw.github.io/a/en-custom-wire-harness-cost-lead-time.html",
+      "title": "How much does a custom wire harness cost, and how fast?",
+      "keyword": "custom wire harness cost lead time",
+      "shorts": [
+        "s82J7wRspJo",
+        "_w0_0yMCxtI"
+      ],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "asof": ""
+    },
+    {
+      "d": "2026-12-18",
+      "lang": "zh",
+      "url": "https://sv-finds-tw.github.io/a/us-rfq-quote-response-time.html",
+      "title": "美國客戶寄來詢價，要多快回才不會丟單？",
+      "keyword": "美國 詢價 多久 回 報價",
+      "shorts": [],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "debate": {
+        "d": "2026-12-18",
+        "ais": [
+          "ChatGPT",
+          "Gemini"
+        ],
+        "missing": "Grok（x.com/i/grok 顯示 Free tier limit reached）",
+        "rounds": 3,
+        "idea": "台灣下班前回、美國上班前到：美國上班時間寄的詢價，台灣收到當天 17:00 前回，美國當地凌晨 1–5 點寄達（8–20 小時）；第一封回信分兩軌，一次列完缺件",
+        "killed": [
+          {
+            "idea": "24 小時內先做可報價性判定（ChatGPT）",
+            "why": "本質仍是快速確認，不夠原創；併入做法"
+          },
+          {
+            "idea": "可鎖交期＋DFM 風險雙軌報價（Gemini）",
+            "why": "交期要看產能與材料，承諾過頭；DFM 部分併入做法"
+          }
+        ],
+        "score": {
+          "ChatGPT": {
+            "原創": 8,
+            "可查證": 7,
+            "有人搜": 8,
+            "能追蹤": 9
+          },
+          "Gemini": {
+            "原創": 6,
+            "可查證": 7,
+            "有人搜": 8,
+            "能追蹤": 6
+          }
+        },
+        "claude_check": "時差用程式算過（美西冬 16／夏 15、美東冬 13／夏 12 小時）；Gemini 說「週五詢價會到週一晚間」「常超過 24 小時」經計算不成立，未採用；採用 ChatGPT 建議：不說「任何時區」、改說可能錯過下一個上班日的第一輪比價、註明 67% 是 2020 年調查"
+      },
+      "asof": ""
+    },
+    {
+      "d": "2026-12-18",
+      "lang": "en",
+      "url": "https://sv-finds-tw.github.io/a/en-us-rfq-quote-response-time.html",
+      "title": "How fast will a Taiwan factory quote your RFQ?",
+      "keyword": "Taiwan factory RFQ quote time",
+      "shorts": [],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "debate": {
+        "d": "2026-12-18",
+        "ais": [
+          "ChatGPT",
+          "Gemini"
+        ],
+        "missing": "Grok（x.com/i/grok 顯示 Free tier limit reached）",
+        "rounds": 3,
+        "idea": "台灣下班前回、美國上班前到：美國上班時間寄的詢價，台灣收到當天 17:00 前回，美國當地凌晨 1–5 點寄達（8–20 小時）；第一封回信分兩軌，一次列完缺件",
+        "killed": [
+          {
+            "idea": "24 小時內先做可報價性判定（ChatGPT）",
+            "why": "本質仍是快速確認，不夠原創；併入做法"
+          },
+          {
+            "idea": "可鎖交期＋DFM 風險雙軌報價（Gemini）",
+            "why": "交期要看產能與材料，承諾過頭；DFM 部分併入做法"
+          }
+        ],
+        "score": {
+          "ChatGPT": {
+            "原創": 8,
+            "可查證": 7,
+            "有人搜": 8,
+            "能追蹤": 9
+          },
+          "Gemini": {
+            "原創": 6,
+            "可查證": 7,
+            "有人搜": 8,
+            "能追蹤": 6
+          }
+        },
+        "claude_check": "時差用程式算過（美西冬 16／夏 15、美東冬 13／夏 12 小時）；Gemini 說「週五詢價會到週一晚間」「常超過 24 小時」經計算不成立，未採用；採用 ChatGPT 建議：不說「任何時區」、改說可能錯過下一個上班日的第一輪比價、註明 67% 是 2020 年調查"
+      },
+      "asof": ""
+    },
+    {
+      "d": "2026-12-19",
+      "lang": "zh",
+      "url": "https://sv-finds-tw.github.io/a/fluid-line-tube-assembly-inspection.html",
+      "title": "美國新創自己蓋管路工廠，台灣彎管廠還能接什麼單？",
+      "keyword": "彎管 管路 美國 訂單 檢驗",
+      "shorts": [],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "debate": {
+        "d": "2026-12-19",
+        "ais": [],
+        "rounds": 0,
+        "status": "未辯論",
+        "why": "自動模式擋下開啟 Gemini 與 x.com/i/grok（判定為未經核准的對外溝通），只剩 ChatGPT 一家，照第二十一節第 7 點由 Claude 照四條件自審",
+        "idea": "台灣彎管廠出貨附每條管的壓力、洩漏、清潔度紀錄＝賣美國客戶最缺的檢驗那一半",
+        "killed": [
+          {
+            "idea": "把 Autofac 當成台灣工廠的潛在客戶",
+            "why": "報導與新聞稿都沒提海外供應商，它是在美國自建工廠，較可能是競爭者"
+          },
+          {
+            "idea": "資料中心液冷管專題",
+            "why": "找不到台灣端可查證的數字，暫不寫"
+          }
+        ],
+        "self_check": {
+          "原創": "搜尋未見以『檢驗占一半工時→出貨附檢驗紀錄』切入的中文文章",
+          "可查證": "數字都來自 GeekWire、新聞稿、Axios、Nexus Additive；60% 與檢驗占比標明為公司說法",
+          "有人搜": "中文標題偏新聞，英文用 where can … get fluid lines made 問句",
+          "能追蹤": "Autofac 2027 開工、認證、第一個具名客戶"
+        }
+      },
+      "asof": ""
+    },
+    {
+      "d": "2026-12-19",
+      "lang": "en",
+      "url": "https://sv-finds-tw.github.io/a/en-fluid-line-tube-assembly-inspection.html",
+      "title": "Where can a hardware startup get metal fluid lines made?",
+      "keyword": "fluid line tube assembly manufacturer",
+      "shorts": [],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "debate": {
+        "d": "2026-12-19",
+        "ais": [],
+        "rounds": 0,
+        "status": "未辯論",
+        "why": "自動模式擋下開啟 Gemini 與 x.com/i/grok（判定為未經核准的對外溝通），只剩 ChatGPT 一家，照第二十一節第 7 點由 Claude 照四條件自審",
+        "idea": "台灣彎管廠出貨附每條管的壓力、洩漏、清潔度紀錄＝賣美國客戶最缺的檢驗那一半",
+        "killed": [
+          {
+            "idea": "把 Autofac 當成台灣工廠的潛在客戶",
+            "why": "報導與新聞稿都沒提海外供應商，它是在美國自建工廠，較可能是競爭者"
+          },
+          {
+            "idea": "資料中心液冷管專題",
+            "why": "找不到台灣端可查證的數字，暫不寫"
+          }
+        ],
+        "self_check": {
+          "原創": "搜尋未見以『檢驗占一半工時→出貨附檢驗紀錄』切入的中文文章",
+          "可查證": "數字都來自 GeekWire、新聞稿、Axios、Nexus Additive；60% 與檢驗占比標明為公司說法",
+          "有人搜": "中文標題偏新聞，英文用 where can … get fluid lines made 問句",
+          "能追蹤": "Autofac 2027 開工、認證、第一個具名客戶"
+        }
+      },
+      "asof": ""
+    },
+    {
+      "d": "2026-12-20",
+      "lang": "zh",
+      "url": "https://sv-finds-tw.github.io/a/ai-sourcing-find-factory-specs.html",
+      "title": "買方用 AI 找供應商，怎麼讓 AI 找得到你的工廠？",
+      "keyword": "AI 找供應商 工廠 規格",
+      "shorts": [],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "debate": {
+        "d": "2026-12-20",
+        "ais": [
+          "ChatGPT"
+        ],
+        "rounds": 1,
+        "status": "未辯論（只有 ChatGPT 1 家 1 輪；Gemini、Grok 未試——12/19 被自動模式擋下，22:00 補跑時間有限）",
+        "idea": "規格寫成網頁文字表格，每月用同一組 10 題問 AI、記下答對幾題",
+        "killed": [
+          {
+            "idea": "做機器可讀規格履歷（JSON／MCP）（ChatGPT）",
+            "why": "中小工廠做不來；簡化成文字表格＋每月自測併入"
+          }
+        ],
+        "score": {
+          "Claude自審": {
+            "原創": 7,
+            "可查證": 8,
+            "有人搜": 7,
+            "能追蹤": 8
+          }
+        },
+        "claude_check": "Rapidbench 116 題、2,130 項產品、17%／48%／約 92% 已在 Fireworks AI 基準頁查證；新聞稿寫「超過 90%」；ChatGPT 指出的弱點（題目是 NVIDIA 實體 AI 電子產品、不能直接套到 CNC）已寫進文章"
+      },
+      "asof": ""
+    },
+    {
+      "d": "2026-12-20",
+      "lang": "en",
+      "url": "https://sv-finds-tw.github.io/a/en-ai-sourcing-find-factory-specs.html",
+      "title": "Can AI find the right Taiwan factory for your part?",
+      "keyword": "AI sourcing Taiwan factory specs",
+      "shorts": [],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "debate": {
+        "d": "2026-12-20",
+        "ais": [
+          "ChatGPT"
+        ],
+        "rounds": 1,
+        "status": "未辯論（只有 ChatGPT 1 家 1 輪；Gemini、Grok 未試——12/19 被自動模式擋下，22:00 補跑時間有限）",
+        "idea": "規格寫成網頁文字表格，每月用同一組 10 題問 AI、記下答對幾題",
+        "killed": [
+          {
+            "idea": "做機器可讀規格履歷（JSON／MCP）（ChatGPT）",
+            "why": "中小工廠做不來；簡化成文字表格＋每月自測併入"
+          }
+        ],
+        "score": {
+          "Claude自審": {
+            "原創": 7,
+            "可查證": 8,
+            "有人搜": 7,
+            "能追蹤": 8
+          }
+        },
+        "claude_check": "Rapidbench 116 題、2,130 項產品、17%／48%／約 92% 已在 Fireworks AI 基準頁查證；新聞稿寫「超過 90%」；ChatGPT 指出的弱點（題目是 NVIDIA 實體 AI 電子產品、不能直接套到 CNC）已寫進文章"
+      },
+      "asof": ""
+    },
+    {
+      "d": "2026-12-20",
+      "lang": "zh",
+      "url": "https://sv-finds-tw.github.io/a/ai-manufacturing-platform-supplier-quote.html",
+      "title": "AI 生產平台怎麼挑代工廠？台灣加工廠怎麼接到單",
+      "keyword": "AI 代工平台 供應商 報價",
+      "shorts": [],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "debate": {
+        "d": "2026-12-20",
+        "ais": [
+          "ChatGPT"
+        ],
+        "rounds": 1,
+        "idea": "AI 生產平台用供應商的真實報價校正自己的估價：台灣廠報價把材料、工時、表面處理、測試分開列，才會持續被派單",
+        "killed": [
+          {
+            "idea": "台灣加工廠要當別人的彈性產能（ChatGPT）",
+            "why": "方向對但空泛；併入「一次交一個模組」"
+          }
+        ],
+        "score": null,
+        "note": "未完整辯論：只問 ChatGPT 1 輪，Gemini、Grok 未開（前幾趟被自動模式擋下）；Claude 照四條件自審：原創（未見同角度中文文）、可查證（數字皆來自 Tech.eu／Tech Funding News／Trending Topics）、有人搜（代工廠 怎麼接單）、能追蹤（assemblean 擴張與供應商）"
+      },
+      "asof": ""
+    },
+    {
+      "d": "2026-12-20",
+      "lang": "en",
+      "url": "https://sv-finds-tw.github.io/a/en-ai-manufacturing-platform-supplier-quote.html",
+      "title": "How do AI manufacturing platforms choose suppliers?",
+      "keyword": "AI manufacturing platform suppliers",
+      "shorts": [],
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "debate": {
+        "d": "2026-12-20",
+        "ais": [
+          "ChatGPT"
+        ],
+        "rounds": 1,
+        "idea": "AI 生產平台用供應商的真實報價校正自己的估價：台灣廠報價把材料、工時、表面處理、測試分開列，才會持續被派單",
+        "killed": [
+          {
+            "idea": "台灣加工廠要當別人的彈性產能（ChatGPT）",
+            "why": "方向對但空泛；併入「一次交一個模組」"
+          }
+        ],
+        "score": null,
+        "note": "未完整辯論：只問 ChatGPT 1 輪，Gemini、Grok 未開（前幾趟被自動模式擋下）；Claude 照四條件自審：原創（未見同角度中文文）、可查證（數字皆來自 Tech.eu／Tech Funding News／Trending Topics）、有人搜（代工廠 怎麼接單）、能追蹤（assemblean 擴張與供應商）"
+      },
+      "asof": ""
+    },
+    {
+      "d": "2026-12-21",
+      "url": "https://sv-finds-tw.github.io/a/moq-shelf-life-quote-ai-planning.html",
+      "title": "品牌用 AI 排採購，食品包材代工廠報價要寫哪些數字？",
+      "kw": "最小訂購量 保存期限 報價 食品 包材",
+      "startup": "OAASIS",
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "asof": "新文章",
+      "debate": {
+        "d": "2026-12-21",
+        "ais": [
+          "Gemini"
+        ],
+        "rounds": 2,
+        "idea": "報價寫成 4 個數字的分級表（3 段 MOQ、出貨時剩餘效期、月產能含旺季、3 種交期），用文字表格、每月更新",
+        "killed": [
+          "Gemini A：替品牌做效期／MOQ 動態拆單＋跨客戶包材共用池——卡食安溯源、換線成本，中小廠做不到"
+        ],
+        "score": {
+          "原創": 7,
+          "可查證": 8,
+          "有人搜": 7,
+          "能追蹤": 8
+        },
+        "note": "未完整辯論：ChatGPT 輸入框有別的排程未送出的草稿，第一次送出併到那段草稿、回答答非所問，之後不覆蓋該草稿；Grok 送出被自動模式擋下"
+      },
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "index_req": "2026-12-23"
+    },
+    {
+      "d": "2026-12-21",
+      "url": "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html",
+      "title": "What should a Taiwan food or packaging supplier put in a quote?",
+      "kw": "food packaging supplier quote MOQ shelf life Taiwan",
+      "startup": "OAASIS",
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "asof": "新文章",
+      "debate": {
+        "d": "2026-12-21",
+        "ais": [
+          "Gemini"
+        ],
+        "rounds": 2,
+        "idea": "報價寫成 4 個數字的分級表（3 段 MOQ、出貨時剩餘效期、月產能含旺季、3 種交期），用文字表格、每月更新",
+        "killed": [
+          "Gemini A：替品牌做效期／MOQ 動態拆單＋跨客戶包材共用池——卡食安溯源、換線成本，中小廠做不到"
+        ],
+        "score": {
+          "原創": 7,
+          "可查證": 8,
+          "有人搜": 7,
+          "能追蹤": 8
+        },
+        "note": "未完整辯論：ChatGPT 輸入框有別的排程未送出的草稿，第一次送出併到那段草稿、回答答非所問，之後不覆蓋該草稿；Grok 送出被自動模式擋下"
+      },
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
+      "index_req": "2026-12-23"
+    },
+    {
+      "d": "2026-12-21",
+      "url": "https://sv-finds-tw.github.io/a/factory-robot-training-data-checklist.html",
+      "title": "工廠可以賣機器人訓練資料嗎？錄影前先確認 4 件事",
+      "kw": "機器人訓練資料 工廠",
+      "startup": "Aktoria Robotics",
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "asof": "新文章",
+      "indexnow": "2026-12-21",
+      "byline": true,
+      "debate": {
+        "d": "2026-12-21",
+        "ais": [
+          "Gemini",
+          "Grok"
+        ],
+        "rounds": 2,
+        "idea": "錄影前確認 4 件事：客戶合約准不准錄、畫面機密（車縫看版型與未上市款）、驗收標準、按錄到或通過的時數付錢；失敗＋恢復片段可以問買方要不要",
+        "killed": [
+          "Gemini A：底薪＋有效時數分潤＋達標折抵——Grok 指出品牌合約常全面禁錄、中小廠談判力弱，底薪不實際",
+          "Grok A：常規班次錄『失敗＋恢復』利基資料包——Gemini 指出拖慢節拍、觸發品保拒收，且缺標準化標註賣不動"
+        ],
+        "score": {
+          "原創": 7,
+          "可查證": 8,
+          "有人搜": 6,
+          "能追蹤": 8
+        },
+        "note": "ChatGPT 沒用：輸入框有別的項目（全職媽媽題）未送出的草稿，不覆蓋；本趟把那個分頁導去 Grok，草稿是否保留未確認"
+      },
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
+    },
+    {
+      "d": "2026-12-21",
+      "url": "https://sv-finds-tw.github.io/a/en-factory-robot-training-data-checklist.html",
+      "title": "Can a factory sell robot training data? 4 checks before you record",
+      "kw": "robot training data factory Taiwan",
+      "startup": "Aktoria Robotics",
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "asof": "新文章",
+      "indexnow": "2026-12-21",
+      "byline": true,
+      "debate": {
+        "d": "2026-12-21",
+        "ais": [
+          "Gemini",
+          "Grok"
+        ],
+        "rounds": 2,
+        "idea": "錄影前確認 4 件事：客戶合約准不准錄、畫面機密（車縫看版型與未上市款）、驗收標準、按錄到或通過的時數付錢；失敗＋恢復片段可以問買方要不要",
+        "killed": [
+          "Gemini A：底薪＋有效時數分潤＋達標折抵——Grok 指出品牌合約常全面禁錄、中小廠談判力弱，底薪不實際",
+          "Grok A：常規班次錄『失敗＋恢復』利基資料包——Gemini 指出拖慢節拍、觸發品保拒收，且缺標準化標註賣不動"
+        ],
+        "score": {
+          "原創": 7,
+          "可查證": 8,
+          "有人搜": 6,
+          "能追蹤": 8
+        },
+        "note": "ChatGPT 沒用：輸入框有別的項目（全職媽媽題）未送出的草稿，不覆蓋；本趟把那個分頁導去 Grok，草稿是否保留未確認"
+      },
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
+    },
+    {
+      "d": "2026-12-22",
+      "kw": "無人機零件 美國訂單 台灣",
+      "startup": "Bloom",
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "asof": "新文章",
+      "indexnow": "2026-12-22",
+      "byline": true,
+      "debate": {
+        "d": "2026-12-22",
+        "ais": [],
+        "rounds": 0,
+        "idea": "台灣零件廠接美國無人機／機器人訂單先備料源清單（料號、供應商、製造國、含不含中國料、證明、替代來源）；整機與電池找工研院做 Green UAS 評估",
+        "killed": [],
+        "score": null,
+        "note": "未辯論：Gemini 輸入後送出鈕按了沒有反應（頁面空白、讀不到回答）；ChatGPT、Grok 本趟沒開。Claude 照四條件自審：原創（Bloom 只找美國廠＋台灣 Green UAS 的組合角度）、可查證（數字都有來源）、有人搜（無人機零件 美國訂單）、能追蹤（Green UAS 評估進度）"
+      },
+      "url": "https://sv-finds-tw.github.io/a/taiwan-drone-parts-us-orders.html",
+      "title": "台灣無人機零件廠怎麼接美國訂單？先備好料源清單",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
+    },
+    {
+      "d": "2026-12-22",
+      "kw": "non-China drone parts Taiwan suppliers",
+      "startup": "Bloom",
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "asof": "新文章",
+      "indexnow": "2026-12-22",
+      "byline": true,
+      "debate": {
+        "d": "2026-12-22",
+        "ais": [],
+        "rounds": 0,
+        "idea": "台灣零件廠接美國無人機／機器人訂單先備料源清單（料號、供應商、製造國、含不含中國料、證明、替代來源）；整機與電池找工研院做 Green UAS 評估",
+        "killed": [],
+        "score": null,
+        "note": "未辯論：Gemini 輸入後送出鈕按了沒有反應（頁面空白、讀不到回答）；ChatGPT、Grok 本趟沒開。Claude 照四條件自審：原創（Bloom 只找美國廠＋台灣 Green UAS 的組合角度）、可查證（數字都有來源）、有人搜（無人機零件 美國訂單）、能追蹤（Green UAS 評估進度）"
+      },
+      "url": "https://sv-finds-tw.github.io/a/en-taiwan-drone-parts-us-orders.html",
+      "title": "Need non-China drone parts? How to vet Taiwan suppliers",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
+    },
+    {
+      "d": "2026-12-22",
+      "kw": "化工廠 AI 非計畫停機",
+      "startup": "Aleph",
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "asof": "新文章",
+      "indexnow": "2026-12-22",
+      "byline": true,
+      "debate": {
+        "d": "2026-12-22",
+        "ais": [
+          "ChatGPT"
+        ],
+        "rounds": 1,
+        "idea": "試點前先量 3 個基準（每月非計畫停機時數、每噸能耗、良率）＋停機原因分類＋先講好誰能改參數；35% 是公司自己公布的單一案例",
+        "killed": [
+          {
+            "idea": "ChatGPT：門檻在『誰有權改製程決策』",
+            "why": "弱點是 GMP 變更驗證；改成第 4 步併入，不當主軸"
+          }
+        ],
+        "score": null,
+        "note": "只問 ChatGPT 1 輪（Gemini、Grok 本趟沒開）；ChatGPT 補充：停機原因分類、產品組合與負載，已採用"
+      },
+      "url": "https://sv-finds-tw.github.io/a/process-plant-ai-downtime-baseline.html",
+      "title": "化工廠導入 AI 能少停機多少？試點前先量好 3 個基準數字",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
+    },
+    {
+      "d": "2026-12-22",
+      "kw": "AI chemical plant unplanned downtime pilot",
+      "startup": "Aleph",
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "asof": "新文章",
+      "indexnow": "2026-12-22",
+      "byline": true,
+      "debate": {
+        "d": "2026-12-22",
+        "ais": [
+          "ChatGPT"
+        ],
+        "rounds": 1,
+        "idea": "試點前先量 3 個基準（每月非計畫停機時數、每噸能耗、良率）＋停機原因分類＋先講好誰能改參數；35% 是公司自己公布的單一案例",
+        "killed": [
+          {
+            "idea": "ChatGPT：門檻在『誰有權改製程決策』",
+            "why": "弱點是 GMP 變更驗證；改成第 4 步併入，不當主軸"
+          }
+        ],
+        "score": null,
+        "note": "只問 ChatGPT 1 輪（Gemini、Grok 本趟沒開）；ChatGPT 補充：停機原因分類、產品組合與負載，已採用"
+      },
+      "url": "https://sv-finds-tw.github.io/a/en-process-plant-ai-downtime-baseline.html",
+      "title": "AI for chemical plant downtime: what to measure before a pilot",
+      "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
+    },
+    {
+      "d": "2026-12-23",
+      "lang": "zh",
+      "kw": "AI 接 工廠 舊設備",
+      "startup": "Minoic Intelligence",
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "asof": "新文章",
+      "byline": true,
+      "debate": {
+        "d": "2026-12-23",
+        "ais": [
+          "ChatGPT"
+        ],
+        "rounds": 1,
+        "idea": "AI 接舊設備前，逐台標『看／建議／動手』三級，指定誰能叫停、斷線怎麼退回手動；對照 CISA 與 ASD 等 9 機關 2025-12-03 AI 接 OT 指引",
+        "killed": [],
+        "score": null,
+        "note": "只問 ChatGPT 1 輪（原創觀點：先盤點誰有權讓機器停下來；自評弱點：低估老師傅的隱性知識→已併入第 4 步）；Gemini、Grok 本趟沒開。Claude 查證：指引日期與 9 個聯名機關"
+      },
+      "url": "https://sv-finds-tw.github.io/a/ai-operator-existing-equipment-permissions.html",
+      "title": "工廠舊設備能讓 AI 直接操作嗎？先把每台機器分成「看、建議、動手」三級",
+      "indexnow": "2026-12-23"
+    },
+    {
+      "d": "2026-12-23",
+      "lang": "en",
+      "kw": "AI operator existing plant equipment",
+      "startup": "Minoic Intelligence",
+      "impr": 0,
+      "clicks": 0,
+      "pos": null,
+      "tag": "⚪",
+      "asof": "新文章",
+      "byline": true,
+      "debate": {
+        "d": "2026-12-23",
+        "ais": [
+          "ChatGPT"
+        ],
+        "rounds": 1,
+        "idea": "AI 接舊設備前，逐台標『看／建議／動手』三級，指定誰能叫停、斷線怎麼退回手動；對照 CISA 與 ASD 等 9 機關 2025-12-03 AI 接 OT 指引",
+        "killed": [],
+        "score": null,
+        "note": "只問 ChatGPT 1 輪（原創觀點：先盤點誰有權讓機器停下來；自評弱點：低估老師傅的隱性知識→已併入第 4 步）；Gemini、Grok 本趟沒開。Claude 查證：指引日期與 9 個聯名機關"
+      },
+      "url": "https://sv-finds-tw.github.io/a/en-ai-operator-existing-equipment-permissions.html",
+      "title": "Can AI run a factory's existing machines? Sort each into read, suggest, act",
+      "indexnow": "2026-12-23"
+    }
+  ],
+  "music_used": [
+    {
+      "d": "2026-12-16",
+      "video": "NjXaqe8dFsg",
+      "track": "Tech Talk",
+      "style": "technology"
+    },
+    {
+      "d": "2026-12-16",
+      "video": "mvs_D4lbkmg",
+      "track": "Statement",
+      "style": "no-attribution library"
+    },
+    {
+      "d": "2026-12-16",
+      "video": "g-O9htNov58",
+      "track": "Beat Your Competition",
+      "style": "舞曲和電音（不需註明出處）"
+    },
+    {
+      "d": "2026-12-17",
+      "video": "bZTPQ_fY58w",
+      "track": "Invisible",
+      "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
+    },
+    {
+      "d": "2026-12-17",
+      "video": "t0OyIPImHAs",
+      "track": "Universal",
+      "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
+    },
+    {
+      "d": "2026-12-17",
+      "video": "l3Mkgr8Vbuc",
+      "track": "Alternate",
+      "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
+    },
+    {
+      "d": "2026-12-17",
+      "video": "s82J7wRspJo",
+      "track": "Subway Dreams",
+      "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
+    },
+    {
+      "d": "2026-12-17",
+      "video": "_w0_0yMCxtI",
+      "track": "Lights",
+      "style": "YouTube 音樂庫授權，不需註明出處"
+    },
+    {
+      "d": "2026-12-17",
+      "video": "HIlmJKvcoE8",
+      "track": "Festival",
+      "style": "YouTube 音樂庫授權，不需註明出處"
+    }
+  ],
+  "music_missing": 0,
+  "queue": [
+    {
+      "what": "12/31 比首頁加全部文章連結前後：Google 已編入頁數（改前 3 頁，12/25 已 5 頁，12/26 已 9 頁）",
+      "why": "seo_edits 12/24"
+    },
+    {
+      "what": "12/29 起要求建立索引（每天 2 頁）：supplier-changed-bank-account 中英 → how-buyers-verify-taiwan-factory 中英 → track.html、track-en.html → boss-line-group-transfer-check 中英",
+      "why": "V3 順序"
+    },
+    {
+      "what": "sitemap 還是『等待中，從未讀取』，2027-01-04 看收錄時一起看",
+      "why": "12/28 沒有重送"
+    },
+    {
+      "what": "2027-01-04 更新 data.js：加 OpenGraph Labs（舊金山，2025-12，前種子 325 萬美元，Pear VC 領投）",
+      "why": "V3 新創每週一更新"
+    },
+    {
+      "what": "cases.js 換匯款帳號可換進奈米醫材子公司案（142.5 萬美元，公司重大訊息 2025-09-08，錢已被提領）",
+      "why": "有公司正式公告，今天只加 1 個案例"
+    }
+  ],
+  "metrics": [
+    {
+      "d": "2026-12-16",
+      "read_at": "12:10",
+      "site": {
+        "svfindstw": 27,
+        "svfindstw-en": 6
+      },
+      "subs": {
+        "zh": 1,
+        "en": 1
+      },
+      "yt_total": {
+        "zh": 6,
+        "en": 90
+      },
+      "yt_daily": "讀不到（開台第一天，以累計代替）",
+      "top_video": {
+        "id": "mvs_D4lbkmg",
+        "views": 90
+      },
+      "gsc": {
+        "impr": 0,
+        "clicks": 0,
+        "sitemap": "無法擷取（今天剛送出）"
+      },
+      "line": "看不到",
+      "email_inquiry": 0,
+      "site_note": "全日數字，12/17 09:15 讀（12/16 12:10 當時為 24／6）"
+    },
+    {
+      "d": "2026-12-17",
+      "read_at": "13:38",
+      "site": {
+        "svfindstw": 2,
+        "svfindstw-en": 8
+      },
+      "site_note": "13:33 讀，當天還沒過完；全日數字 12/18 12:05 讀：中文 3、英文 9",
+      "subs": {
+        "zh": 1,
+        "en": 1
+      },
+      "yt_total": {
+        "zh": 25,
+        "en": 280
+      },
+      "yt_daily": "讀不到（以累計代替；比 09:15 中文 +3、英文 +183）",
+      "top_video": {
+        "id": "s82J7wRspJo",
+        "views": 159
+      },
+      "gsc": {
+        "impr": 0,
+        "clicks": 0,
+        "sitemap": "無法擷取（12/16 送出；12/19 仍如此就重送）"
+      },
+      "line": "看不到",
+      "email_inquiry": 0,
+      "site_final": {
+        "svfindstw": 3,
+        "svfindstw-en": 9
+      }
+    },
+    {
+      "d": "2026-12-18",
+      "read_at": "12:05",
+      "site": {
+        "svfindstw": "今天還沒有造訪紀錄（12:05 讀）",
+        "svfindstw-en": "同左"
+      },
+      "site_prev_day": {
+        "svfindstw": 3,
+        "svfindstw-en": 9
+      },
+      "yt": "停更（不讀）",
+      "gsc": {
+        "impr": 1,
+        "clicks": 0,
+        "pos": 10,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          }
+        },
+        "asof": "資料到 2026-12-16",
+        "sitemap": "無法擷取（12/16 送出；12/19 仍如此就重送）",
+        "index_request": [
+          "a/factory-video-licensing-income.html",
+          "a/en-factory-video-licensing-income.html"
+        ],
+        "index_status": "兩篇 12/16 文章都是「網址不在 Google 服務中」，12/18 已要求建立索引"
+      },
+      "line": "看不到",
+      "email_inquiry": "未查",
+      "site_final": {
+        "svfindstw": 2,
+        "svfindstw-en": 2
+      },
+      "site_final_note": "12/19 09:10 讀"
+    },
+    {
+      "d": "2026-12-19",
+      "read_at": "09:10",
+      "site": {
+        "svfindstw": "1（09:10 讀，當天未過完）",
+        "svfindstw-en": "0（09:10 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 2,
+        "svfindstw-en": 2
+      },
+      "yt": "停更（不讀）",
+      "gsc": {
+        "impr": 1,
+        "clicks": 0,
+        "pos": 10,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          }
+        },
+        "asof": "資料到 2026-12-17",
+        "sitemap": "無法擷取 → 12/19 已重送",
+        "index_request": "線束兩篇（12/17）第 3 天 0 曝光，要求建立索引時 Search Console 顯示「超過配額」（帳號當日額度已用完），明天再送"
+      },
+      "line": "看不到",
+      "email_inquiry": 0
+    },
+    {
+      "d": "2026-12-20",
+      "read_at": "07:05",
+      "site": {
+        "svfindstw": "今天還沒有造訪紀錄（07:05 讀）",
+        "svfindstw-en": "同左"
+      },
+      "site_prev_day": {
+        "svfindstw": 3,
+        "svfindstw-en": 0
+      },
+      "yt": "停更（不讀）",
+      "gsc": {
+        "impr": 1,
+        "clicks": 0,
+        "pos": 10,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          }
+        },
+        "asof": "資料到 2026-12-17（沒有更新）",
+        "sitemap": "無法擷取（12/19 重送，才 1 天）",
+        "index_request": [
+          "a/custom-wire-harness-cost-lead-time.html",
+          "a/en-custom-wire-harness-cost-lead-time.html"
+        ],
+        "index_status": "線束兩篇「網址不在 Google 服務中」，12/20 已要求建立索引（成功）"
+      },
+      "line": "未檢查（chat.line.biz 要重新登入）",
+      "email_inquiry": 0
+    },
+    {
+      "d": "2026-12-20",
+      "read_at": "12:08",
+      "run": "12:00",
+      "site": {
+        "svfindstw": "2（12:08 讀，當天未過完）",
+        "svfindstw-en": "2（12:08 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 3,
+        "svfindstw-en": 0
+      },
+      "yt": "停更（不讀）",
+      "gsc": {
+        "impr": 1,
+        "clicks": 0,
+        "pos": 10,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          }
+        },
+        "asof": "資料到 2026-12-18（28 天）",
+        "sitemap": "無法擷取（12/19 重送，才 1 天，未滿 3 天不重送）",
+        "index_request": "美國詢價中文篇（12/18，第 3 天）網址檢查顯示「已要求建立索引」，不重送"
+      },
+      "line": "未檢查（本趟沒開 LINE 後台）",
+      "email_inquiry": 0
+    },
+    {
+      "d": "2026-12-21",
+      "read_at": "01:35",
+      "run": "12/20 22:00 那趟（12/21 01:34 才啟動，算 12/21）",
+      "site": {
+        "svfindstw": "0（01:35 讀，當天剛開始）",
+        "svfindstw-en": "0（01:35 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 2,
+        "svfindstw-en": 2
+      },
+      "yt": "停更（不讀）",
+      "gsc": {
+        "impr": 1,
+        "clicks": 0,
+        "pos": 10,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          }
+        },
+        "asof": "資料到 2026-12-18（28 天，沒有更新）",
+        "sitemap": "無法擷取（12/19 送出，第 2 天，未滿 3 天不重送）",
+        "index_request": "管路中文篇（12/19，第 3 天）網址審查：不在 Google 服務中；要求建立索引被擋「超過配額」，英文篇沒送，下一趟再送"
+      },
+      "line": "未檢查（chat.line.biz 要重新登入）",
+      "email_inquiry": 0
+    },
+    {
+      "d": "2026-12-21",
+      "read_at": "12:06",
+      "run": "12:00",
+      "site": {
+        "svfindstw": "2（12:06 讀，當天未過完）",
+        "svfindstw-en": "0（12:06 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 2,
+        "svfindstw-en": 2
+      },
+      "yt": "停更（不讀）",
+      "gsc": {
+        "impr": 1,
+        "clicks": 0,
+        "pos": 10,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          }
+        },
+        "asof": "資料到 2026-12-19（28 天）",
+        "google_indexed_pages": 1,
+        "google_not_indexed": 1,
+        "sitemap": "無法擷取（12/19 送出，第 3 天，明天仍無法擷取就重送）",
+        "index_request": "管路中英兩篇網址檢查：不在 Google 服務中、顯示『已要求建立索引』"
+      },
+      "indexnow": {
+        "d": "2026-12-21",
+        "urls": 6
+      },
+      "line": "未檢查（chat.line.biz 轉到登入頁）",
+      "email_inquiry": 0
+    },
+    {
+      "d": "2026-12-22",
+      "read_at": "05:50",
+      "run": "12/21 22:00 那趟（12/22 05:49 才啟動，算 12/22）",
+      "site": {
+        "svfindstw": "0（05:50 讀，當天剛開始）",
+        "svfindstw-en": "0（05:50 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 2,
+        "svfindstw-en": 0
+      },
+      "yt": "停更（不讀）",
+      "gsc": {
+        "impr": 1,
+        "clicks": 0,
+        "pos": 10,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          }
+        },
+        "asof": "資料到 2026-12-19（28 天，沒有更新）",
+        "sitemap": "無法擷取（12/19 送出滿 3 天）→ 12/22 重送，顯示『已成功提交』"
+      },
+      "indexnow": {
+        "d": "2026-12-22",
+        "urls": 5
+      },
+      "line": "未檢查（chat.line.biz 轉到登入頁）",
+      "email_inquiry": 0
+    },
+    {
+      "d": "2026-12-22",
+      "read_at": "13:58",
+      "run": "12:00（05:55 UTC 啟動）",
+      "site": {
+        "svfindstw": "0（13:58 讀，當天未過完）",
+        "svfindstw-en": "0（13:58 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 2,
+        "svfindstw-en": 0
+      },
+      "yt": "停更（不讀）",
+      "gsc": {
+        "impr": 1,
+        "clicks": 0,
+        "pos": 10,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          }
+        },
+        "asof": "資料到 2026-12-20（28 天）",
+        "sitemap": "12/22 重送後仍顯示『無法擷取』（同日，再等）"
+      },
+      "line": "未檢查",
+      "email_inquiry": 0,
+      "indexnow": {
+        "d": "2026-12-22",
+        "urls": 5
+      }
+    },
+    {
+      "d": "2026-12-23",
+      "read_at": "12:10",
+      "run": "12:00",
+      "site": {
+        "svfindstw": "1（12:10 讀，當天未過完）",
+        "svfindstw-en": "0（12:10 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 0,
+        "svfindstw-en": 0
+      },
+      "yt": "停更（不讀）",
+      "gsc": {
+        "impr": 2,
+        "clicks": 0,
+        "pos": 5.5,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 1
+          }
+        },
+        "asof": "資料到 2026-12-21（28 天）",
+        "sitemap": "12/22 重送，仍顯示『無法擷取』（第 1 天）",
+        "index_request": "食品包材中英兩篇：不在 Google 服務中，已要求建立索引"
+      },
+      "line": "未檢查（LINE 後台需要創辦人重新登入）",
+      "email_inquiry": 0,
+      "indexnow": {
+        "d": "2026-12-23",
+        "urls": 6
+      }
+    },
+    {
+      "d": "2026-12-24",
+      "read_at": "10:30",
+      "run": "10:23",
+      "site": {
+        "svfindstw": "1（10:30 讀，當天未過完）",
+        "svfindstw-en": "0（10:30 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 3,
+        "svfindstw-en": 2
+      },
+      "yt": "停更（不讀）",
+      "gsc": {
+        "impr": 2,
+        "clicks": 0,
+        "pos": 5.5,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 1
+          }
+        },
+        "asof": "資料到 2026-12-22（28 天）",
+        "indexed_pages": 3,
+        "sitemap": "12/22 重送，仍『無法擷取』（第 2 天）",
+        "inspect": {
+          "en-custom-wire-harness-cost-lead-time": "已編入索引",
+          "us-rfq-quote-response-time": "不在 Google 服務中（Google 無法辨識的網址，未偵測到 sitemap 或參照網頁）；要求建立索引被每日配額擋"
+        }
+      },
+      "line": "未檢查（要創辦人重新登入）",
+      "email_inquiry": "未查"
+    },
+    {
+      "d": "2026-12-25",
+      "read_at": "10:35",
+      "run": "10:23",
+      "site": {
+        "svfindstw": "0（10:35 讀，當天未過完）",
+        "svfindstw-en": "0（10:35 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 3,
+        "svfindstw-en": 0
+      },
+      "site_7d": {
+        "d": "12/18–12/24",
+        "zh": 15,
+        "en": 6,
+        "total": 21,
+        "prev_7d_total": "45（12/11–12/17 有記錄的天數）",
+        "trend": "↓"
+      },
+      "yt": "本站排程不碰（12/26 起由 YT 新風格排程做，RULES 第四十三節）",
+      "gsc": {
+        "impr": 2,
+        "clicks": 0,
+        "pos": 5.5,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 10
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 1
+          }
+        },
+        "asof": "資料到 2026-12-22（28 天；來源：SEO 官方資料試算表，第四十五節）",
+        "indexed_pages": 5,
+        "indexed_list": [
+          "/",
+          "/a/custom-wire-harness-cost-lead-time.html",
+          "/a/en-custom-wire-harness-cost-lead-time.html",
+          "/a/moq-shelf-life-quote-ai-planning.html",
+          "/a/en-moq-shelf-life-quote-ai-planning.html"
+        ],
+        "sitemap": "12/25 重送（12/22 那次滿 3 天仍『無法擷取』）",
+        "index_request": "已要求建立索引：taiwan-drone-parts-us-orders（中）、us-rfq-quote-response-time（中）；今天本站 2 頁額度用完"
+      },
+      "line": "未檢查（LINE 後台轉登入頁，要創辦人重新登入）",
+      "email_inquiry": 0
+    },
+    {
+      "d": "2026-12-26",
+      "read_at": "13:00",
+      "run": "10:23（12:59 才啟動）",
+      "site": {
+        "svfindstw": "0（13:00 讀，當天未過完）",
+        "svfindstw-en": "0（13:00 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 9,
+        "svfindstw-en": 8
+      },
+      "site_7d": {
+        "d": "12/19–12/25",
+        "zh": 22,
+        "en": 12,
+        "total": 34,
+        "prev_7d_total": "49（12/12–12/18 有記錄的天數）",
+        "trend": "↓"
+      },
+      "yt": "停更",
+      "gsc": {
+        "impr": 2,
+        "clicks": 0,
+        "pos": 5.5,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 10
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 1
+          }
+        },
+        "asof": "資料到 2026-12-23（28 天；SEO 官方資料試算表）",
+        "indexed_pages": 5,
+        "sitemap": "等待中，上次讀取：從未（12/25 重送）",
+        "index_request": "已要求建立索引：ai-operator-existing-equipment-permissions（中、英）；Aleph 中文早已送過（顯示『已要求建立索引』），Aleph 英文狀態待確認"
+      },
+      "line": "未檢查（要創辦人重新登入）",
+      "email_inquiry": 0
+    },
+    {
+      "d": "2026-12-27",
+      "read_at": "11:00",
+      "run": "10:23（10:54 啟動）",
+      "site": {
+        "svfindstw": "0（11:00 讀，當天未過完）",
+        "svfindstw-en": "0（11:00 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 5,
+        "svfindstw-en": 3
+      },
+      "site_7d": {
+        "d": "12/20–12/26",
+        "zh": 24,
+        "en": 15,
+        "total": 39,
+        "prev_7d_total": "52（12/13–12/19 有記錄的天數）",
+        "trend": "↓"
+      },
+      "yt": "停更",
+      "gsc": {
+        "impr": 2,
+        "clicks": 0,
+        "pos": 5.5,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 10
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 1
+          }
+        },
+        "asof": "資料到 2026-12-24（28 天 11/27–12/24；SEO 官方資料試算表）",
+        "indexed_pages": 9,
+        "indexed_list": [
+          "/",
+          "/a/custom-wire-harness-cost-lead-time.html",
+          "/a/en-custom-wire-harness-cost-lead-time.html",
+          "/a/moq-shelf-life-quote-ai-planning.html",
+          "/a/en-moq-shelf-life-quote-ai-planning.html",
+          "/a/us-rfq-quote-response-time.html",
+          "/a/en-us-rfq-quote-response-time.html",
+          "/a/ai-operator-existing-equipment-permissions.html",
+          "/a/en-ai-operator-existing-equipment-permissions.html"
+        ],
+        "sitemap": "等待中，上次讀取：從未（12/25 重送）",
+        "index_request": "網址審查：a/、Aleph 英文、無人機英文、en.html 都還沒要求過（12/26 記錄有誤）；en.html 按『要求建立索引』跳『超過配額』（帳號共用配額已被前面排程用完），今天 0 頁送出"
+      },
+      "line": "未檢查（LINE 後台轉登入頁，要創辦人重新登入）",
+      "email_inquiry": 0,
+      "agents_inbound": "未檢查（站上無智能體入口紀錄）"
+    },
+    {
+      "d": "2026-12-28",
+      "read_at": "10:49",
+      "run": "10:40",
+      "site": {
+        "svfindstw": "1（10:49 讀，當天未過完）",
+        "svfindstw-en": "1（10:49 讀）"
+      },
+      "site_prev_day": {
+        "svfindstw": 3,
+        "svfindstw-en": 2
+      },
+      "site_7d": {
+        "d": "12/21–12/27（沒有記錄的日子不補 0）",
+        "zh": 25,
+        "en": 15,
+        "total": 40,
+        "prev_7d_total": null,
+        "trend": null
+      },
+      "gsc": {
+        "impr": 3,
+        "clicks": 0,
+        "pos": 5.0,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 10
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 1
+          },
+          "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 4
+          }
+        },
+        "asof": "資料到 2026-12-25（28 天 11/28–12/25；SEO 官方資料試算表）",
+        "indexed_pages": 9,
+        "sitemap": "等待中，上次讀取：從未",
+        "index_request": "12/28 已要求建立索引：/ 和 /en.html（本站今天 2 頁用完）"
+      },
+      "line": "未檢查（LINE 後台轉到登入頁，要創辦人重新登入）",
+      "email_inquiry": 0,
+      "email_note": "b2blinktw 信箱 3 天內只有 1 封 Google 安全性快訊"
+    },
+    {
+      "d": "2026-12-29",
+      "read_at": "10:47",
+      "run": "10:40",
+      "site": {
+        "svfindstw": "1（10:46 讀，當天未過完）",
+        "svfindstw-en": null
+      },
+      "site_prev_day": {
+        "svfindstw": 4,
+        "svfindstw-en": 4
+      },
+      "gsc": {
+        "impr": 4,
+        "clicks": 0,
+        "pos": 5.8,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0
+          },
+          "https://sv-finds-tw.github.io/en.html": {
+            "impr": 1,
+            "clicks": 0
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0
+          },
+          "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html": {
+            "impr": 1,
+            "clicks": 0
+          }
+        },
+        "asof": "Search Console 28 天，圖表到 2026-12-27",
+        "indexed_pages": 9,
+        "indexed_asof": "2026-12-25",
+        "sitemap": "未檢查",
+        "index_request": "0 頁：中文換帳號文章按『要求建立索引』跳『超過配額』（帳號共用）；英文版沒再試"
+      },
+      "yt_views": {
+        "at": "10:47",
+        "Vhf_bLqJKcU": 30,
+        "Xxp1HydP9vo": 108,
+        "rJX7IAjOfrA": 98,
+        "FVY8Uple-0I": 63,
+        "H457uL9THxU": 157,
+        "TQAloxMM1NU": 167
+      },
+      "line": "未檢查（這一趟沒有打開 LINE 後台）",
+      "email_inquiry": 0,
+      "email_note": "b2blinktw 收件匣搜尋 3 天內：0 封"
+    }
+  ],
+  "gate": {
+    "passed": false,
+    "site_days_over_1000": 0,
+    "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
+    "best_site_day": 27,
+    "note": "2026-12-18 起只看網站",
+    "last_check": "2026-12-27"
+  },
+  "run": [
+    {
+      "d": "2026-12-16",
+      "t": "12:00",
+      "ok": false,
+      "why": "中文 1 支已公開＋音樂；中文 B、英文 A/B 被 YouTube『已達每日上傳數量上限』擋住"
+    },
+    {
+      "d": "2026-12-16",
+      "t": "22:00（延到 12/17 09:09 才啟動）",
+      "ok": false,
+      "why": "文章中英已上線；中文 B、英文 A/B 重試仍被 YouTube 每日上傳上限擋住"
+    },
+    {
+      "d": "2026-12-17",
+      "t": "12:00",
+      "ok": false,
+      "why": "只缺中文線束 B 版：中文頻道當天已發 2 支新片，第 3 支被「已達每日上傳數量上限」擋住。其餘都完成：中英文章、中文 2 支、英文 4 支，6 支都已加音樂並重開編輯器確認"
+    },
+    {
+      "d": "2026-12-18",
+      "t": "12:00",
+      "ok": true,
+      "why": "中英新文章上線（美國詢價要多快回）；YT 停更不算"
+    },
+    {
+      "d": "2026-12-19",
+      "t": "12:00（09:07 啟動）",
+      "ok": true,
+      "why": "中英新文章上線（Autofac 管路）；YT 停更不算。未辯論：自動模式擋下 Gemini、Grok"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "22:00 那趟（12/20 07:02 才啟動）",
+      "ok": true,
+      "why": "中英新文章上線（怎麼讓買方的 AI 找得到你的工廠）；YT 停更不算。未完整辯論：只有 ChatGPT"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "12:00",
+      "ok": true,
+      "why": "中英新文章上線（AI 生產平台怎麼挑代工廠／assemblean）；今天 07:02 那趟也已有一組中英文章；YT 停更不算。未完整辯論：只問 ChatGPT 1 輪"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "12/20 22:00 那趟（12/21 01:34 才啟動）",
+      "ok": true,
+      "why": "中英新文章上線（食品包材代工廠報價要寫哪些數字／OAASIS）；YT 停更不算。未完整辯論：只有 Gemini 2 輪"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "12:00",
+      "ok": true,
+      "why": "中英新文章上線（工廠可以賣機器人訓練資料嗎／Aktoria）；YT 停更不算。辯論 Gemini＋Grok 2 輪，ChatGPT 有別項目草稿沒用"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "12/21 22:00 那趟（12/22 05:49 才啟動）",
+      "ok": true,
+      "why": "中英新文章上線（台灣無人機零件廠怎麼接美國訂單／Bloom＋Green UAS）；YT 停更不算。未辯論：Gemini 送不出"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "12:00（13:55 啟動）",
+      "ok": true,
+      "why": "中英新文章上線（化工廠導入 AI 能少停機多少／Aleph）；YT 停更不算。辯論只有 ChatGPT 1 輪"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "12:00",
+      "ok": true,
+      "why": "中英新文章上線（工廠舊設備能讓 AI 直接操作嗎／Minoic）；YT 停更不算。辯論只有 ChatGPT 1 輪"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "10:23",
+      "ok": true,
+      "why": "新創已查（72 小時內沒有符合的新創）；SEO B 類：首頁加全部文章連結（本週第 2 頁）；YT 停更不算"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "10:23",
+      "ok": true,
+      "why": "新創已查（72 小時內沒有符合的新創）；SEO B：本週已改滿 2 頁，今天只做收錄（2 頁要求建立索引＋sitemap 重送）；YT 不在本排程"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "10:23（12:59 才啟動）",
+      "ok": true,
+      "why": "新創已查（72 小時內沒有新的符合條件）；SEO B：本週已改滿 2 頁（12/23、12/24），今天不改；YT 停更不算"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "10:23（10:54 啟動）",
+      "ok": true,
+      "why": "新創已查（72 小時內沒有符合條件的）；SEO B 本週（12/21–12/27）已改滿 2 頁，今天不改；YT 停更不算"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "10:40",
+      "ok": true,
+      "why": "新創、公開站、內部雷達、LINE 按鈕都做了；影片由 14:40 那趟做"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "14:40",
+      "ok": true,
+      "why": "3 個頻道今天、明天各 1 支都排好；cases.js 加台中假老闆案例"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "16:40",
+      "ok": true,
+      "why": "補漏：3 個頻道今天、明天都已排定；換掉 4 支開頭沒聲音的歌"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "14:40",
+      "ok": true,
+      "why": "今天 3 支昨天已排好；12/30 的 3 支做好、排定、加音樂"
+    }
+  ],
+  "log": [
+    {
+      "d": "2026-12-16",
+      "done": "開站（首頁、英文頁、追蹤頁 13 家新創）、Search Console 驗證＋sitemap、中文頻道與第 1 支 Shorts＋音樂",
+      "stuck": "頭像等創辦人確認",
+      "next": "第一篇 SEO 文章、zh B 版、英文頻道",
+      "fix": "音樂選『不需註明出處』的歌，避免每支都要加出處"
+    },
+    {
+      "d": "2026-12-16",
+      "t": "12:00",
+      "done": "中英第一篇 SEO 文章、文章目錄、首頁頁尾連結；新增 JISHIN（14 家）；Vision Lab 團隊 8→25 人並補上合作工廠收入；中文 Shorts A 公開並加音樂；中英頻道橫幅重新上傳（之前沒有存進去）；影片範本台灣圖改成工廠圖（Vision Lab 工廠主要在中國、印度，避免誤會）",
+      "stuck": "英文頻道『已達每日上傳數量上限』；12 點多個排程同時切換同一個 YouTube 帳號，頻道一直被切走；內建瀏覽器視窗數量滿了",
+      "next": "有上傳額度後補中文 B、英文 A/B（都要加音樂）",
+      "fix": "登記 LINE 連結修好（原本訊息前面會多出 text= 字樣；改前造訪 24、登記數看不到）；旁觀建議採用：文章第一段加『錄之前確認畫面沒有客戶名、圖面和機台設定』。不收：Aktoria（約 50 人）、RMFG（累計逾 1,000 萬美元）超過條件"
+    },
+    {
+      "d": "2026-12-16",
+      "t": "22:00（12/17 09:09 補跑）",
+      "done": "重新產生並自檢中文 B、英文 A/B 三支影片；兩個頻道各試傳 1 次；讀回造訪、觀看、Search Console、詢問信",
+      "stuck": "兩個頻道仍在每日上傳上限內；22:00 排程晚了約 11 小時啟動",
+      "next": "12/17 約 12:45 後先補 3 支（各加音樂），再做當天新題",
+      "fix": "做新題改範本前先把這三支傳完，避免舊版被蓋掉"
+    },
+    {
+      "d": "2026-12-17",
+      "t": "12:00",
+      "done": "中英文章（線束打樣價格與交期）；新增 Loombotic、Rapidflare、Flexxbotics（17 家）；補上 12/16 欠的中文 B、英文 A、英文 B，以及今天線束題的中文 A、英文 A/B",
+      "stuck": "中文頻道每日上傳上限（今天傳 2 支就滿）；切換頻道要用真的滑鼠點，頁面程式點常常沒切成",
+      "next": "22:00 補中文線束 B；12/18 比線束 A 和 B；12/19 看文章與 sitemap 是否被收錄，沒有就要求建立索引、重送",
+      "fix": "旁觀建議採用：英文第一段加「把規格寄來，我們幫忙找台灣工廠」；影片開頭試「對手不做什麼」（改前中文每支約 11 次、英文 97 次）。不收：Aktoria（約 50 人）、assemblean（35 人且 A 輪 1,750 萬歐元，德國，對標為主）。加音樂可以不用篩選：歌曲列的授權標示寫「YouTube 音樂庫授權」就不需註明出處。早期訊號：英文線束 A（問價錢＋價格長條）約 75 分鐘 159 次，超過昨天那支 24 小時的 97 次；下一題優先做「多少錢、多久」這種問句"
+    },
+    {
+      "d": "2026-12-18",
+      "t": "12:00",
+      "done": "YT 停更後第一趟：清掉 queue 的影片項目；量造訪與 Search Console；12/16 兩篇要求建立索引；新增 Uptool、Nexus Additive（19 家）；ChatGPT＋Gemini 辯論 3 輪後寫中英文章；首頁頁尾加最新文章連結（改前 12/17 造訪中文 3、英文 9）",
+      "stuck": "Grok 免費額度用完（Free tier limit reached），辯論只有兩家；sitemap 仍「無法擷取」",
+      "next": "12/19 看 sitemap，仍無法擷取就重送；12/19 比首頁頁尾改動前後造訪；12/20 線束兩篇滿 3 天，0 曝光就要求建立索引",
+      "fix": "旁觀建議採用：中文第一步加「指定一個人每天 14:00 看美國信、17:00 前回完」；英文第一段講清楚隔天早上拿到的是價格或缺件清單。不收：Persim Labs、Reflection Robotics（種子輪 1,200 萬美元，超過累計 1,000 萬）"
+    },
+    {
+      "d": "2026-12-19",
+      "t": "12:00",
+      "done": "量造訪（12/18 中文 2、英文 2）與 Search Console（資料到 12/17，曝光 1）；sitemap 重送；新增 Autofac（20 家）；中英文章《美國新創自己蓋管路工廠，台灣彎管廠還能接什麼單？》；首頁主按鈕改「免費 LINE 登記，有新創找就通知」（改前 12/18 中文造訪 2、LINE 登記 0）",
+      "stuck": "要求建立索引顯示超過配額；Gemini、Grok 被自動模式擋下，未辯論",
+      "next": "12/20 比首頁按鈕改動前後造訪；12/20 補送線束兩篇索引；12/22 本篇滿 3 天看曝光；12/23 12/16 兩篇滿 7 天，若仍 0 曝光換主題方向",
+      "fix": "旁觀建議採用：英文第一段結尾改成寫明要寄材質、外徑、數量、測試壓力。不採用：車縫廠看不懂彎管文（文章本來就分類別，首頁已有工廠類別選擇）。12/18 首頁頁尾加最新文章連結後，造訪中文 3→2、英文 9→2，沒有幫助。不收：Vertical（種子輪 1,500 萬美元超過累計 1,000 萬）、Minoic（礦場與採石，和台灣中小工廠距離遠）"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "07:02",
+      "done": "量造訪（12/19 中文 3、英文 0）與 Search Console（資料仍到 12/17）；線束兩篇要求建立索引成功；新增 OAASIS（21 家）；中英文章《買方用 AI 找供應商，怎麼讓 AI 找得到你的工廠？》；英文首頁主按鈕改「Get a Taiwan factory shortlist」（改前 12/19 英文造訪 0）",
+      "stuck": "LINE 官方帳號後台要重新登入，聊天室未檢查；只有 ChatGPT 辯論；ChatGPT 輸入框殘留別的排程草稿，第一次送出混了兩題，已開新對話重問",
+      "next": "12/21 比英文按鈕改動前後造訪與 Email；12/21 比中文按鈕（12/19 改）前後：12/18 中文 2→12/19 3；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/22 管路兩篇滿 3 天看曝光",
+      "fix": "旁觀建議採用：中文第一段減少數字（拿掉 48%）；英文第一段寫明要工廠一頁規格（材質、公差、MOQ、交期）；英文文末按鈕改「Request a factory shortlist」。不採用：中文標題改成車縫用語（文章對象含 CNC、扣件、電子，標題保留搜尋問句）。不收：KRISTIN COMPANY（B 輪，鞋業 AI，12/18）、Aktoria Robotics（12/15 宣布超過 72 小時，報導沒提工廠）、Grip（廢棄物分揀，和工廠距離遠）、Copley（B2B 行銷）、Kara（晶片散熱材料）"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "12:00",
+      "done": "量造訪（12/20 到中午中文 2、英文 2）與 Search Console（資料到 12/18，28 天曝光 1）；新增 assemblean（22 家，A 輪 1,750 萬歐元，12/15 宣布，超過 72 小時但前幾趟沒收）；中英文章《AI 生產平台怎麼挑代工廠？》；首頁與英文首頁頁尾「最新」連結改到今天文章（改前：中文頁尾連 12/18 詢價文；12/19 中文造訪 3、英文 0）；Gmail 無 SV Finds Taiwan 新信",
+      "stuck": "72 小時內沒找到新的符合條件新創（Sablefell 資安、Valency 出版等不相關）；Gemini、Grok 沒開；LINE 後台沒檢查",
+      "next": "12/21 比頁尾改動前後造訪；12/21 比英文按鈕（12/20 07:02 改）；12/22 管路兩篇滿 3 天看曝光；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向",
+      "fix": "旁觀建議採用：報價分項後再附 100／500／1,000 件三段價（中英都加）。不採用：英文標題加 Taiwan contract manufacturing（文章主角是德國平台，硬加會文不對題）；首屏放 MOQ／ISO（這是新創文章，不是工廠頁）。"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "01:34",
+      "done": "量造訪（12/20 全天中文 2、英文 2）與 Search Console（仍到 12/18）；72 小時內沒有新的符合條件新創；寫中英文章《品牌用 AI 排採購，食品包材代工廠報價要寫哪些數字？》（OAASIS）；首頁與英文首頁頁尾「最新」連到今天文章（改前：12/20 中文 2、英文 2）；Gmail 無 SV Finds Taiwan 新信",
+      "stuck": "要求建立索引超過配額；LINE 後台要重新登入（創辦人）；Grok 送出被自動模式擋；ChatGPT 輸入框有別項目的草稿",
+      "next": "12/22 送管路兩篇與今天中文篇的索引；12/22 管路兩篇看曝光；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/22 sitemap 滿 3 天仍無法擷取就重送",
+      "fix": "旁觀建議採用：英文首段把 20–30% 標成公司自己的數字；分級報價加幣別與交貨條件（美元、FOB 基隆）。不採用：中文標題改成「客人下 300 件怎麼分級」（失去搜尋問句關鍵字）、首段不提 OAASIS。",
+      "note": "不收：Minoic Intelligence（12/17，採石場與礦場 AI，和台灣中小工廠遠）、Vertical（種子輪 1,500 萬美元超過門檻）、Catharos（種子輪 6,800 萬美元）、Lore Space（太空）"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "12:00",
+      "done": "量造訪（12/21 到中午中文 2、英文 0；12/20 中 2 英 2）與 Search Console（資料到 12/19，28 天曝光 1，Google 已編入 1 頁）；新增 Aktoria Robotics（23 家；種子輪 600 萬美元但約 50 人，列『中』）；中英文章《工廠可以賣機器人訓練資料嗎？》；文章產生器加入署名行與 Person 作者（第二十六節），之後重跑不會蓋掉署名；首頁與英文首頁頁尾『最新』改連今天文章（改前：12/21 到中午中 2、英 0）；IndexNow 送 6 個網址；追蹤文件加 Aktoria 一列；Gmail 無 SV Finds Taiwan 新信",
+      "stuck": "LINE 後台要重新登入（創辦人）；ChatGPT 有別項目未送出的草稿，沒用；英文文章手機第 1 站多 6px（舊文最多 236px，可接受）",
+      "next": "12/22 sitemap 仍無法擷取就重送；12/22 比頁尾改動前後造訪；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/23 食品包材兩篇滿 3 天看曝光",
+      "fix": "旁觀建議採用：第一段 15–30% 標明是資料商 DexSet 的估算；第 2 步加車縫廠要遮版型、未上市款與布標。不採用：中文標題改成『車縫廠也能賣…』（縮小搜尋範圍）；英文補單價（沒有公開收購價，不估）。"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "05:49",
+      "done": "量造訪（12/21 全天中文 2、英文 0）與 Search Console（仍到 12/19，曝光 1）；sitemap 滿 3 天無法擷取→重送成功；72 小時內沒有新的符合條件新創；中英文章《台灣無人機零件廠怎麼接美國訂單？》（Bloom＋工研院 Green UAS）；data.js Bloom 加一筆紀錄、最新動態加今天文章；首頁與英文首頁頁尾『最新』改連今天文章（改前：12/21 中 2、英 0）；IndexNow 送 5 個網址；Gmail 無 SV Finds Taiwan 新信",
+      "stuck": "Gemini 送出沒有反應（未辯論）；LINE 後台要重新登入（創辦人）；英文文章手機第 1 站多 51px（卡片內捲動，可接受）",
+      "next": "12/23 比頁尾改動前後造訪；12/23 12/16 兩篇滿 7 天看曝光；12/23 食品包材兩篇滿 3 天看曝光；12/25 無人機兩篇滿 3 天",
+      "fix": "旁觀建議採用：第 1 步改成可直接套用的料源清單欄位（料號、供應商、製造國、含不含中國料、證明文件、替代來源），中英都改。不採用：開頭改車縫例子（文章對象是零件廠，硬改會文不對題）；補原始來源連結（已每段附來源）。",
+      "note": "不收：Vertical（種子輪 1,500 萬美元超過門檻）、Solid（一般企業 AI）、PulpoSemi（晶片設計、1,050 萬美元）、Zabidou（8 月舊聞）"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "12:00",
+      "done": "量造訪（12/21 中 2 英 0；12/22 到 13:58 中 0 英 0）與 Search Console（到 12/20，曝光 1）；新增 Aleph（24 家）；中英文章《化工廠導入 AI 能少停機多少？》；首頁與英文首頁頁尾『最新』改連今天文章（改前 12/21 中 2、英 0）；IndexNow 送 5 個網址；Gmail 無 SV Finds Taiwan 新信；上線 9 檔 SHA-256 全部相符",
+      "stuck": "LINE 後台本趟未檢查（上趟轉登入頁，要創辦人重新登入）",
+      "next": "12/23 比頁尾改動前後造訪；12/23 12/16 兩篇滿 7 天看曝光；12/23 食品包材兩篇滿 3 天；12/25 無人機、Aleph 兩篇滿 3 天",
+      "fix": "旁觀建議採用：英文結尾加可直接引用的一句『試點前向工廠要這三個基準』並列 NDA。不採用：改用車縫廠例子與每件工時（本文對象是製程廠）。",
+      "note": "不收：Persim Labs（種子輪 1,200 萬美元超過門檻、12/16 已過 72 小時）、Vound AI（12/9 舊聞）、Farmevo（農業遙測、2025 舊聞）"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "12:00",
+      "done": "量造訪（12/22 全天中 0 英 0；12/23 到 12:10 中 1 英 0）與 Search Console（到 12/21，28 天曝光 2：首頁 1、線束中文 1 排名 1）；食品包材中英兩篇要求建立索引；新增 Minoic Intelligence（25 家）；中英文章《工廠舊設備能讓 AI 直接操作嗎？》；文章產生器補 og:image、twitter:card、Article image 與 citation（第三十一、三十二節）；改一件事：線束中文篇標題與描述（🟡），改前 28 天曝光 1、點擊 0；首頁與英文首頁頁尾『最新』改連今天文章；Gmail 無 SV Finds Taiwan 新信；IndexNow 送 6 個網址；上線 11 檔 SHA-256 全部相符；追蹤文件加 Minoic 一列",
+      "stuck": "LINE 後台未檢查（要創辦人重新登入）",
+      "next": "12/24 比線束改標題前後；12/25 無人機、Aleph 兩篇滿 3 天；12/25 sitemap 滿 3 天；12/26 Minoic 兩篇滿 3 天",
+      "fix": "旁觀建議採用：車縫廠二代『叫停與退回手動的步驟貼在機台旁』、矽谷創辦人『升級成動手前先在建議級記錄被否決幾次』，中英第 3、4 步已改。不採用：補每台設備付費客戶與回收期（報導沒有，不估）。12/16 影片授權兩篇滿 7 天 0 曝光→🔴，『工廠影片授權收入』方向暫停往下寫。",
+      "note": "不收：Persim Labs（種子 1,200 萬美元超過門檻）、Vertical（1,500 萬）、Nexus Additive（已收）；Minoic 12/17 出關、FinSMEs 12/21 報導在 72 小時內"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "10:23",
+      "done": "量造訪（12/23 全天中 3 英 2；12/24 到 10:30 中 1 英 0）與 Search Console（到 12/22，28 天曝光 2，已編入 3 頁）；網址審查：英文線束篇已編入、中文詢價篇未編入（要求建立索引被配額擋）；72 小時內沒有新的符合條件新創；SEO B：首頁與英文首頁『新創總表』彈窗加全部文章連結（facts.js）；sitemap 首頁 lastmod 12/24；IndexNow 2 個網址",
+      "stuck": "Google 要求建立索引今日配額已滿；LINE 後台未檢查（要創辦人重新登入）",
+      "next": "12/25 無人機、Aleph 滿 3 天；12/25 sitemap 滿 3 天再重送；12/25 中文詢價篇要求建立索引；12/26 Minoic；12/31 比收錄頁數",
+      "fix": "旁觀建議：連結藏在彈窗、多數訪客看不到→本次目的是讓 Google 爬得到，不移到首屏（版面大改要創辦人確認）；每篇補一行數字摘要、分『給工廠主／給客戶』兩組→記下，鎖 14 天後再考慮。",
+      "note": "不收：Artly（累計 2,300 萬美元、咖啡機器人、12/17）、Flexxbotics（12/16，已收）、Physicl（模擬資料，非工廠）、Isomorph（印度企業 AI）"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "10:23",
+      "done": "量造訪（12/24 全天中 3 英 0；12/25 到 10:35 中 0 英 0；7 天 21 人 ↓）與 Search Console（讀官方資料試算表，到 12/22，28 天曝光 2，已編入 5 頁＝首頁、線束中英、包材中英）；要求建立索引：無人機中文、詢價中文；sitemap 重送；Gmail 3 天內無 SV Finds Taiwan 來信；72 小時內沒有新的符合條件新創；網站檔案今天沒改（不需上線、不送 IndexNow）",
+      "stuck": "LINE 後台要創辦人重新登入",
+      "next": "12/26 Aleph 中英要求建立索引、Minoic 滿 3 天；12/28 sitemap；12/28 週一新的一週可再改 1–2 頁；12/31 比收錄頁數",
+      "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比），造訪太少隔天比不出差別",
+      "note": "不收：Kintai（€2.5 億）、Persim Labs（1,200 萬美元超過門檻）、Vertical（1,500 萬）、Vound AI（1,500 萬、12/9）、Manudata.ai（印度，查不到募資新聞與日期）"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "10:23",
+      "done": "量造訪（12/25 全天中 9 英 8；12/26 到 13:00 中 0 英 0；7 天 34 人 ↓）與 Search Console（試算表，到 12/23，28 天曝光 2、點擊 0，已編入 5 頁，sitemap 等待中）；Minoic 中英兩篇要求建立索引（本站今天 2 頁額度用完）；Gmail 3 天內無 SV Finds Taiwan 來信；72 小時內沒有新的符合條件新創；SEO B 本週已改 2 頁，今天不改；網站檔案沒改（不需上線、不送 IndexNow）",
+      "stuck": "LINE 後台要創辦人重新登入",
+      "next": "12/27 確認 Aleph 英文、送無人機／詢價英文；12/28 sitemap、新的一週可改 1–2 頁；12/31 比收錄頁數",
+      "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比）",
+      "note": "不收：Aktoria Robotics（種子 600 萬美元，12/15–16 發布，超過 72 小時，且已在追蹤）、Westmag（A 輪 8,000 萬美元）、Tera AI（定位軟體，非三類主題）、Dynolt（自有工廠的充電樁廠）、Syntro（硬體採購 AI，查不到募資金額與日期）"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "10:23（10:54 啟動）",
+      "done": "量造訪（12/26 全天中 5 英 3；12/27 到 11:00 中 0 英 0；7 天 39 人 ↓）與 Search Console（試算表，到 12/24，28 天曝光 2、點擊 0，已編入 9 頁＝多了詢價中英、Minoic 中英）；Gmail 3 天內無 SV Finds Taiwan 來信；72 小時內沒有新的符合條件新創；SEO B 本週已改 2 頁，今天不改；網站檔案沒改（不需上線、不送 IndexNow）",
+      "stuck": "Google 要求建立索引超過配額（帳號共用）；LINE 後台要創辦人重新登入",
+      "next": "12/28 a/ 與 en.html 要求建立索引、sitemap 滿 3 天、新的一週可改 1–2 頁；12/31 比收錄頁數",
+      "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比）；更正 12/26 紀錄：Aleph 英文、無人機英文其實還沒送過（之前把頁面上隱藏的『已要求』字樣看成狀態）",
+      "note": "不收：Maxinsights（種子 3,000 萬美元，超過 1,000 萬門檻）、LatentWorlds（種子 3,100 萬，12/9）、Rapidflare（12/15，超過 72 小時）、Foundry Robotics（12/24 債務融資 4,000 萬，自建工廠）、Cenotian（機器人專案融資，日期與金額未查到）"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "10:40",
+      "done": "新創：72 小時內沒有新的近身募資；補收 Saudara AI、Tenkara（公開站 27 家，內部雷達另加 Andustry）；網站：cases.js 換匯款帳號加新加坡石化公司 1,280 萬美元（2026-10，全數追回），換掉台灣鮮魚商 66 萬；9 檔上線 SHA-256 相符；IndexNow 送 5 個網址",
+      "stuck": "LINE 後台未檢查（要創辦人重新登入）",
+      "next": "12/29 比首頁破綻全點完後的 LINE 按鈕有沒有帶來訊息；收錄送兩篇換帳號文章；12/29 影片可用這個授權書案例或照計畫做假冒老闆",
+      "fix": "改一件拉 LINE 的事：中文首頁把一封信的破綻全部點完後，右下按鈕從『看案例和查法』變成『收過這種信？LINE 問』，訊息先填好類型。改前：LINE 登記 0 家（12/28 後台未檢查，沿用上次數字），按鈕點擊沒有量",
+      "note": "SEO B：整站 12/28 清晨才改版，今天不再改標題或舊文章；不收 H2Corporation（A 輪 23 億日圓、建設估價）、Mujin、Orboh（廢棄物分選，只記在內部雷達）"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "14:40",
+      "done": "中英各 2 支 Shorts 排定（12/28、12/29 20:00）；cases.js 假老闆叫匯款加台中 44 萬美元（2026-03，沒匯出），5 個案例；首頁、追蹤頁文字版重做上線",
+      "stuck": "音樂庫的歌會蓋掉影片原本配樂，明天幾支開頭可能有 0.5–1 秒沒聲音，16:40 再看",
+      "next": "16:40 看音樂波形；12/30 影片做假買家騙貨",
+      "fix": "影片學到：標題寫公司名加金額或用 Which 開頭的觀看較多；選歌要選第 0 秒就有聲音的"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "16:40",
+      "done": "核對 Studio：3 個頻道 12/28、12/29 各 1 支都是已排定；4 支換歌並重開看過波形；友達那支說明錯字改好",
+      "stuck": "LINE 後台未檢查（要創辦人重新登入）",
+      "next": "12/29 10:40 收錄送兩篇換帳號文章；14:40 做 12/30 的片（中文：假買家騙貨）",
+      "fix": "影片學到：Retro、Sunny Travel、Local Elevator、Jazz In Paris 開頭會空 0.45 到 2.5 秒，不要直接用；Statement、Eyes of Glory、Above and Beyond、Sugar Zone 開頭就有聲音。編輯器會新舊波形輪流給，要重開到看見新歌才算數",
+      "note": "互動：英文頻道線材報價那支（H457uL9THxU）有 @WiringHarnessFactory-b2b 留言，建議先買 1 條試裝再下批量，留言由『有人找你』那趟回。觀看 16:55：中文最新一支 63、英文最新一支 172、買來的長出來的最新一支 169"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "10:40",
+      "done": "新創：內部雷達加 OpenGraph Labs（前種子 325 萬美元）；網站：cases.js 假買家加彰化地院判決案（23 家供應商、1,768 萬台幣），現在 5 個；7 檔上線 SHA-256 相符；IndexNow 送 / 和 /track.html",
+      "stuck": "Google 要求建立索引超過配額（帳號共用），兩篇換帳號文章都還沒送；LINE 後台未檢查",
+      "next": "14:40 做 12/30 的片：中文假買家騙貨用同一個案例（1,768 萬、23 家，標題放損失金額；最慘一家 264 萬；報導沒寫有沒有追回，不可說追不回）；明天先送換帳號中英兩篇收錄",
+      "fix": "改一件拉 LINE 的事：追蹤頁的『用 LINE 問』改成照題目問（這封信是真的嗎？／這個買家是真的嗎？…LINE 問）。改前：LINE 登記 0 家（沿用舊數字，未重查），按鈕點擊沒有量",
+      "note": "SEO B：28 天曝光 4、點擊 0，每頁只有 1 次，整站 12/28 才改版，今天不改舊頁。data.js 照 V3 每週一才更新，OpenGraph Labs 排 2027-01-04 加進公開站。候選案例：奈米醫材美國子公司 142.5 萬美元（2025-09 重大訊息，已被提領），下次可換進換匯款帳號"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "14:40",
+      "done": "12/30 三支排定 20:00：假買家騙貨、Trading 公司也有工廠、裕慶併鴻豐",
+      "stuck": "Chrome 被別的排程切到 as70361，後兩支改用內建瀏覽器上傳（mp4 放 brand/）",
+      "next": "16:40 讀觀看數；12/31 的 3 支還沒做，明天 14:40 做",
+      "fix": "影片學到：第 0 秒把損失或成交金額放最大；內建瀏覽器切頻道用 Studio 頭像選單一次成功，channel_switcher 常沒套用；標籤打完要離開輸入框才會存"
+    }
+  ],
+  "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
+  "seo_edits": [
+    {
+      "d": "2026-12-23",
+      "url": "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html",
+      "w": "改標題與描述（12/23 記在『改一件事』，補記）",
+      "b": {
+        "impr": 1,
+        "clicks": 0,
+        "pos": 1
+      },
+      "due": "2027-01-06"
+    },
+    {
+      "d": "2026-12-24",
+      "url": "https://sv-finds-tw.github.io/ ＋ /en.html",
+      "w": "首頁『新創總表』彈窗加『全部文章』純 HTML 連結（中 11 篇、英 11 篇），改 facts.js 產生器；讓 Google 從已收錄的首頁找到還沒收錄的文章",
+      "b": {
+        "impr": 1,
+        "clicks": 0,
+        "pos": 10,
+        "google_indexed_pages": 3
+      },
+      "due": "2027-01-07"
+    }
   ]
- },
- "money_step": 0,
- "channel": {
-  "zh": {
-   "name": "矽谷找台廠",
-   "handle": "@svfindstw",
-   "id": "UCJMBM8MgTb09_CdKzMuQ9Pg"
-  },
-  "en": {
-   "name": "SV Finds Taiwan",
-   "handle": "@svfindstaiwan",
-   "id": "UCYImvxKZahvfzMQfoLrxa2w"
-  }
- },
- "site": "https://sv-finds-tw.github.io/",
- "counter": {
-  "zh": "svfindstw",
-  "en": "svfindstw-en"
- },
- "line": "@119czdud（賦展 LINE，工廠登記）",
- "mail": "b2blinktw@gmail.com（英文頁新創詢問）",
- "startups_tracked": 27,
- "topics_done": [
-  "Hermai 向台灣工廠買作業員第一人稱影片（中英 A 版已發）",
-  "Vision Lab 合作工廠影片授權收入：合計逾 100 萬美元、平均約 500 美元（中英文章；Shorts 中文 A 已發）",
-  "線束打樣多久多少錢：Loombotic 公開報價、它不做的 3 種線（中英文章；Shorts A 價格版、B 不做的線版）",
-  "美國詢價要多快回：台灣下班前回、美國上班前到（Uptool；中英文章）",
-  "Autofac 管路新創：檢驗占一半以上工時，台灣彎管廠出貨附檢驗紀錄（中英文章）",
-  "怎麼讓買方的 AI 找得到你的工廠：規格寫成網頁文字表格、每月自己問 AI 10 題（Rapidflare Rapidbench 17%／48%／約 92%；中英文章）",
-  "AI 生產平台怎麼挑代工廠：assemblean 報價對照供應商成本，台灣加工廠報價分項列＋三段價（中英文章）",
-  "食品包材代工廠報價要寫哪些數字：OAASIS（荷蘭，累計 740 萬歐元）AI 排計畫會算產能、倉容、最小訂購量、保存期限；報價寫 3 段 MOQ＋幣別 FOB、出貨時剩餘效期、月產能含旺季、3 種交期（中英文章）",
-  "工廠可以賣機器人訓練資料嗎：Aktoria Robotics（舊金山，種子輪 600 萬美元，每月逾 1 萬小時可用資料）；錄前確認客戶合約、畫面機密、驗收標準、按錄到或通過的時數付錢；台灣和椿 12/16 啟用 250 坪資料收集中心（中英文章）",
-  "台灣無人機零件廠怎麼接美國訂單：Bloom（底特律，種子輪 360 萬美元，140 多家、2,000 多次媒合，主要找美國廠）；料源清單＋工研院 Green UAS 評估（20 多家申請；整機出口 Q1 36.4 億）（中英文章）",
-  "化工廠導入 AI 能少停機多少：Aleph（新加坡，pre-Series A 200 萬美元，累計 275 萬；說單一化工廠非計畫停機降 35%）；試點前量停機時數、每噸能耗、良率＋停機原因分類＋誰能改參數（中英文章）",
-  "工廠舊設備能讓 AI 直接操作嗎：Minoic Intelligence（麻州劍橋，2025 年成立，種子前輪＋種子輪 590 萬美元，AI Super Operator 操作現有重型設備；採石場→水泥、金屬、食品）；逐台標看／建議／動手、誰能叫停、退回手動；CISA/ASD 等 9 機關 2025-12-03 指引（中英文章）"
- ],
- "topics_plan": [
-  "CNC／鈑金打樣多少錢、多久（要先找到公開報價）",
-  "Allus AI 工廠影片抓瑕疵、按廠收月費",
-  "Forgepoint 工廠 AI 報價",
-  "SixSense 良率 AI 進台灣",
-  "NCredible 食品廠生管 AI",
-  "Atmospheric AI 買方算應有成本",
-  "Flexxbotics：CNC 機台和機器人怎麼接在一起"
- ],
- "shorts": [
-  {
-   "d": "2026-12-16",
-   "id": "NjXaqe8dFsg",
-   "ch": "zh",
-   "topic": "Hermai",
-   "style": "A",
-   "style_note": "問句開頭＋無聊清單變地圖",
-   "views_24h": 11,
-   "views_7d": null,
-   "music": "Tech Talk (Audionautix, CC BY 4.0，已在說明欄註明出處)",
-   "views_now": {
-    "2026-12-16 12:11": 6,
-    "2026-12-17 09:15": 11,
-    "2026-12-17 12:10": 11,
-    "2026-12-17 13:38": 13
-   }
-  },
-  {
-   "d": "2026-12-16",
-   "id": "mvs_D4lbkmg",
-   "ch": "en",
-   "topic": "Hermai",
-   "style": "A",
-   "style_note": "question hook + boring list to map",
-   "views_24h": 97,
-   "views_7d": null,
-   "music": "Statement (no attribution)",
-   "views_now": {
-    "2026-12-16 12:21": 90,
-    "2026-12-17 09:15": 97,
-    "2026-12-17 12:10": 97,
-    "2026-12-17 13:38": 97
-   }
-  },
-  {
-   "d": "2026-12-16",
-   "id": "g-O9htNov58",
-   "ch": "zh",
-   "topic": "Vision Lab 授權收入",
-   "style": "A",
-   "style_note": "問句開頭＋數字揭曉",
-   "views_24h": null,
-   "views_7d": null,
-   "music": "Beat Your Competition（不需註明出處）",
-   "views_now": {
-    "2026-12-17 09:15": 11,
-    "2026-12-17 12:10": 11,
-    "2026-12-17 13:38": 11
-   }
-  },
-  {
-   "d": "2026-12-17",
-   "id": "bZTPQ_fY58w",
-   "ch": "zh",
-   "topic": "Vision Lab 授權收入",
-   "style": "B",
-   "style_note": "數字開頭＋先問三件事",
-   "views_24h": null,
-   "views_7d": null,
-   "music": "Invisible（不需註明出處）",
-   "views_now": {
-    "2026-12-17 13:38": 1
-   }
-  },
-  {
-   "d": "2026-12-17",
-   "id": "t0OyIPImHAs",
-   "ch": "zh",
-   "topic": "線束 Loombotic",
-   "style": "A",
-   "style_note": "問句開頭＋價格長條",
-   "views_24h": null,
-   "views_7d": null,
-   "music": "Universal（不需註明出處）",
-   "views_now": {
-    "2026-12-17 13:38": 0
-   }
-  },
-  {
-   "d": "2026-12-17",
-   "id": "l3Mkgr8Vbuc",
-   "ch": "en",
-   "topic": "Vision Lab 授權收入",
-   "style": "A",
-   "style_note": "question hook + number reveal",
-   "views_24h": null,
-   "views_7d": null,
-   "music": "Alternate（不需註明出處）",
-   "views_now": {
-    "2026-12-17 13:38": 0
-   }
-  },
-  {
-   "d": "2026-12-17",
-   "id": "s82J7wRspJo",
-   "ch": "en",
-   "topic": "線束 Loombotic",
-   "style": "A",
-   "style_note": "question hook + price bars",
-   "views_24h": null,
-   "views_7d": null,
-   "music": "Subway Dreams（不需註明出處）",
-   "views_now": {
-    "2026-12-17 13:38": 159
-   }
-  },
-  {
-   "d": "2026-12-17",
-   "id": "_w0_0yMCxtI",
-   "ch": "en",
-   "topic": "線束 Loombotic",
-   "style": "B",
-   "style_note": "negative hook + 3 red crosses",
-   "views_24h": null,
-   "views_7d": null,
-   "music": "Lights（不需註明出處）",
-   "views_now": {
-    "2026-12-17 13:38": 24
-   }
-  },
-  {
-   "d": "2026-12-17",
-   "id": "HIlmJKvcoE8",
-   "ch": "en",
-   "topic": "Vision Lab 授權收入",
-   "style": "B",
-   "style_note": "number hook + 3 questions",
-   "views_24h": null,
-   "views_7d": null,
-   "music": "Festival（不需註明出處）",
-   "views_now": {
-    "2026-12-17 13:38": 0
-   }
-  },
-  {
-   "d": "2026-12-28",
-   "id": "Vhf_bLqJKcU",
-   "ch": "zh",
-   "topic": "換匯款帳號（新加坡 660 萬美元）",
-   "style": "5件事",
-   "publish": "2026-12-28 20:00",
-   "views_24h": null,
-   "views_7d": null,
-   "s5": true
-  },
-  {
-   "d": "2026-12-28",
-   "id": "Xxp1HydP9vo",
-   "ch": "en",
-   "topic": "Factory registration number",
-   "style": "5件事",
-   "publish": "2026-12-28 20:00",
-   "views_24h": null,
-   "views_7d": null,
-   "s5": true,
-   "music": "Statement（停在 9.4 秒；先加的 Retro 開頭約 0.85 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音）"
-  },
-  {
-   "d": "2026-12-29",
-   "id": "amCwxplZ97g",
-   "ch": "zh",
-   "topic": "假老闆群組（台中 44 萬美元）",
-   "style": "5件事",
-   "publish": "2026-12-29 20:00",
-   "views_24h": null,
-   "views_7d": null,
-   "s5": true,
-   "music": "Above and Beyond（停在 9.5 秒；先加的 Local Elevator 開頭約 0.45 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音，前 4 秒較小聲）"
-  },
-  {
-   "d": "2026-12-29",
-   "id": "ut-1416jDcg",
-   "ch": "en",
-   "topic": "T and S factory numbers",
-   "style": "5件事",
-   "publish": "2026-12-29 20:00",
-   "views_24h": null,
-   "views_7d": null,
-   "s5": true,
-   "music": "Eyes of Glory（停在 9.4 秒；先加的 Sunny Travel 開頭約 2.5 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音）"
-  }
- ],
- "articles": [
-  {
-   "d": "2026-12-16",
-   "lang": "zh",
-   "url": "https://sv-finds-tw.github.io/a/factory-video-licensing-income.html",
-   "title": "工廠作業影片授權給 AI 公司，能賺多少？",
-   "keyword": "工廠影片 授權 收入",
-   "shorts": [
-    "g-O9htNov58",
-    "bZTPQ_fY58w"
-   ],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "🔴",
-   "read_at": "2026-12-23 12:10（資料到 12/21，滿 7 天 0 曝光）",
-   "asof": ""
-  },
-  {
-   "d": "2026-12-16",
-   "lang": "en",
-   "url": "https://sv-finds-tw.github.io/a/en-factory-video-licensing-income.html",
-   "title": "How much do factories earn licensing video to AI labs?",
-   "keyword": "factory video data licensing income",
-   "shorts": [
-    "l3Mkgr8Vbuc",
-    "HIlmJKvcoE8"
-   ],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "🔴",
-   "read_at": "2026-12-23 12:10（資料到 12/21，滿 7 天 0 曝光）",
-   "asof": ""
-  },
-  {
-   "d": "2026-12-17",
-   "lang": "zh",
-   "url": "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html",
-   "title": "線束打樣要多久、多少錢？",
-   "keyword": "線束打樣 價格 交期",
-   "shorts": [
-    "t0OyIPImHAs"
-   ],
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1,
-   "tag": "🟡",
-   "read_at": "2026-12-23 12:10（資料到 12/21）",
-   "asof": "",
-   "title_old": "線束打樣要多久、多少錢？",
-   "title_new": "線束打樣多少錢？6 芯一條 50.74 美元、3–6 個工作天（美國公開報價）",
-   "retitle": "2026-12-23"
-  },
-  {
-   "d": "2026-12-17",
-   "lang": "en",
-   "url": "https://sv-finds-tw.github.io/a/en-custom-wire-harness-cost-lead-time.html",
-   "title": "How much does a custom wire harness cost, and how fast?",
-   "keyword": "custom wire harness cost lead time",
-   "shorts": [
-    "s82J7wRspJo",
-    "_w0_0yMCxtI"
-   ],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "asof": ""
-  },
-  {
-   "d": "2026-12-18",
-   "lang": "zh",
-   "url": "https://sv-finds-tw.github.io/a/us-rfq-quote-response-time.html",
-   "title": "美國客戶寄來詢價，要多快回才不會丟單？",
-   "keyword": "美國 詢價 多久 回 報價",
-   "shorts": [],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "debate": {
-    "d": "2026-12-18",
-    "ais": [
-     "ChatGPT",
-     "Gemini"
-    ],
-    "missing": "Grok（x.com/i/grok 顯示 Free tier limit reached）",
-    "rounds": 3,
-    "idea": "台灣下班前回、美國上班前到：美國上班時間寄的詢價，台灣收到當天 17:00 前回，美國當地凌晨 1–5 點寄達（8–20 小時）；第一封回信分兩軌，一次列完缺件",
-    "killed": [
-     {
-      "idea": "24 小時內先做可報價性判定（ChatGPT）",
-      "why": "本質仍是快速確認，不夠原創；併入做法"
-     },
-     {
-      "idea": "可鎖交期＋DFM 風險雙軌報價（Gemini）",
-      "why": "交期要看產能與材料，承諾過頭；DFM 部分併入做法"
-     }
-    ],
-    "score": {
-     "ChatGPT": {
-      "原創": 8,
-      "可查證": 7,
-      "有人搜": 8,
-      "能追蹤": 9
-     },
-     "Gemini": {
-      "原創": 6,
-      "可查證": 7,
-      "有人搜": 8,
-      "能追蹤": 6
-     }
-    },
-    "claude_check": "時差用程式算過（美西冬 16／夏 15、美東冬 13／夏 12 小時）；Gemini 說「週五詢價會到週一晚間」「常超過 24 小時」經計算不成立，未採用；採用 ChatGPT 建議：不說「任何時區」、改說可能錯過下一個上班日的第一輪比價、註明 67% 是 2020 年調查"
-   },
-   "asof": ""
-  },
-  {
-   "d": "2026-12-18",
-   "lang": "en",
-   "url": "https://sv-finds-tw.github.io/a/en-us-rfq-quote-response-time.html",
-   "title": "How fast will a Taiwan factory quote your RFQ?",
-   "keyword": "Taiwan factory RFQ quote time",
-   "shorts": [],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "debate": {
-    "d": "2026-12-18",
-    "ais": [
-     "ChatGPT",
-     "Gemini"
-    ],
-    "missing": "Grok（x.com/i/grok 顯示 Free tier limit reached）",
-    "rounds": 3,
-    "idea": "台灣下班前回、美國上班前到：美國上班時間寄的詢價，台灣收到當天 17:00 前回，美國當地凌晨 1–5 點寄達（8–20 小時）；第一封回信分兩軌，一次列完缺件",
-    "killed": [
-     {
-      "idea": "24 小時內先做可報價性判定（ChatGPT）",
-      "why": "本質仍是快速確認，不夠原創；併入做法"
-     },
-     {
-      "idea": "可鎖交期＋DFM 風險雙軌報價（Gemini）",
-      "why": "交期要看產能與材料，承諾過頭；DFM 部分併入做法"
-     }
-    ],
-    "score": {
-     "ChatGPT": {
-      "原創": 8,
-      "可查證": 7,
-      "有人搜": 8,
-      "能追蹤": 9
-     },
-     "Gemini": {
-      "原創": 6,
-      "可查證": 7,
-      "有人搜": 8,
-      "能追蹤": 6
-     }
-    },
-    "claude_check": "時差用程式算過（美西冬 16／夏 15、美東冬 13／夏 12 小時）；Gemini 說「週五詢價會到週一晚間」「常超過 24 小時」經計算不成立，未採用；採用 ChatGPT 建議：不說「任何時區」、改說可能錯過下一個上班日的第一輪比價、註明 67% 是 2020 年調查"
-   },
-   "asof": ""
-  },
-  {
-   "d": "2026-12-19",
-   "lang": "zh",
-   "url": "https://sv-finds-tw.github.io/a/fluid-line-tube-assembly-inspection.html",
-   "title": "美國新創自己蓋管路工廠，台灣彎管廠還能接什麼單？",
-   "keyword": "彎管 管路 美國 訂單 檢驗",
-   "shorts": [],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "debate": {
-    "d": "2026-12-19",
-    "ais": [],
-    "rounds": 0,
-    "status": "未辯論",
-    "why": "自動模式擋下開啟 Gemini 與 x.com/i/grok（判定為未經核准的對外溝通），只剩 ChatGPT 一家，照第二十一節第 7 點由 Claude 照四條件自審",
-    "idea": "台灣彎管廠出貨附每條管的壓力、洩漏、清潔度紀錄＝賣美國客戶最缺的檢驗那一半",
-    "killed": [
-     {
-      "idea": "把 Autofac 當成台灣工廠的潛在客戶",
-      "why": "報導與新聞稿都沒提海外供應商，它是在美國自建工廠，較可能是競爭者"
-     },
-     {
-      "idea": "資料中心液冷管專題",
-      "why": "找不到台灣端可查證的數字，暫不寫"
-     }
-    ],
-    "self_check": {
-     "原創": "搜尋未見以『檢驗占一半工時→出貨附檢驗紀錄』切入的中文文章",
-     "可查證": "數字都來自 GeekWire、新聞稿、Axios、Nexus Additive；60% 與檢驗占比標明為公司說法",
-     "有人搜": "中文標題偏新聞，英文用 where can … get fluid lines made 問句",
-     "能追蹤": "Autofac 2027 開工、認證、第一個具名客戶"
-    }
-   },
-   "asof": ""
-  },
-  {
-   "d": "2026-12-19",
-   "lang": "en",
-   "url": "https://sv-finds-tw.github.io/a/en-fluid-line-tube-assembly-inspection.html",
-   "title": "Where can a hardware startup get metal fluid lines made?",
-   "keyword": "fluid line tube assembly manufacturer",
-   "shorts": [],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "debate": {
-    "d": "2026-12-19",
-    "ais": [],
-    "rounds": 0,
-    "status": "未辯論",
-    "why": "自動模式擋下開啟 Gemini 與 x.com/i/grok（判定為未經核准的對外溝通），只剩 ChatGPT 一家，照第二十一節第 7 點由 Claude 照四條件自審",
-    "idea": "台灣彎管廠出貨附每條管的壓力、洩漏、清潔度紀錄＝賣美國客戶最缺的檢驗那一半",
-    "killed": [
-     {
-      "idea": "把 Autofac 當成台灣工廠的潛在客戶",
-      "why": "報導與新聞稿都沒提海外供應商，它是在美國自建工廠，較可能是競爭者"
-     },
-     {
-      "idea": "資料中心液冷管專題",
-      "why": "找不到台灣端可查證的數字，暫不寫"
-     }
-    ],
-    "self_check": {
-     "原創": "搜尋未見以『檢驗占一半工時→出貨附檢驗紀錄』切入的中文文章",
-     "可查證": "數字都來自 GeekWire、新聞稿、Axios、Nexus Additive；60% 與檢驗占比標明為公司說法",
-     "有人搜": "中文標題偏新聞，英文用 where can … get fluid lines made 問句",
-     "能追蹤": "Autofac 2027 開工、認證、第一個具名客戶"
-    }
-   },
-   "asof": ""
-  },
-  {
-   "d": "2026-12-20",
-   "lang": "zh",
-   "url": "https://sv-finds-tw.github.io/a/ai-sourcing-find-factory-specs.html",
-   "title": "買方用 AI 找供應商，怎麼讓 AI 找得到你的工廠？",
-   "keyword": "AI 找供應商 工廠 規格",
-   "shorts": [],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "debate": {
-    "d": "2026-12-20",
-    "ais": [
-     "ChatGPT"
-    ],
-    "rounds": 1,
-    "status": "未辯論（只有 ChatGPT 1 家 1 輪；Gemini、Grok 未試——12/19 被自動模式擋下，22:00 補跑時間有限）",
-    "idea": "規格寫成網頁文字表格，每月用同一組 10 題問 AI、記下答對幾題",
-    "killed": [
-     {
-      "idea": "做機器可讀規格履歷（JSON／MCP）（ChatGPT）",
-      "why": "中小工廠做不來；簡化成文字表格＋每月自測併入"
-     }
-    ],
-    "score": {
-     "Claude自審": {
-      "原創": 7,
-      "可查證": 8,
-      "有人搜": 7,
-      "能追蹤": 8
-     }
-    },
-    "claude_check": "Rapidbench 116 題、2,130 項產品、17%／48%／約 92% 已在 Fireworks AI 基準頁查證；新聞稿寫「超過 90%」；ChatGPT 指出的弱點（題目是 NVIDIA 實體 AI 電子產品、不能直接套到 CNC）已寫進文章"
-   },
-   "asof": ""
-  },
-  {
-   "d": "2026-12-20",
-   "lang": "en",
-   "url": "https://sv-finds-tw.github.io/a/en-ai-sourcing-find-factory-specs.html",
-   "title": "Can AI find the right Taiwan factory for your part?",
-   "keyword": "AI sourcing Taiwan factory specs",
-   "shorts": [],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "debate": {
-    "d": "2026-12-20",
-    "ais": [
-     "ChatGPT"
-    ],
-    "rounds": 1,
-    "status": "未辯論（只有 ChatGPT 1 家 1 輪；Gemini、Grok 未試——12/19 被自動模式擋下，22:00 補跑時間有限）",
-    "idea": "規格寫成網頁文字表格，每月用同一組 10 題問 AI、記下答對幾題",
-    "killed": [
-     {
-      "idea": "做機器可讀規格履歷（JSON／MCP）（ChatGPT）",
-      "why": "中小工廠做不來；簡化成文字表格＋每月自測併入"
-     }
-    ],
-    "score": {
-     "Claude自審": {
-      "原創": 7,
-      "可查證": 8,
-      "有人搜": 7,
-      "能追蹤": 8
-     }
-    },
-    "claude_check": "Rapidbench 116 題、2,130 項產品、17%／48%／約 92% 已在 Fireworks AI 基準頁查證；新聞稿寫「超過 90%」；ChatGPT 指出的弱點（題目是 NVIDIA 實體 AI 電子產品、不能直接套到 CNC）已寫進文章"
-   },
-   "asof": ""
-  },
-  {
-   "d": "2026-12-20",
-   "lang": "zh",
-   "url": "https://sv-finds-tw.github.io/a/ai-manufacturing-platform-supplier-quote.html",
-   "title": "AI 生產平台怎麼挑代工廠？台灣加工廠怎麼接到單",
-   "keyword": "AI 代工平台 供應商 報價",
-   "shorts": [],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "debate": {
-    "d": "2026-12-20",
-    "ais": [
-     "ChatGPT"
-    ],
-    "rounds": 1,
-    "idea": "AI 生產平台用供應商的真實報價校正自己的估價：台灣廠報價把材料、工時、表面處理、測試分開列，才會持續被派單",
-    "killed": [
-     {
-      "idea": "台灣加工廠要當別人的彈性產能（ChatGPT）",
-      "why": "方向對但空泛；併入「一次交一個模組」"
-     }
-    ],
-    "score": null,
-    "note": "未完整辯論：只問 ChatGPT 1 輪，Gemini、Grok 未開（前幾趟被自動模式擋下）；Claude 照四條件自審：原創（未見同角度中文文）、可查證（數字皆來自 Tech.eu／Tech Funding News／Trending Topics）、有人搜（代工廠 怎麼接單）、能追蹤（assemblean 擴張與供應商）"
-   },
-   "asof": ""
-  },
-  {
-   "d": "2026-12-20",
-   "lang": "en",
-   "url": "https://sv-finds-tw.github.io/a/en-ai-manufacturing-platform-supplier-quote.html",
-   "title": "How do AI manufacturing platforms choose suppliers?",
-   "keyword": "AI manufacturing platform suppliers",
-   "shorts": [],
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "debate": {
-    "d": "2026-12-20",
-    "ais": [
-     "ChatGPT"
-    ],
-    "rounds": 1,
-    "idea": "AI 生產平台用供應商的真實報價校正自己的估價：台灣廠報價把材料、工時、表面處理、測試分開列，才會持續被派單",
-    "killed": [
-     {
-      "idea": "台灣加工廠要當別人的彈性產能（ChatGPT）",
-      "why": "方向對但空泛；併入「一次交一個模組」"
-     }
-    ],
-    "score": null,
-    "note": "未完整辯論：只問 ChatGPT 1 輪，Gemini、Grok 未開（前幾趟被自動模式擋下）；Claude 照四條件自審：原創（未見同角度中文文）、可查證（數字皆來自 Tech.eu／Tech Funding News／Trending Topics）、有人搜（代工廠 怎麼接單）、能追蹤（assemblean 擴張與供應商）"
-   },
-   "asof": ""
-  },
-  {
-   "d": "2026-12-21",
-   "url": "https://sv-finds-tw.github.io/a/moq-shelf-life-quote-ai-planning.html",
-   "title": "品牌用 AI 排採購，食品包材代工廠報價要寫哪些數字？",
-   "kw": "最小訂購量 保存期限 報價 食品 包材",
-   "startup": "OAASIS",
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "asof": "新文章",
-   "debate": {
-    "d": "2026-12-21",
-    "ais": [
-     "Gemini"
-    ],
-    "rounds": 2,
-    "idea": "報價寫成 4 個數字的分級表（3 段 MOQ、出貨時剩餘效期、月產能含旺季、3 種交期），用文字表格、每月更新",
-    "killed": [
-     "Gemini A：替品牌做效期／MOQ 動態拆單＋跨客戶包材共用池——卡食安溯源、換線成本，中小廠做不到"
-    ],
-    "score": {
-     "原創": 7,
-     "可查證": 8,
-     "有人搜": 7,
-     "能追蹤": 8
-    },
-    "note": "未完整辯論：ChatGPT 輸入框有別的排程未送出的草稿，第一次送出併到那段草稿、回答答非所問，之後不覆蓋該草稿；Grok 送出被自動模式擋下"
-   },
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "index_req": "2026-12-23"
-  },
-  {
-   "d": "2026-12-21",
-   "url": "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html",
-   "title": "What should a Taiwan food or packaging supplier put in a quote?",
-   "kw": "food packaging supplier quote MOQ shelf life Taiwan",
-   "startup": "OAASIS",
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "asof": "新文章",
-   "debate": {
-    "d": "2026-12-21",
-    "ais": [
-     "Gemini"
-    ],
-    "rounds": 2,
-    "idea": "報價寫成 4 個數字的分級表（3 段 MOQ、出貨時剩餘效期、月產能含旺季、3 種交期），用文字表格、每月更新",
-    "killed": [
-     "Gemini A：替品牌做效期／MOQ 動態拆單＋跨客戶包材共用池——卡食安溯源、換線成本，中小廠做不到"
-    ],
-    "score": {
-     "原創": 7,
-     "可查證": 8,
-     "有人搜": 7,
-     "能追蹤": 8
-    },
-    "note": "未完整辯論：ChatGPT 輸入框有別的排程未送出的草稿，第一次送出併到那段草稿、回答答非所問，之後不覆蓋該草稿；Grok 送出被自動模式擋下"
-   },
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）",
-   "index_req": "2026-12-23"
-  },
-  {
-   "d": "2026-12-21",
-   "url": "https://sv-finds-tw.github.io/a/factory-robot-training-data-checklist.html",
-   "title": "工廠可以賣機器人訓練資料嗎？錄影前先確認 4 件事",
-   "kw": "機器人訓練資料 工廠",
-   "startup": "Aktoria Robotics",
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "asof": "新文章",
-   "indexnow": "2026-12-21",
-   "byline": true,
-   "debate": {
-    "d": "2026-12-21",
-    "ais": [
-     "Gemini",
-     "Grok"
-    ],
-    "rounds": 2,
-    "idea": "錄影前確認 4 件事：客戶合約准不准錄、畫面機密（車縫看版型與未上市款）、驗收標準、按錄到或通過的時數付錢；失敗＋恢復片段可以問買方要不要",
-    "killed": [
-     "Gemini A：底薪＋有效時數分潤＋達標折抵——Grok 指出品牌合約常全面禁錄、中小廠談判力弱，底薪不實際",
-     "Grok A：常規班次錄『失敗＋恢復』利基資料包——Gemini 指出拖慢節拍、觸發品保拒收，且缺標準化標註賣不動"
-    ],
-    "score": {
-     "原創": 7,
-     "可查證": 8,
-     "有人搜": 6,
-     "能追蹤": 8
-    },
-    "note": "ChatGPT 沒用：輸入框有別的項目（全職媽媽題）未送出的草稿，不覆蓋；本趟把那個分頁導去 Grok，草稿是否保留未確認"
-   },
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
-  },
-  {
-   "d": "2026-12-21",
-   "url": "https://sv-finds-tw.github.io/a/en-factory-robot-training-data-checklist.html",
-   "title": "Can a factory sell robot training data? 4 checks before you record",
-   "kw": "robot training data factory Taiwan",
-   "startup": "Aktoria Robotics",
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "asof": "新文章",
-   "indexnow": "2026-12-21",
-   "byline": true,
-   "debate": {
-    "d": "2026-12-21",
-    "ais": [
-     "Gemini",
-     "Grok"
-    ],
-    "rounds": 2,
-    "idea": "錄影前確認 4 件事：客戶合約准不准錄、畫面機密（車縫看版型與未上市款）、驗收標準、按錄到或通過的時數付錢；失敗＋恢復片段可以問買方要不要",
-    "killed": [
-     "Gemini A：底薪＋有效時數分潤＋達標折抵——Grok 指出品牌合約常全面禁錄、中小廠談判力弱，底薪不實際",
-     "Grok A：常規班次錄『失敗＋恢復』利基資料包——Gemini 指出拖慢節拍、觸發品保拒收，且缺標準化標註賣不動"
-    ],
-    "score": {
-     "原創": 7,
-     "可查證": 8,
-     "有人搜": 6,
-     "能追蹤": 8
-    },
-    "note": "ChatGPT 沒用：輸入框有別的項目（全職媽媽題）未送出的草稿，不覆蓋；本趟把那個分頁導去 Grok，草稿是否保留未確認"
-   },
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
-  },
-  {
-   "d": "2026-12-22",
-   "kw": "無人機零件 美國訂單 台灣",
-   "startup": "Bloom",
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "asof": "新文章",
-   "indexnow": "2026-12-22",
-   "byline": true,
-   "debate": {
-    "d": "2026-12-22",
-    "ais": [],
-    "rounds": 0,
-    "idea": "台灣零件廠接美國無人機／機器人訂單先備料源清單（料號、供應商、製造國、含不含中國料、證明、替代來源）；整機與電池找工研院做 Green UAS 評估",
-    "killed": [],
-    "score": null,
-    "note": "未辯論：Gemini 輸入後送出鈕按了沒有反應（頁面空白、讀不到回答）；ChatGPT、Grok 本趟沒開。Claude 照四條件自審：原創（Bloom 只找美國廠＋台灣 Green UAS 的組合角度）、可查證（數字都有來源）、有人搜（無人機零件 美國訂單）、能追蹤（Green UAS 評估進度）"
-   },
-   "url": "https://sv-finds-tw.github.io/a/taiwan-drone-parts-us-orders.html",
-   "title": "台灣無人機零件廠怎麼接美國訂單？先備好料源清單",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
-  },
-  {
-   "d": "2026-12-22",
-   "kw": "non-China drone parts Taiwan suppliers",
-   "startup": "Bloom",
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "asof": "新文章",
-   "indexnow": "2026-12-22",
-   "byline": true,
-   "debate": {
-    "d": "2026-12-22",
-    "ais": [],
-    "rounds": 0,
-    "idea": "台灣零件廠接美國無人機／機器人訂單先備料源清單（料號、供應商、製造國、含不含中國料、證明、替代來源）；整機與電池找工研院做 Green UAS 評估",
-    "killed": [],
-    "score": null,
-    "note": "未辯論：Gemini 輸入後送出鈕按了沒有反應（頁面空白、讀不到回答）；ChatGPT、Grok 本趟沒開。Claude 照四條件自審：原創（Bloom 只找美國廠＋台灣 Green UAS 的組合角度）、可查證（數字都有來源）、有人搜（無人機零件 美國訂單）、能追蹤（Green UAS 評估進度）"
-   },
-   "url": "https://sv-finds-tw.github.io/a/en-taiwan-drone-parts-us-orders.html",
-   "title": "Need non-China drone parts? How to vet Taiwan suppliers",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
-  },
-  {
-   "d": "2026-12-22",
-   "kw": "化工廠 AI 非計畫停機",
-   "startup": "Aleph",
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "asof": "新文章",
-   "indexnow": "2026-12-22",
-   "byline": true,
-   "debate": {
-    "d": "2026-12-22",
-    "ais": [
-     "ChatGPT"
-    ],
-    "rounds": 1,
-    "idea": "試點前先量 3 個基準（每月非計畫停機時數、每噸能耗、良率）＋停機原因分類＋先講好誰能改參數；35% 是公司自己公布的單一案例",
-    "killed": [
-     {
-      "idea": "ChatGPT：門檻在『誰有權改製程決策』",
-      "why": "弱點是 GMP 變更驗證；改成第 4 步併入，不當主軸"
-     }
-    ],
-    "score": null,
-    "note": "只問 ChatGPT 1 輪（Gemini、Grok 本趟沒開）；ChatGPT 補充：停機原因分類、產品組合與負載，已採用"
-   },
-   "url": "https://sv-finds-tw.github.io/a/process-plant-ai-downtime-baseline.html",
-   "title": "化工廠導入 AI 能少停機多少？試點前先量好 3 個基準數字",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
-  },
-  {
-   "d": "2026-12-22",
-   "kw": "AI chemical plant unplanned downtime pilot",
-   "startup": "Aleph",
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "asof": "新文章",
-   "indexnow": "2026-12-22",
-   "byline": true,
-   "debate": {
-    "d": "2026-12-22",
-    "ais": [
-     "ChatGPT"
-    ],
-    "rounds": 1,
-    "idea": "試點前先量 3 個基準（每月非計畫停機時數、每噸能耗、良率）＋停機原因分類＋先講好誰能改參數；35% 是公司自己公布的單一案例",
-    "killed": [
-     {
-      "idea": "ChatGPT：門檻在『誰有權改製程決策』",
-      "why": "弱點是 GMP 變更驗證；改成第 4 步併入，不當主軸"
-     }
-    ],
-    "score": null,
-    "note": "只問 ChatGPT 1 輪（Gemini、Grok 本趟沒開）；ChatGPT 補充：停機原因分類、產品組合與負載，已採用"
-   },
-   "url": "https://sv-finds-tw.github.io/a/en-process-plant-ai-downtime-baseline.html",
-   "title": "AI for chemical plant downtime: what to measure before a pilot",
-   "read_at": "2026-12-23 12:10（資料到 12/21，0 曝光）"
-  },
-  {
-   "d": "2026-12-23",
-   "lang": "zh",
-   "kw": "AI 接 工廠 舊設備",
-   "startup": "Minoic Intelligence",
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "asof": "新文章",
-   "byline": true,
-   "debate": {
-    "d": "2026-12-23",
-    "ais": [
-     "ChatGPT"
-    ],
-    "rounds": 1,
-    "idea": "AI 接舊設備前，逐台標『看／建議／動手』三級，指定誰能叫停、斷線怎麼退回手動；對照 CISA 與 ASD 等 9 機關 2025-12-03 AI 接 OT 指引",
-    "killed": [],
-    "score": null,
-    "note": "只問 ChatGPT 1 輪（原創觀點：先盤點誰有權讓機器停下來；自評弱點：低估老師傅的隱性知識→已併入第 4 步）；Gemini、Grok 本趟沒開。Claude 查證：指引日期與 9 個聯名機關"
-   },
-   "url": "https://sv-finds-tw.github.io/a/ai-operator-existing-equipment-permissions.html",
-   "title": "工廠舊設備能讓 AI 直接操作嗎？先把每台機器分成「看、建議、動手」三級",
-   "indexnow": "2026-12-23"
-  },
-  {
-   "d": "2026-12-23",
-   "lang": "en",
-   "kw": "AI operator existing plant equipment",
-   "startup": "Minoic Intelligence",
-   "impr": 0,
-   "clicks": 0,
-   "pos": null,
-   "tag": "⚪",
-   "asof": "新文章",
-   "byline": true,
-   "debate": {
-    "d": "2026-12-23",
-    "ais": [
-     "ChatGPT"
-    ],
-    "rounds": 1,
-    "idea": "AI 接舊設備前，逐台標『看／建議／動手』三級，指定誰能叫停、斷線怎麼退回手動；對照 CISA 與 ASD 等 9 機關 2025-12-03 AI 接 OT 指引",
-    "killed": [],
-    "score": null,
-    "note": "只問 ChatGPT 1 輪（原創觀點：先盤點誰有權讓機器停下來；自評弱點：低估老師傅的隱性知識→已併入第 4 步）；Gemini、Grok 本趟沒開。Claude 查證：指引日期與 9 個聯名機關"
-   },
-   "url": "https://sv-finds-tw.github.io/a/en-ai-operator-existing-equipment-permissions.html",
-   "title": "Can AI run a factory's existing machines? Sort each into read, suggest, act",
-   "indexnow": "2026-12-23"
-  }
- ],
- "music_used": [
-  {
-   "d": "2026-12-16",
-   "video": "NjXaqe8dFsg",
-   "track": "Tech Talk",
-   "style": "technology"
-  },
-  {
-   "d": "2026-12-16",
-   "video": "mvs_D4lbkmg",
-   "track": "Statement",
-   "style": "no-attribution library"
-  },
-  {
-   "d": "2026-12-16",
-   "video": "g-O9htNov58",
-   "track": "Beat Your Competition",
-   "style": "舞曲和電音（不需註明出處）"
-  },
-  {
-   "d": "2026-12-17",
-   "video": "bZTPQ_fY58w",
-   "track": "Invisible",
-   "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
-  },
-  {
-   "d": "2026-12-17",
-   "video": "t0OyIPImHAs",
-   "track": "Universal",
-   "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
-  },
-  {
-   "d": "2026-12-17",
-   "video": "l3Mkgr8Vbuc",
-   "track": "Alternate",
-   "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
-  },
-  {
-   "d": "2026-12-17",
-   "video": "s82J7wRspJo",
-   "track": "Subway Dreams",
-   "style": "舞曲和電音等（YouTube 音樂庫授權，不需註明出處）"
-  },
-  {
-   "d": "2026-12-17",
-   "video": "_w0_0yMCxtI",
-   "track": "Lights",
-   "style": "YouTube 音樂庫授權，不需註明出處"
-  },
-  {
-   "d": "2026-12-17",
-   "video": "HIlmJKvcoE8",
-   "track": "Festival",
-   "style": "YouTube 音樂庫授權，不需註明出處"
-  }
- ],
- "music_missing": 0,
- "queue": [
-  {
-   "what": "12/31 比首頁加全部文章連結前後：Google 已編入頁數（改前 3 頁，12/25 已 5 頁，12/26 已 9 頁）",
-   "why": "seo_edits 12/24"
-  },
-  {
-   "what": "12/29 起要求建立索引（每天 2 頁）：supplier-changed-bank-account 中英 → how-buyers-verify-taiwan-factory 中英 → track.html、track-en.html → boss-line-group-transfer-check 中英",
-   "why": "V3 順序"
-  },
-  {
-   "what": "sitemap 還是『等待中，從未讀取』，2027-01-04 看收錄時一起看",
-   "why": "12/28 沒有重送"
-  },
-  {
-   "what": "2027-01-04 更新 data.js：加 OpenGraph Labs（舊金山，2025-12，前種子 325 萬美元，Pear VC 領投）",
-   "why": "V3 新創每週一更新"
-  },
-  {
-   "what": "cases.js 換匯款帳號可換進奈米醫材子公司案（142.5 萬美元，公司重大訊息 2025-09-08，錢已被提領）",
-   "why": "有公司正式公告，今天只加 1 個案例"
-  }
- ],
- "metrics": [
-  {
-   "d": "2026-12-16",
-   "read_at": "12:10",
-   "site": {
-    "svfindstw": 27,
-    "svfindstw-en": 6
-   },
-   "subs": {
-    "zh": 1,
-    "en": 1
-   },
-   "yt_total": {
-    "zh": 6,
-    "en": 90
-   },
-   "yt_daily": "讀不到（開台第一天，以累計代替）",
-   "top_video": {
-    "id": "mvs_D4lbkmg",
-    "views": 90
-   },
-   "gsc": {
-    "impr": 0,
-    "clicks": 0,
-    "sitemap": "無法擷取（今天剛送出）"
-   },
-   "line": "看不到",
-   "email_inquiry": 0,
-   "site_note": "全日數字，12/17 09:15 讀（12/16 12:10 當時為 24／6）"
-  },
-  {
-   "d": "2026-12-17",
-   "read_at": "13:38",
-   "site": {
-    "svfindstw": 2,
-    "svfindstw-en": 8
-   },
-   "site_note": "13:33 讀，當天還沒過完；全日數字 12/18 12:05 讀：中文 3、英文 9",
-   "subs": {
-    "zh": 1,
-    "en": 1
-   },
-   "yt_total": {
-    "zh": 25,
-    "en": 280
-   },
-   "yt_daily": "讀不到（以累計代替；比 09:15 中文 +3、英文 +183）",
-   "top_video": {
-    "id": "s82J7wRspJo",
-    "views": 159
-   },
-   "gsc": {
-    "impr": 0,
-    "clicks": 0,
-    "sitemap": "無法擷取（12/16 送出；12/19 仍如此就重送）"
-   },
-   "line": "看不到",
-   "email_inquiry": 0,
-   "site_final": {
-    "svfindstw": 3,
-    "svfindstw-en": 9
-   }
-  },
-  {
-   "d": "2026-12-18",
-   "read_at": "12:05",
-   "site": {
-    "svfindstw": "今天還沒有造訪紀錄（12:05 讀）",
-    "svfindstw-en": "同左"
-   },
-   "site_prev_day": {
-    "svfindstw": 3,
-    "svfindstw-en": 9
-   },
-   "yt": "停更（不讀）",
-   "gsc": {
-    "impr": 1,
-    "clicks": 0,
-    "pos": 10,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     }
-    },
-    "asof": "資料到 2026-12-16",
-    "sitemap": "無法擷取（12/16 送出；12/19 仍如此就重送）",
-    "index_request": [
-     "a/factory-video-licensing-income.html",
-     "a/en-factory-video-licensing-income.html"
-    ],
-    "index_status": "兩篇 12/16 文章都是「網址不在 Google 服務中」，12/18 已要求建立索引"
-   },
-   "line": "看不到",
-   "email_inquiry": "未查",
-   "site_final": {
-    "svfindstw": 2,
-    "svfindstw-en": 2
-   },
-   "site_final_note": "12/19 09:10 讀"
-  },
-  {
-   "d": "2026-12-19",
-   "read_at": "09:10",
-   "site": {
-    "svfindstw": "1（09:10 讀，當天未過完）",
-    "svfindstw-en": "0（09:10 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 2,
-    "svfindstw-en": 2
-   },
-   "yt": "停更（不讀）",
-   "gsc": {
-    "impr": 1,
-    "clicks": 0,
-    "pos": 10,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     }
-    },
-    "asof": "資料到 2026-12-17",
-    "sitemap": "無法擷取 → 12/19 已重送",
-    "index_request": "線束兩篇（12/17）第 3 天 0 曝光，要求建立索引時 Search Console 顯示「超過配額」（帳號當日額度已用完），明天再送"
-   },
-   "line": "看不到",
-   "email_inquiry": 0
-  },
-  {
-   "d": "2026-12-20",
-   "read_at": "07:05",
-   "site": {
-    "svfindstw": "今天還沒有造訪紀錄（07:05 讀）",
-    "svfindstw-en": "同左"
-   },
-   "site_prev_day": {
-    "svfindstw": 3,
-    "svfindstw-en": 0
-   },
-   "yt": "停更（不讀）",
-   "gsc": {
-    "impr": 1,
-    "clicks": 0,
-    "pos": 10,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     }
-    },
-    "asof": "資料到 2026-12-17（沒有更新）",
-    "sitemap": "無法擷取（12/19 重送，才 1 天）",
-    "index_request": [
-     "a/custom-wire-harness-cost-lead-time.html",
-     "a/en-custom-wire-harness-cost-lead-time.html"
-    ],
-    "index_status": "線束兩篇「網址不在 Google 服務中」，12/20 已要求建立索引（成功）"
-   },
-   "line": "未檢查（chat.line.biz 要重新登入）",
-   "email_inquiry": 0
-  },
-  {
-   "d": "2026-12-20",
-   "read_at": "12:08",
-   "run": "12:00",
-   "site": {
-    "svfindstw": "2（12:08 讀，當天未過完）",
-    "svfindstw-en": "2（12:08 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 3,
-    "svfindstw-en": 0
-   },
-   "yt": "停更（不讀）",
-   "gsc": {
-    "impr": 1,
-    "clicks": 0,
-    "pos": 10,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     }
-    },
-    "asof": "資料到 2026-12-18（28 天）",
-    "sitemap": "無法擷取（12/19 重送，才 1 天，未滿 3 天不重送）",
-    "index_request": "美國詢價中文篇（12/18，第 3 天）網址檢查顯示「已要求建立索引」，不重送"
-   },
-   "line": "未檢查（本趟沒開 LINE 後台）",
-   "email_inquiry": 0
-  },
-  {
-   "d": "2026-12-21",
-   "read_at": "01:35",
-   "run": "12/20 22:00 那趟（12/21 01:34 才啟動，算 12/21）",
-   "site": {
-    "svfindstw": "0（01:35 讀，當天剛開始）",
-    "svfindstw-en": "0（01:35 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 2,
-    "svfindstw-en": 2
-   },
-   "yt": "停更（不讀）",
-   "gsc": {
-    "impr": 1,
-    "clicks": 0,
-    "pos": 10,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     }
-    },
-    "asof": "資料到 2026-12-18（28 天，沒有更新）",
-    "sitemap": "無法擷取（12/19 送出，第 2 天，未滿 3 天不重送）",
-    "index_request": "管路中文篇（12/19，第 3 天）網址審查：不在 Google 服務中；要求建立索引被擋「超過配額」，英文篇沒送，下一趟再送"
-   },
-   "line": "未檢查（chat.line.biz 要重新登入）",
-   "email_inquiry": 0
-  },
-  {
-   "d": "2026-12-21",
-   "read_at": "12:06",
-   "run": "12:00",
-   "site": {
-    "svfindstw": "2（12:06 讀，當天未過完）",
-    "svfindstw-en": "0（12:06 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 2,
-    "svfindstw-en": 2
-   },
-   "yt": "停更（不讀）",
-   "gsc": {
-    "impr": 1,
-    "clicks": 0,
-    "pos": 10,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     }
-    },
-    "asof": "資料到 2026-12-19（28 天）",
-    "google_indexed_pages": 1,
-    "google_not_indexed": 1,
-    "sitemap": "無法擷取（12/19 送出，第 3 天，明天仍無法擷取就重送）",
-    "index_request": "管路中英兩篇網址檢查：不在 Google 服務中、顯示『已要求建立索引』"
-   },
-   "indexnow": {
-    "d": "2026-12-21",
-    "urls": 6
-   },
-   "line": "未檢查（chat.line.biz 轉到登入頁）",
-   "email_inquiry": 0
-  },
-  {
-   "d": "2026-12-22",
-   "read_at": "05:50",
-   "run": "12/21 22:00 那趟（12/22 05:49 才啟動，算 12/22）",
-   "site": {
-    "svfindstw": "0（05:50 讀，當天剛開始）",
-    "svfindstw-en": "0（05:50 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 2,
-    "svfindstw-en": 0
-   },
-   "yt": "停更（不讀）",
-   "gsc": {
-    "impr": 1,
-    "clicks": 0,
-    "pos": 10,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     }
-    },
-    "asof": "資料到 2026-12-19（28 天，沒有更新）",
-    "sitemap": "無法擷取（12/19 送出滿 3 天）→ 12/22 重送，顯示『已成功提交』"
-   },
-   "indexnow": {
-    "d": "2026-12-22",
-    "urls": 5
-   },
-   "line": "未檢查（chat.line.biz 轉到登入頁）",
-   "email_inquiry": 0
-  },
-  {
-   "d": "2026-12-22",
-   "read_at": "13:58",
-   "run": "12:00（05:55 UTC 啟動）",
-   "site": {
-    "svfindstw": "0（13:58 讀，當天未過完）",
-    "svfindstw-en": "0（13:58 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 2,
-    "svfindstw-en": 0
-   },
-   "yt": "停更（不讀）",
-   "gsc": {
-    "impr": 1,
-    "clicks": 0,
-    "pos": 10,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     }
-    },
-    "asof": "資料到 2026-12-20（28 天）",
-    "sitemap": "12/22 重送後仍顯示『無法擷取』（同日，再等）"
-   },
-   "line": "未檢查",
-   "email_inquiry": 0,
-   "indexnow": {
-    "d": "2026-12-22",
-    "urls": 5
-   }
-  },
-  {
-   "d": "2026-12-23",
-   "read_at": "12:10",
-   "run": "12:00",
-   "site": {
-    "svfindstw": "1（12:10 讀，當天未過完）",
-    "svfindstw-en": "0（12:10 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 0,
-    "svfindstw-en": 0
-   },
-   "yt": "停更（不讀）",
-   "gsc": {
-    "impr": 2,
-    "clicks": 0,
-    "pos": 5.5,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     },
-     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 1
-     }
-    },
-    "asof": "資料到 2026-12-21（28 天）",
-    "sitemap": "12/22 重送，仍顯示『無法擷取』（第 1 天）",
-    "index_request": "食品包材中英兩篇：不在 Google 服務中，已要求建立索引"
-   },
-   "line": "未檢查（LINE 後台需要創辦人重新登入）",
-   "email_inquiry": 0,
-   "indexnow": {
-    "d": "2026-12-23",
-    "urls": 6
-   }
-  },
-  {
-   "d": "2026-12-24",
-   "read_at": "10:30",
-   "run": "10:23",
-   "site": {
-    "svfindstw": "1（10:30 讀，當天未過完）",
-    "svfindstw-en": "0（10:30 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 3,
-    "svfindstw-en": 2
-   },
-   "yt": "停更（不讀）",
-   "gsc": {
-    "impr": 2,
-    "clicks": 0,
-    "pos": 5.5,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     },
-     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 1
-     }
-    },
-    "asof": "資料到 2026-12-22（28 天）",
-    "indexed_pages": 3,
-    "sitemap": "12/22 重送，仍『無法擷取』（第 2 天）",
-    "inspect": {
-     "en-custom-wire-harness-cost-lead-time": "已編入索引",
-     "us-rfq-quote-response-time": "不在 Google 服務中（Google 無法辨識的網址，未偵測到 sitemap 或參照網頁）；要求建立索引被每日配額擋"
-    }
-   },
-   "line": "未檢查（要創辦人重新登入）",
-   "email_inquiry": "未查"
-  },
-  {
-   "d": "2026-12-25",
-   "read_at": "10:35",
-   "run": "10:23",
-   "site": {
-    "svfindstw": "0（10:35 讀，當天未過完）",
-    "svfindstw-en": "0（10:35 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 3,
-    "svfindstw-en": 0
-   },
-   "site_7d": {
-    "d": "12/18–12/24",
-    "zh": 15,
-    "en": 6,
-    "total": 21,
-    "prev_7d_total": "45（12/11–12/17 有記錄的天數）",
-    "trend": "↓"
-   },
-   "yt": "本站排程不碰（12/26 起由 YT 新風格排程做，RULES 第四十三節）",
-   "gsc": {
-    "impr": 2,
-    "clicks": 0,
-    "pos": 5.5,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 10
-     },
-     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 1
-     }
-    },
-    "asof": "資料到 2026-12-22（28 天；來源：SEO 官方資料試算表，第四十五節）",
-    "indexed_pages": 5,
-    "indexed_list": [
-     "/",
-     "/a/custom-wire-harness-cost-lead-time.html",
-     "/a/en-custom-wire-harness-cost-lead-time.html",
-     "/a/moq-shelf-life-quote-ai-planning.html",
-     "/a/en-moq-shelf-life-quote-ai-planning.html"
-    ],
-    "sitemap": "12/25 重送（12/22 那次滿 3 天仍『無法擷取』）",
-    "index_request": "已要求建立索引：taiwan-drone-parts-us-orders（中）、us-rfq-quote-response-time（中）；今天本站 2 頁額度用完"
-   },
-   "line": "未檢查（LINE 後台轉登入頁，要創辦人重新登入）",
-   "email_inquiry": 0
-  },
-  {
-   "d": "2026-12-26",
-   "read_at": "13:00",
-   "run": "10:23（12:59 才啟動）",
-   "site": {
-    "svfindstw": "0（13:00 讀，當天未過完）",
-    "svfindstw-en": "0（13:00 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 9,
-    "svfindstw-en": 8
-   },
-   "site_7d": {
-    "d": "12/19–12/25",
-    "zh": 22,
-    "en": 12,
-    "total": 34,
-    "prev_7d_total": "49（12/12–12/18 有記錄的天數）",
-    "trend": "↓"
-   },
-   "yt": "停更",
-   "gsc": {
-    "impr": 2,
-    "clicks": 0,
-    "pos": 5.5,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 10
-     },
-     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 1
-     }
-    },
-    "asof": "資料到 2026-12-23（28 天；SEO 官方資料試算表）",
-    "indexed_pages": 5,
-    "sitemap": "等待中，上次讀取：從未（12/25 重送）",
-    "index_request": "已要求建立索引：ai-operator-existing-equipment-permissions（中、英）；Aleph 中文早已送過（顯示『已要求建立索引』），Aleph 英文狀態待確認"
-   },
-   "line": "未檢查（要創辦人重新登入）",
-   "email_inquiry": 0
-  },
-  {
-   "d": "2026-12-27",
-   "read_at": "11:00",
-   "run": "10:23（10:54 啟動）",
-   "site": {
-    "svfindstw": "0（11:00 讀，當天未過完）",
-    "svfindstw-en": "0（11:00 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 5,
-    "svfindstw-en": 3
-   },
-   "site_7d": {
-    "d": "12/20–12/26",
-    "zh": 24,
-    "en": 15,
-    "total": 39,
-    "prev_7d_total": "52（12/13–12/19 有記錄的天數）",
-    "trend": "↓"
-   },
-   "yt": "停更",
-   "gsc": {
-    "impr": 2,
-    "clicks": 0,
-    "pos": 5.5,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 10
-     },
-     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 1
-     }
-    },
-    "asof": "資料到 2026-12-24（28 天 11/27–12/24；SEO 官方資料試算表）",
-    "indexed_pages": 9,
-    "indexed_list": [
-     "/",
-     "/a/custom-wire-harness-cost-lead-time.html",
-     "/a/en-custom-wire-harness-cost-lead-time.html",
-     "/a/moq-shelf-life-quote-ai-planning.html",
-     "/a/en-moq-shelf-life-quote-ai-planning.html",
-     "/a/us-rfq-quote-response-time.html",
-     "/a/en-us-rfq-quote-response-time.html",
-     "/a/ai-operator-existing-equipment-permissions.html",
-     "/a/en-ai-operator-existing-equipment-permissions.html"
-    ],
-    "sitemap": "等待中，上次讀取：從未（12/25 重送）",
-    "index_request": "網址審查：a/、Aleph 英文、無人機英文、en.html 都還沒要求過（12/26 記錄有誤）；en.html 按『要求建立索引』跳『超過配額』（帳號共用配額已被前面排程用完），今天 0 頁送出"
-   },
-   "line": "未檢查（LINE 後台轉登入頁，要創辦人重新登入）",
-   "email_inquiry": 0,
-   "agents_inbound": "未檢查（站上無智能體入口紀錄）"
-  },
-  {
-   "d": "2026-12-28",
-   "read_at": "10:49",
-   "run": "10:40",
-   "site": {
-    "svfindstw": "1（10:49 讀，當天未過完）",
-    "svfindstw-en": "1（10:49 讀）"
-   },
-   "site_prev_day": {
-    "svfindstw": 3,
-    "svfindstw-en": 2
-   },
-   "site_7d": {
-    "d": "12/21–12/27（沒有記錄的日子不補 0）",
-    "zh": 25,
-    "en": 15,
-    "total": 40,
-    "prev_7d_total": null,
-    "trend": null
-   },
-   "gsc": {
-    "impr": 3,
-    "clicks": 0,
-    "pos": 5.0,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 10
-     },
-     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 1
-     },
-     "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html": {
-      "impr": 1,
-      "clicks": 0,
-      "pos": 4
-     }
-    },
-    "asof": "資料到 2026-12-25（28 天 11/28–12/25；SEO 官方資料試算表）",
-    "indexed_pages": 9,
-    "sitemap": "等待中，上次讀取：從未",
-    "index_request": "12/28 已要求建立索引：/ 和 /en.html（本站今天 2 頁用完）"
-   },
-   "line": "未檢查（LINE 後台轉到登入頁，要創辦人重新登入）",
-   "email_inquiry": 0,
-   "email_note": "b2blinktw 信箱 3 天內只有 1 封 Google 安全性快訊"
-  },
-  {
-   "d": "2026-12-29",
-   "read_at": "10:47",
-   "run": "10:40",
-   "site": {
-    "svfindstw": "1（10:46 讀，當天未過完）",
-    "svfindstw-en": null
-   },
-   "site_prev_day": {
-    "svfindstw": 4,
-    "svfindstw-en": 4
-   },
-   "gsc": {
-    "impr": 4,
-    "clicks": 0,
-    "pos": 5.8,
-    "pages": {
-     "https://sv-finds-tw.github.io/": {
-      "impr": 1,
-      "clicks": 0
-     },
-     "https://sv-finds-tw.github.io/en.html": {
-      "impr": 1,
-      "clicks": 0
-     },
-     "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
-      "impr": 1,
-      "clicks": 0
-     },
-     "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html": {
-      "impr": 1,
-      "clicks": 0
-     }
-    },
-    "asof": "Search Console 28 天，圖表到 2026-12-27",
-    "indexed_pages": 9,
-    "indexed_asof": "2026-12-25",
-    "sitemap": "未檢查",
-    "index_request": "0 頁：中文換帳號文章按『要求建立索引』跳『超過配額』（帳號共用）；英文版沒再試"
-   },
-   "yt_views": {
-    "at": "10:47",
-    "Vhf_bLqJKcU": 30,
-    "Xxp1HydP9vo": 108,
-    "rJX7IAjOfrA": 98,
-    "FVY8Uple-0I": 63,
-    "H457uL9THxU": 157,
-    "TQAloxMM1NU": 167
-   },
-   "line": "未檢查（這一趟沒有打開 LINE 後台）",
-   "email_inquiry": 0,
-   "email_note": "b2blinktw 收件匣搜尋 3 天內：0 封"
-  }
- ],
- "gate": {
-  "passed": false,
-  "site_days_over_1000": 0,
-  "target": "網站每天 ≥1,000 連續 7 天（YT 停更，只看網站）",
-  "best_site_day": 27,
-  "note": "2026-12-18 起只看網站",
-  "last_check": "2026-12-27"
- },
- "run": [
-  {
-   "d": "2026-12-16",
-   "t": "12:00",
-   "ok": false,
-   "why": "中文 1 支已公開＋音樂；中文 B、英文 A/B 被 YouTube『已達每日上傳數量上限』擋住"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "22:00（延到 12/17 09:09 才啟動）",
-   "ok": false,
-   "why": "文章中英已上線；中文 B、英文 A/B 重試仍被 YouTube 每日上傳上限擋住"
-  },
-  {
-   "d": "2026-12-17",
-   "t": "12:00",
-   "ok": false,
-   "why": "只缺中文線束 B 版：中文頻道當天已發 2 支新片，第 3 支被「已達每日上傳數量上限」擋住。其餘都完成：中英文章、中文 2 支、英文 4 支，6 支都已加音樂並重開編輯器確認"
-  },
-  {
-   "d": "2026-12-18",
-   "t": "12:00",
-   "ok": true,
-   "why": "中英新文章上線（美國詢價要多快回）；YT 停更不算"
-  },
-  {
-   "d": "2026-12-19",
-   "t": "12:00（09:07 啟動）",
-   "ok": true,
-   "why": "中英新文章上線（Autofac 管路）；YT 停更不算。未辯論：自動模式擋下 Gemini、Grok"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "22:00 那趟（12/20 07:02 才啟動）",
-   "ok": true,
-   "why": "中英新文章上線（怎麼讓買方的 AI 找得到你的工廠）；YT 停更不算。未完整辯論：只有 ChatGPT"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "12:00",
-   "ok": true,
-   "why": "中英新文章上線（AI 生產平台怎麼挑代工廠／assemblean）；今天 07:02 那趟也已有一組中英文章；YT 停更不算。未完整辯論：只問 ChatGPT 1 輪"
-  },
-  {
-   "d": "2026-12-21",
-   "t": "12/20 22:00 那趟（12/21 01:34 才啟動）",
-   "ok": true,
-   "why": "中英新文章上線（食品包材代工廠報價要寫哪些數字／OAASIS）；YT 停更不算。未完整辯論：只有 Gemini 2 輪"
-  },
-  {
-   "d": "2026-12-21",
-   "t": "12:00",
-   "ok": true,
-   "why": "中英新文章上線（工廠可以賣機器人訓練資料嗎／Aktoria）；YT 停更不算。辯論 Gemini＋Grok 2 輪，ChatGPT 有別項目草稿沒用"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "12/21 22:00 那趟（12/22 05:49 才啟動）",
-   "ok": true,
-   "why": "中英新文章上線（台灣無人機零件廠怎麼接美國訂單／Bloom＋Green UAS）；YT 停更不算。未辯論：Gemini 送不出"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "12:00（13:55 啟動）",
-   "ok": true,
-   "why": "中英新文章上線（化工廠導入 AI 能少停機多少／Aleph）；YT 停更不算。辯論只有 ChatGPT 1 輪"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "12:00",
-   "ok": true,
-   "why": "中英新文章上線（工廠舊設備能讓 AI 直接操作嗎／Minoic）；YT 停更不算。辯論只有 ChatGPT 1 輪"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:23",
-   "ok": true,
-   "why": "新創已查（72 小時內沒有符合的新創）；SEO B 類：首頁加全部文章連結（本週第 2 頁）；YT 停更不算"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "10:23",
-   "ok": true,
-   "why": "新創已查（72 小時內沒有符合的新創）；SEO B：本週已改滿 2 頁，今天只做收錄（2 頁要求建立索引＋sitemap 重送）；YT 不在本排程"
-  },
-  {
-   "d": "2026-12-26",
-   "t": "10:23（12:59 才啟動）",
-   "ok": true,
-   "why": "新創已查（72 小時內沒有新的符合條件）；SEO B：本週已改滿 2 頁（12/23、12/24），今天不改；YT 停更不算"
-  },
-  {
-   "d": "2026-12-27",
-   "t": "10:23（10:54 啟動）",
-   "ok": true,
-   "why": "新創已查（72 小時內沒有符合條件的）；SEO B 本週（12/21–12/27）已改滿 2 頁，今天不改；YT 停更不算"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "10:40",
-   "ok": true,
-   "why": "新創、公開站、內部雷達、LINE 按鈕都做了；影片由 14:40 那趟做"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "14:40",
-   "ok": true,
-   "why": "3 個頻道今天、明天各 1 支都排好；cases.js 加台中假老闆案例"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "16:40",
-   "ok": true,
-   "why": "補漏：3 個頻道今天、明天都已排定；換掉 4 支開頭沒聲音的歌"
-  }
- ],
- "log": [
-  {
-   "d": "2026-12-16",
-   "done": "開站（首頁、英文頁、追蹤頁 13 家新創）、Search Console 驗證＋sitemap、中文頻道與第 1 支 Shorts＋音樂",
-   "stuck": "頭像等創辦人確認",
-   "next": "第一篇 SEO 文章、zh B 版、英文頻道",
-   "fix": "音樂選『不需註明出處』的歌，避免每支都要加出處"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "12:00",
-   "done": "中英第一篇 SEO 文章、文章目錄、首頁頁尾連結；新增 JISHIN（14 家）；Vision Lab 團隊 8→25 人並補上合作工廠收入；中文 Shorts A 公開並加音樂；中英頻道橫幅重新上傳（之前沒有存進去）；影片範本台灣圖改成工廠圖（Vision Lab 工廠主要在中國、印度，避免誤會）",
-   "stuck": "英文頻道『已達每日上傳數量上限』；12 點多個排程同時切換同一個 YouTube 帳號，頻道一直被切走；內建瀏覽器視窗數量滿了",
-   "next": "有上傳額度後補中文 B、英文 A/B（都要加音樂）",
-   "fix": "登記 LINE 連結修好（原本訊息前面會多出 text= 字樣；改前造訪 24、登記數看不到）；旁觀建議採用：文章第一段加『錄之前確認畫面沒有客戶名、圖面和機台設定』。不收：Aktoria（約 50 人）、RMFG（累計逾 1,000 萬美元）超過條件"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "22:00（12/17 09:09 補跑）",
-   "done": "重新產生並自檢中文 B、英文 A/B 三支影片；兩個頻道各試傳 1 次；讀回造訪、觀看、Search Console、詢問信",
-   "stuck": "兩個頻道仍在每日上傳上限內；22:00 排程晚了約 11 小時啟動",
-   "next": "12/17 約 12:45 後先補 3 支（各加音樂），再做當天新題",
-   "fix": "做新題改範本前先把這三支傳完，避免舊版被蓋掉"
-  },
-  {
-   "d": "2026-12-17",
-   "t": "12:00",
-   "done": "中英文章（線束打樣價格與交期）；新增 Loombotic、Rapidflare、Flexxbotics（17 家）；補上 12/16 欠的中文 B、英文 A、英文 B，以及今天線束題的中文 A、英文 A/B",
-   "stuck": "中文頻道每日上傳上限（今天傳 2 支就滿）；切換頻道要用真的滑鼠點，頁面程式點常常沒切成",
-   "next": "22:00 補中文線束 B；12/18 比線束 A 和 B；12/19 看文章與 sitemap 是否被收錄，沒有就要求建立索引、重送",
-   "fix": "旁觀建議採用：英文第一段加「把規格寄來，我們幫忙找台灣工廠」；影片開頭試「對手不做什麼」（改前中文每支約 11 次、英文 97 次）。不收：Aktoria（約 50 人）、assemblean（35 人且 A 輪 1,750 萬歐元，德國，對標為主）。加音樂可以不用篩選：歌曲列的授權標示寫「YouTube 音樂庫授權」就不需註明出處。早期訊號：英文線束 A（問價錢＋價格長條）約 75 分鐘 159 次，超過昨天那支 24 小時的 97 次；下一題優先做「多少錢、多久」這種問句"
-  },
-  {
-   "d": "2026-12-18",
-   "t": "12:00",
-   "done": "YT 停更後第一趟：清掉 queue 的影片項目；量造訪與 Search Console；12/16 兩篇要求建立索引；新增 Uptool、Nexus Additive（19 家）；ChatGPT＋Gemini 辯論 3 輪後寫中英文章；首頁頁尾加最新文章連結（改前 12/17 造訪中文 3、英文 9）",
-   "stuck": "Grok 免費額度用完（Free tier limit reached），辯論只有兩家；sitemap 仍「無法擷取」",
-   "next": "12/19 看 sitemap，仍無法擷取就重送；12/19 比首頁頁尾改動前後造訪；12/20 線束兩篇滿 3 天，0 曝光就要求建立索引",
-   "fix": "旁觀建議採用：中文第一步加「指定一個人每天 14:00 看美國信、17:00 前回完」；英文第一段講清楚隔天早上拿到的是價格或缺件清單。不收：Persim Labs、Reflection Robotics（種子輪 1,200 萬美元，超過累計 1,000 萬）"
-  },
-  {
-   "d": "2026-12-19",
-   "t": "12:00",
-   "done": "量造訪（12/18 中文 2、英文 2）與 Search Console（資料到 12/17，曝光 1）；sitemap 重送；新增 Autofac（20 家）；中英文章《美國新創自己蓋管路工廠，台灣彎管廠還能接什麼單？》；首頁主按鈕改「免費 LINE 登記，有新創找就通知」（改前 12/18 中文造訪 2、LINE 登記 0）",
-   "stuck": "要求建立索引顯示超過配額；Gemini、Grok 被自動模式擋下，未辯論",
-   "next": "12/20 比首頁按鈕改動前後造訪；12/20 補送線束兩篇索引；12/22 本篇滿 3 天看曝光；12/23 12/16 兩篇滿 7 天，若仍 0 曝光換主題方向",
-   "fix": "旁觀建議採用：英文第一段結尾改成寫明要寄材質、外徑、數量、測試壓力。不採用：車縫廠看不懂彎管文（文章本來就分類別，首頁已有工廠類別選擇）。12/18 首頁頁尾加最新文章連結後，造訪中文 3→2、英文 9→2，沒有幫助。不收：Vertical（種子輪 1,500 萬美元超過累計 1,000 萬）、Minoic（礦場與採石，和台灣中小工廠距離遠）"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "07:02",
-   "done": "量造訪（12/19 中文 3、英文 0）與 Search Console（資料仍到 12/17）；線束兩篇要求建立索引成功；新增 OAASIS（21 家）；中英文章《買方用 AI 找供應商，怎麼讓 AI 找得到你的工廠？》；英文首頁主按鈕改「Get a Taiwan factory shortlist」（改前 12/19 英文造訪 0）",
-   "stuck": "LINE 官方帳號後台要重新登入，聊天室未檢查；只有 ChatGPT 辯論；ChatGPT 輸入框殘留別的排程草稿，第一次送出混了兩題，已開新對話重問",
-   "next": "12/21 比英文按鈕改動前後造訪與 Email；12/21 比中文按鈕（12/19 改）前後：12/18 中文 2→12/19 3；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/22 管路兩篇滿 3 天看曝光",
-   "fix": "旁觀建議採用：中文第一段減少數字（拿掉 48%）；英文第一段寫明要工廠一頁規格（材質、公差、MOQ、交期）；英文文末按鈕改「Request a factory shortlist」。不採用：中文標題改成車縫用語（文章對象含 CNC、扣件、電子，標題保留搜尋問句）。不收：KRISTIN COMPANY（B 輪，鞋業 AI，12/18）、Aktoria Robotics（12/15 宣布超過 72 小時，報導沒提工廠）、Grip（廢棄物分揀，和工廠距離遠）、Copley（B2B 行銷）、Kara（晶片散熱材料）"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "12:00",
-   "done": "量造訪（12/20 到中午中文 2、英文 2）與 Search Console（資料到 12/18，28 天曝光 1）；新增 assemblean（22 家，A 輪 1,750 萬歐元，12/15 宣布，超過 72 小時但前幾趟沒收）；中英文章《AI 生產平台怎麼挑代工廠？》；首頁與英文首頁頁尾「最新」連結改到今天文章（改前：中文頁尾連 12/18 詢價文；12/19 中文造訪 3、英文 0）；Gmail 無 SV Finds Taiwan 新信",
-   "stuck": "72 小時內沒找到新的符合條件新創（Sablefell 資安、Valency 出版等不相關）；Gemini、Grok 沒開；LINE 後台沒檢查",
-   "next": "12/21 比頁尾改動前後造訪；12/21 比英文按鈕（12/20 07:02 改）；12/22 管路兩篇滿 3 天看曝光；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向",
-   "fix": "旁觀建議採用：報價分項後再附 100／500／1,000 件三段價（中英都加）。不採用：英文標題加 Taiwan contract manufacturing（文章主角是德國平台，硬加會文不對題）；首屏放 MOQ／ISO（這是新創文章，不是工廠頁）。"
-  },
-  {
-   "d": "2026-12-21",
-   "t": "01:34",
-   "done": "量造訪（12/20 全天中文 2、英文 2）與 Search Console（仍到 12/18）；72 小時內沒有新的符合條件新創；寫中英文章《品牌用 AI 排採購，食品包材代工廠報價要寫哪些數字？》（OAASIS）；首頁與英文首頁頁尾「最新」連到今天文章（改前：12/20 中文 2、英文 2）；Gmail 無 SV Finds Taiwan 新信",
-   "stuck": "要求建立索引超過配額；LINE 後台要重新登入（創辦人）；Grok 送出被自動模式擋；ChatGPT 輸入框有別項目的草稿",
-   "next": "12/22 送管路兩篇與今天中文篇的索引；12/22 管路兩篇看曝光；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/22 sitemap 滿 3 天仍無法擷取就重送",
-   "fix": "旁觀建議採用：英文首段把 20–30% 標成公司自己的數字；分級報價加幣別與交貨條件（美元、FOB 基隆）。不採用：中文標題改成「客人下 300 件怎麼分級」（失去搜尋問句關鍵字）、首段不提 OAASIS。",
-   "note": "不收：Minoic Intelligence（12/17，採石場與礦場 AI，和台灣中小工廠遠）、Vertical（種子輪 1,500 萬美元超過門檻）、Catharos（種子輪 6,800 萬美元）、Lore Space（太空）"
-  },
-  {
-   "d": "2026-12-21",
-   "t": "12:00",
-   "done": "量造訪（12/21 到中午中文 2、英文 0；12/20 中 2 英 2）與 Search Console（資料到 12/19，28 天曝光 1，Google 已編入 1 頁）；新增 Aktoria Robotics（23 家；種子輪 600 萬美元但約 50 人，列『中』）；中英文章《工廠可以賣機器人訓練資料嗎？》；文章產生器加入署名行與 Person 作者（第二十六節），之後重跑不會蓋掉署名；首頁與英文首頁頁尾『最新』改連今天文章（改前：12/21 到中午中 2、英 0）；IndexNow 送 6 個網址；追蹤文件加 Aktoria 一列；Gmail 無 SV Finds Taiwan 新信",
-   "stuck": "LINE 後台要重新登入（創辦人）；ChatGPT 有別項目未送出的草稿，沒用；英文文章手機第 1 站多 6px（舊文最多 236px，可接受）",
-   "next": "12/22 sitemap 仍無法擷取就重送；12/22 比頁尾改動前後造訪；12/23 12/16 兩篇滿 7 天，仍 0 曝光就換主題方向；12/23 食品包材兩篇滿 3 天看曝光",
-   "fix": "旁觀建議採用：第一段 15–30% 標明是資料商 DexSet 的估算；第 2 步加車縫廠要遮版型、未上市款與布標。不採用：中文標題改成『車縫廠也能賣…』（縮小搜尋範圍）；英文補單價（沒有公開收購價，不估）。"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "05:49",
-   "done": "量造訪（12/21 全天中文 2、英文 0）與 Search Console（仍到 12/19，曝光 1）；sitemap 滿 3 天無法擷取→重送成功；72 小時內沒有新的符合條件新創；中英文章《台灣無人機零件廠怎麼接美國訂單？》（Bloom＋工研院 Green UAS）；data.js Bloom 加一筆紀錄、最新動態加今天文章；首頁與英文首頁頁尾『最新』改連今天文章（改前：12/21 中 2、英 0）；IndexNow 送 5 個網址；Gmail 無 SV Finds Taiwan 新信",
-   "stuck": "Gemini 送出沒有反應（未辯論）；LINE 後台要重新登入（創辦人）；英文文章手機第 1 站多 51px（卡片內捲動，可接受）",
-   "next": "12/23 比頁尾改動前後造訪；12/23 12/16 兩篇滿 7 天看曝光；12/23 食品包材兩篇滿 3 天看曝光；12/25 無人機兩篇滿 3 天",
-   "fix": "旁觀建議採用：第 1 步改成可直接套用的料源清單欄位（料號、供應商、製造國、含不含中國料、證明文件、替代來源），中英都改。不採用：開頭改車縫例子（文章對象是零件廠，硬改會文不對題）；補原始來源連結（已每段附來源）。",
-   "note": "不收：Vertical（種子輪 1,500 萬美元超過門檻）、Solid（一般企業 AI）、PulpoSemi（晶片設計、1,050 萬美元）、Zabidou（8 月舊聞）"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "12:00",
-   "done": "量造訪（12/21 中 2 英 0；12/22 到 13:58 中 0 英 0）與 Search Console（到 12/20，曝光 1）；新增 Aleph（24 家）；中英文章《化工廠導入 AI 能少停機多少？》；首頁與英文首頁頁尾『最新』改連今天文章（改前 12/21 中 2、英 0）；IndexNow 送 5 個網址；Gmail 無 SV Finds Taiwan 新信；上線 9 檔 SHA-256 全部相符",
-   "stuck": "LINE 後台本趟未檢查（上趟轉登入頁，要創辦人重新登入）",
-   "next": "12/23 比頁尾改動前後造訪；12/23 12/16 兩篇滿 7 天看曝光；12/23 食品包材兩篇滿 3 天；12/25 無人機、Aleph 兩篇滿 3 天",
-   "fix": "旁觀建議採用：英文結尾加可直接引用的一句『試點前向工廠要這三個基準』並列 NDA。不採用：改用車縫廠例子與每件工時（本文對象是製程廠）。",
-   "note": "不收：Persim Labs（種子輪 1,200 萬美元超過門檻、12/16 已過 72 小時）、Vound AI（12/9 舊聞）、Farmevo（農業遙測、2025 舊聞）"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "12:00",
-   "done": "量造訪（12/22 全天中 0 英 0；12/23 到 12:10 中 1 英 0）與 Search Console（到 12/21，28 天曝光 2：首頁 1、線束中文 1 排名 1）；食品包材中英兩篇要求建立索引；新增 Minoic Intelligence（25 家）；中英文章《工廠舊設備能讓 AI 直接操作嗎？》；文章產生器補 og:image、twitter:card、Article image 與 citation（第三十一、三十二節）；改一件事：線束中文篇標題與描述（🟡），改前 28 天曝光 1、點擊 0；首頁與英文首頁頁尾『最新』改連今天文章；Gmail 無 SV Finds Taiwan 新信；IndexNow 送 6 個網址；上線 11 檔 SHA-256 全部相符；追蹤文件加 Minoic 一列",
-   "stuck": "LINE 後台未檢查（要創辦人重新登入）",
-   "next": "12/24 比線束改標題前後；12/25 無人機、Aleph 兩篇滿 3 天；12/25 sitemap 滿 3 天；12/26 Minoic 兩篇滿 3 天",
-   "fix": "旁觀建議採用：車縫廠二代『叫停與退回手動的步驟貼在機台旁』、矽谷創辦人『升級成動手前先在建議級記錄被否決幾次』，中英第 3、4 步已改。不採用：補每台設備付費客戶與回收期（報導沒有，不估）。12/16 影片授權兩篇滿 7 天 0 曝光→🔴，『工廠影片授權收入』方向暫停往下寫。",
-   "note": "不收：Persim Labs（種子 1,200 萬美元超過門檻）、Vertical（1,500 萬）、Nexus Additive（已收）；Minoic 12/17 出關、FinSMEs 12/21 報導在 72 小時內"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "10:23",
-   "done": "量造訪（12/23 全天中 3 英 2；12/24 到 10:30 中 1 英 0）與 Search Console（到 12/22，28 天曝光 2，已編入 3 頁）；網址審查：英文線束篇已編入、中文詢價篇未編入（要求建立索引被配額擋）；72 小時內沒有新的符合條件新創；SEO B：首頁與英文首頁『新創總表』彈窗加全部文章連結（facts.js）；sitemap 首頁 lastmod 12/24；IndexNow 2 個網址",
-   "stuck": "Google 要求建立索引今日配額已滿；LINE 後台未檢查（要創辦人重新登入）",
-   "next": "12/25 無人機、Aleph 滿 3 天；12/25 sitemap 滿 3 天再重送；12/25 中文詢價篇要求建立索引；12/26 Minoic；12/31 比收錄頁數",
-   "fix": "旁觀建議：連結藏在彈窗、多數訪客看不到→本次目的是讓 Google 爬得到，不移到首屏（版面大改要創辦人確認）；每篇補一行數字摘要、分『給工廠主／給客戶』兩組→記下，鎖 14 天後再考慮。",
-   "note": "不收：Artly（累計 2,300 萬美元、咖啡機器人、12/17）、Flexxbotics（12/16，已收）、Physicl（模擬資料，非工廠）、Isomorph（印度企業 AI）"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "10:23",
-   "done": "量造訪（12/24 全天中 3 英 0；12/25 到 10:35 中 0 英 0；7 天 21 人 ↓）與 Search Console（讀官方資料試算表，到 12/22，28 天曝光 2，已編入 5 頁＝首頁、線束中英、包材中英）；要求建立索引：無人機中文、詢價中文；sitemap 重送；Gmail 3 天內無 SV Finds Taiwan 來信；72 小時內沒有新的符合條件新創；網站檔案今天沒改（不需上線、不送 IndexNow）",
-   "stuck": "LINE 後台要創辦人重新登入",
-   "next": "12/26 Aleph 中英要求建立索引、Minoic 滿 3 天；12/28 sitemap；12/28 週一新的一週可再改 1–2 頁；12/31 比收錄頁數",
-   "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比），造訪太少隔天比不出差別",
-   "note": "不收：Kintai（€2.5 億）、Persim Labs（1,200 萬美元超過門檻）、Vertical（1,500 萬）、Vound AI（1,500 萬、12/9）、Manudata.ai（印度，查不到募資新聞與日期）"
-  },
-  {
-   "d": "2026-12-26",
-   "t": "10:23",
-   "done": "量造訪（12/25 全天中 9 英 8；12/26 到 13:00 中 0 英 0；7 天 34 人 ↓）與 Search Console（試算表，到 12/23，28 天曝光 2、點擊 0，已編入 5 頁，sitemap 等待中）；Minoic 中英兩篇要求建立索引（本站今天 2 頁額度用完）；Gmail 3 天內無 SV Finds Taiwan 來信；72 小時內沒有新的符合條件新創；SEO B 本週已改 2 頁，今天不改；網站檔案沒改（不需上線、不送 IndexNow）",
-   "stuck": "LINE 後台要創辦人重新登入",
-   "next": "12/27 確認 Aleph 英文、送無人機／詢價英文；12/28 sitemap、新的一週可改 1–2 頁；12/31 比收錄頁數",
-   "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比）",
-   "note": "不收：Aktoria Robotics（種子 600 萬美元，12/15–16 發布，超過 72 小時，且已在追蹤）、Westmag（A 輪 8,000 萬美元）、Tera AI（定位軟體，非三類主題）、Dynolt（自有工廠的充電樁廠）、Syntro（硬體採購 AI，查不到募資金額與日期）"
-  },
-  {
-   "d": "2026-12-27",
-   "t": "10:23（10:54 啟動）",
-   "done": "量造訪（12/26 全天中 5 英 3；12/27 到 11:00 中 0 英 0；7 天 39 人 ↓）與 Search Console（試算表，到 12/24，28 天曝光 2、點擊 0，已編入 9 頁＝多了詢價中英、Minoic 中英）；Gmail 3 天內無 SV Finds Taiwan 來信；72 小時內沒有新的符合條件新創；SEO B 本週已改 2 頁，今天不改；網站檔案沒改（不需上線、不送 IndexNow）",
-   "stuck": "Google 要求建立索引超過配額（帳號共用）；LINE 後台要創辦人重新登入",
-   "next": "12/28 a/ 與 en.html 要求建立索引、sitemap 滿 3 天、新的一週可改 1–2 頁；12/31 比收錄頁數",
-   "fix": "改一件事今天不做：12/24 首頁連結改動還在觀察（12/31 比）；更正 12/26 紀錄：Aleph 英文、無人機英文其實還沒送過（之前把頁面上隱藏的『已要求』字樣看成狀態）",
-   "note": "不收：Maxinsights（種子 3,000 萬美元，超過 1,000 萬門檻）、LatentWorlds（種子 3,100 萬，12/9）、Rapidflare（12/15，超過 72 小時）、Foundry Robotics（12/24 債務融資 4,000 萬，自建工廠）、Cenotian（機器人專案融資，日期與金額未查到）"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "10:40",
-   "done": "新創：72 小時內沒有新的近身募資；補收 Saudara AI、Tenkara（公開站 27 家，內部雷達另加 Andustry）；網站：cases.js 換匯款帳號加新加坡石化公司 1,280 萬美元（2026-10，全數追回），換掉台灣鮮魚商 66 萬；9 檔上線 SHA-256 相符；IndexNow 送 5 個網址",
-   "stuck": "LINE 後台未檢查（要創辦人重新登入）",
-   "next": "12/29 比首頁破綻全點完後的 LINE 按鈕有沒有帶來訊息；收錄送兩篇換帳號文章；12/29 影片可用這個授權書案例或照計畫做假冒老闆",
-   "fix": "改一件拉 LINE 的事：中文首頁把一封信的破綻全部點完後，右下按鈕從『看案例和查法』變成『收過這種信？LINE 問』，訊息先填好類型。改前：LINE 登記 0 家（12/28 後台未檢查，沿用上次數字），按鈕點擊沒有量",
-   "note": "SEO B：整站 12/28 清晨才改版，今天不再改標題或舊文章；不收 H2Corporation（A 輪 23 億日圓、建設估價）、Mujin、Orboh（廢棄物分選，只記在內部雷達）"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "14:40",
-   "done": "中英各 2 支 Shorts 排定（12/28、12/29 20:00）；cases.js 假老闆叫匯款加台中 44 萬美元（2026-03，沒匯出），5 個案例；首頁、追蹤頁文字版重做上線",
-   "stuck": "音樂庫的歌會蓋掉影片原本配樂，明天幾支開頭可能有 0.5–1 秒沒聲音，16:40 再看",
-   "next": "16:40 看音樂波形；12/30 影片做假買家騙貨",
-   "fix": "影片學到：標題寫公司名加金額或用 Which 開頭的觀看較多；選歌要選第 0 秒就有聲音的"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "16:40",
-   "done": "核對 Studio：3 個頻道 12/28、12/29 各 1 支都是已排定；4 支換歌並重開看過波形；友達那支說明錯字改好",
-   "stuck": "LINE 後台未檢查（要創辦人重新登入）",
-   "next": "12/29 10:40 收錄送兩篇換帳號文章；14:40 做 12/30 的片（中文：假買家騙貨）",
-   "fix": "影片學到：Retro、Sunny Travel、Local Elevator、Jazz In Paris 開頭會空 0.45 到 2.5 秒，不要直接用；Statement、Eyes of Glory、Above and Beyond、Sugar Zone 開頭就有聲音。編輯器會新舊波形輪流給，要重開到看見新歌才算數",
-   "note": "互動：英文頻道線材報價那支（H457uL9THxU）有 @WiringHarnessFactory-b2b 留言，建議先買 1 條試裝再下批量，留言由『有人找你』那趟回。觀看 16:55：中文最新一支 63、英文最新一支 172、買來的長出來的最新一支 169"
-  },
-  {
-   "d": "2026-12-29",
-   "t": "10:40",
-   "done": "新創：內部雷達加 OpenGraph Labs（前種子 325 萬美元）；網站：cases.js 假買家加彰化地院判決案（23 家供應商、1,768 萬台幣），現在 5 個；7 檔上線 SHA-256 相符；IndexNow 送 / 和 /track.html",
-   "stuck": "Google 要求建立索引超過配額（帳號共用），兩篇換帳號文章都還沒送；LINE 後台未檢查",
-   "next": "14:40 做 12/30 的片：中文假買家騙貨用同一個案例（1,768 萬、23 家，標題放損失金額；最慘一家 264 萬；報導沒寫有沒有追回，不可說追不回）；明天先送換帳號中英兩篇收錄",
-   "fix": "改一件拉 LINE 的事：追蹤頁的『用 LINE 問』改成照題目問（這封信是真的嗎？／這個買家是真的嗎？…LINE 問）。改前：LINE 登記 0 家（沿用舊數字，未重查），按鈕點擊沒有量",
-   "note": "SEO B：28 天曝光 4、點擊 0，每頁只有 1 次，整站 12/28 才改版，今天不改舊頁。data.js 照 V3 每週一才更新，OpenGraph Labs 排 2027-01-04 加進公開站。候選案例：奈米醫材美國子公司 142.5 萬美元（2025-09 重大訊息，已被提領），下次可換進換匯款帳號"
-  }
- ],
- "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
- "seo_edits": [
-  {
-   "d": "2026-12-23",
-   "url": "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html",
-   "w": "改標題與描述（12/23 記在『改一件事』，補記）",
-   "b": {
-    "impr": 1,
-    "clicks": 0,
-    "pos": 1
-   },
-   "due": "2027-01-06"
-  },
-  {
-   "d": "2026-12-24",
-   "url": "https://sv-finds-tw.github.io/ ＋ /en.html",
-   "w": "首頁『新創總表』彈窗加『全部文章』純 HTML 連結（中 11 篇、英 11 篇），改 facts.js 產生器；讓 Google 從已收錄的首頁找到還沒收錄的文章",
-   "b": {
-    "impr": 1,
-    "clicks": 0,
-    "pos": 10,
-    "google_indexed_pages": 3
-   },
-   "due": "2027-01-07"
-  }
- ]
 }
