@@ -1801,7 +1801,26 @@
       },
       "line": "未檢查（LINE 後台轉到登入頁，要創辦人登入）",
       "email_inquiry": 0,
-      "email_note": "b2blinktw 收件匣 4 天內 0 封"
+      "email_note": "b2blinktw 收件匣 4 天內 0 封",
+      "yt_views_1640": {
+        "at": "16:45",
+        "amCwxplZ97g": 255,
+        "ut-1416jDcg": 76,
+        "n7D2DGJrorw": 109,
+        "Vhf_bLqJKcU": 30,
+        "Xxp1HydP9vo": 97,
+        "rJX7IAjOfrA": 98,
+        "FVY8Uple-0I": 63,
+        "H457uL9THxU": 157,
+        "TQAloxMM1NU": 168,
+        "kRsM5L7iyaw": 485,
+        "note": "Studio 內容清單；12/29 三支公開約 21 小時；12/30 三支 20:00 才公開"
+      },
+      "site_sofar": {
+        "at": "16:45",
+        "svfindstw": 2,
+        "svfindstw-en": 0
+      }
     }
   ],
   "gate": {
@@ -1944,6 +1963,12 @@
       "t": "10:40",
       "ok": true,
       "why": "新創、內部雷達、案例、LINE 按鈕都做了；影片由 14:40 那趟做"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "16:40",
+      "ok": true,
+      "why": "補漏：3 個頻道 12/30、12/31 各 1 支都在 Studio 看到已排定，沒有缺的；國巨那支音樂已處理完、看過波形；3 個頻道沒有未回留言，b2blinktw 主要分頁 0 封，LINE 機器人試算表沒有新訊息"
     }
   ],
   "log": [
