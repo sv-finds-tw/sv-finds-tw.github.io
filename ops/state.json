@@ -200,7 +200,8 @@
       "views_7d": null,
       "s5": true,
       "views_now": {
-        "2026-12-29 16:46": 30
+        "2026-12-29 16:46": 30,
+        "2026-12-30 10:45": 30
       }
     },
     {
@@ -215,7 +216,8 @@
       "s5": true,
       "music": "Statement（停在 9.4 秒；先加的 Retro 開頭約 0.85 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音）",
       "views_now": {
-        "2026-12-29 16:46": 108
+        "2026-12-29 16:46": 108,
+        "2026-12-30 10:45": 97
       }
     },
     {
@@ -228,7 +230,10 @@
       "views_24h": null,
       "views_7d": null,
       "s5": true,
-      "music": "Above and Beyond（停在 9.5 秒；先加的 Local Elevator 開頭約 0.45 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音，前 4 秒較小聲）"
+      "music": "Above and Beyond（停在 9.5 秒；先加的 Local Elevator 開頭約 0.45 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音，前 4 秒較小聲）",
+      "views_now": {
+        "2026-12-30 10:45": 249
+      }
     },
     {
       "d": "2026-12-29",
@@ -240,7 +245,10 @@
       "views_24h": null,
       "views_7d": null,
       "s5": true,
-      "music": "Eyes of Glory（停在 9.4 秒；先加的 Sunny Travel 開頭約 2.5 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音）"
+      "music": "Eyes of Glory（停在 9.4 秒；先加的 Sunny Travel 開頭約 2.5 秒無聲，16:40 換掉；換歌後重開編輯器看過波形，從 0 秒有聲音）",
+      "views_now": {
+        "2026-12-30 10:45": 76
+      }
     },
     {
       "d": "2026-12-30",
@@ -1008,10 +1016,6 @@
       "why": "seo_edits 12/24"
     },
     {
-      "what": "12/29 起要求建立索引（每天 2 頁）：supplier-changed-bank-account 中英 → how-buyers-verify-taiwan-factory 中英 → track.html、track-en.html → boss-line-group-transfer-check 中英",
-      "why": "V3 順序"
-    },
-    {
       "what": "sitemap 還是『等待中，從未讀取』，2027-01-04 看收錄時一起看",
       "why": "12/28 沒有重送"
     },
@@ -1020,8 +1024,16 @@
       "why": "V3 新創每週一更新"
     },
     {
-      "what": "cases.js 換匯款帳號可換進奈米醫材子公司案（142.5 萬美元，公司重大訊息 2025-09-08，錢已被提領）",
-      "why": "有公司正式公告，今天只加 1 個案例"
+      "what": "要求建立索引（每天 2 頁）接著做：supplier-changed-bank-account 中英 → how-buyers-verify-taiwan-factory 中英 → track.html、track-en.html → boss-line-group-transfer-check 中英",
+      "why": "V3 順序"
+    },
+    {
+      "what": "2027-01-04 更新 data.js：加 Sourcerer（舊金山，2025 成立，4 人，種子 580 萬美元，a16z speedrun 領投，2026-12-29）",
+      "why": "V3 新創每週一更新"
+    },
+    {
+      "what": "手機直式追蹤頁最下面一排：『完整做法』『Email』被左右箭頭蓋住，要改排法",
+      "why": "12/30 測版面時看到，原本就這樣"
     }
   ],
   "metrics": [
@@ -1702,6 +1714,70 @@
         "svfindstw-en": 0,
         "at": "16:46（當天未過完）"
       }
+    },
+    {
+      "d": "2026-12-30",
+      "read_at": "10:45",
+      "run": "10:40",
+      "site": {
+        "svfindstw": null,
+        "svfindstw-en": null
+      },
+      "site_note": "當天還沒有記錄",
+      "site_prev_day": {
+        "svfindstw": 6,
+        "svfindstw-en": null
+      },
+      "gsc": {
+        "impr": 5,
+        "clicks": 0,
+        "pos": 5.8,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 10
+          },
+          "https://sv-finds-tw.github.io/en.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 8
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 1
+          },
+          "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 4
+          },
+          "https://sv-finds-tw.github.io/a/ai-operator-existing-equipment-permissions.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 6
+          }
+        },
+        "asof": "Search Console 28 天，圖表到 2026-12-28",
+        "indexed_pages": 9,
+        "indexed_asof": "2026-12-25",
+        "sitemap": "未檢查",
+        "index_request": "0 頁：中文換帳號文章按『要求建立索引』跳『超過配額』（帳號共用，連續第 2 天）；英文版沒再試"
+      },
+      "yt_views": {
+        "at": "10:45",
+        "amCwxplZ97g": 249,
+        "ut-1416jDcg": 76,
+        "n7D2DGJrorw": 109,
+        "Vhf_bLqJKcU": 30,
+        "Xxp1HydP9vo": 97,
+        "rJX7IAjOfrA": 98,
+        "note": "12/29 三支公開約 15 小時"
+      },
+      "line": "未檢查（LINE 後台轉到登入頁，要創辦人登入）",
+      "email_inquiry": 0,
+      "email_note": "b2blinktw 收件匣 4 天內 0 封"
     }
   ],
   "gate": {
@@ -1838,6 +1914,12 @@
       "t": "16:40",
       "ok": true,
       "why": "補漏：3 個頻道 12/29、12/30 各 1 支都已排定 20:00，沒有缺的"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "10:40",
+      "ok": true,
+      "why": "新創、內部雷達、案例、LINE 按鈕都做了；影片由 14:40 那趟做"
     }
   ],
   "log": [
@@ -2035,6 +2117,15 @@
       "next": "12/30 10:40 先送換帳號中英兩篇收錄；14:40 做 12/31 三支；16:40 讀 12/29 那支",
       "fix": "影片學到：換匯款帳號那支 21 小時 30 次，97.1% 的人滑走，比英文 90.8%、併購 85.0% 都差；第 0 秒沒有損失金額。12/29、12/30 兩支已放金額，看滑走有沒有下降",
       "note": "信箱 3 天內沒有工廠或新創來信（11 列都是自己寄出的）"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "10:40",
+      "done": "新創：內部雷達加 Sourcerer（種子 580 萬美元），另記 AtomCrest、Persim Labs；網站：cases.js 換匯款帳號換進奈米醫材美國子公司案（142.5 萬美元），拿掉 2016 年的俄羅斯客戶案",
+      "stuck": "Google 要求建立索引連續 2 天超過配額（帳號共用），換帳號中英兩篇還沒送成；LINE 後台要登入，未檢查",
+      "next": "14:40 做 12/31 三支；中文可用奈米醫材案（142.5 萬美元，和網站同一個；發布時錢已被提領，最後有沒有追回沒查到，不可說死）",
+      "fix": "改一件拉 LINE 的事：首頁主按鈕『用 LINE 問』改成跟著畫面上的信變（LINE 問這封信／這個群組／這個買家／這筆費用），訊息也先帶好是哪一種；手機也看得到。改前：LINE 登記 0 家（沿用舊數字，未重查），按鈕點擊沒有量",
+      "note": "首頁『想談合作、業配、贊助』那一行原本只寫在 html，重跑 facts.js 會被洗掉，已放進 ops/build_site.js。SEO B：5 頁各 1 次曝光、點擊 0，整站 12/28 才改版，今天不改舊頁。假老闆那支 15 小時 249 次，中文頻道最高"
     }
   ],
   "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
