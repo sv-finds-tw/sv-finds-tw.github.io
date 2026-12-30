@@ -25,6 +25,7 @@ ic3:['FBI IC3 2023-03-24','FBI IC3, Mar 24, 2023','https://www.ic3.gov/PSA/2023/
 jpn:['日本駐奈及利亞大使館','Embassy of Japan in Nigeria','https://www.ng.emb-japan.go.jp/files/100108953.pdf'],
 har:['Harris Sliwoski 律師事務所','Harris Sliwoski','https://harris-sliwoski.com/blog/the-bank-account-switch-scam-what-to-do-before-and-after-it-happens-to-you/'],
 tfc:['Taiwan Factory Check（工廠名單 2026-12-21）','Taiwan Factory Check, official list dated Dec 21, 2026','https://binchang2026.github.io/taiwan-factory-check/'],
+ith25:['iThome 2025-09-09','iThome, Sep 9, 2025','https://www.ithome.com.tw/news/171075'],
 biz:['經濟部商工登記公示資料','Official company register','https://findbiz.nat.gov.tw/fts/query/QueryBar/queryInit.do?fhl=en']
 };
 const zh=[
@@ -42,7 +43,7 @@ const zh=[
   ['新加坡貿易公司','660 萬美元','back','2026-04','假信的網域對調兩個字母，隔天就匯到阿曼。真的供應商第三天說沒換過帳號，馬上報警，全數追回。','spf5'],
   ['崴寶精密的客戶','105 萬美元','hold','2024-05','有人假冒東莞子公司，叫客戶改匯香港帳戶。崴寶 6 月查逾期帳款才發現，隔天報案，香港警方凍結帳戶。','ith24'],
   ['台中肉品貿易商','17.5 萬美元','lost','2018-09','假信箱只差在網域：.com.py 變成 -py.com。匯出後，供應商來電說沒收到錢。','ith18'],
-  ['台灣傳產的俄羅斯客戶','9 萬美元','stop','2016-11','假冒台灣廠商通知客戶改帳號。資安公司先發現，刑事局打電話來，台灣廠商才知道，錢沒有匯出去。','ith16'],
+  ['奈米醫材的美國子公司','142.5 萬美元','lost','2025-08','兩家子公司之間發股利，寫信確認帳號，回信的卻是騙子。照信上的帳號匯出後，錢已被提領。公司公告最多損失 142.5 萬美元，已向 FBI 報案。','ith25'],
   ['新加坡石化公司','1,280 萬美元','back','2026-10','公司看出付款文件有出入，對方補一張有簽名、有公司章的授權書，就匯到柬埔寨。13 天後真的供應商說沒收到錢，當天報警，全數追回。','spf29']]},
  {k:'check',n:'付款前查 5 件事',t:'換帳號的信，付款前查這 5 件事',i:[
   ['先停，不要回那封信','不按「回覆」，也不打信裡的電話，那都是對方準備好的。','spf5'],
@@ -188,5 +189,5 @@ const en=[
   ['Match the payee','The name must match the contract. A new country needs a written reason.','har'],
   ['Two people approve','For a large sum, send a small test first and wait for a yes by phone.','har']]}]}
 ];
-w.CASES={updated:'2026-12-29',S,zh,en};
+w.CASES={updated:'2026-12-30',S,zh,en};
 })(typeof window!=='undefined'?window:globalThis);
