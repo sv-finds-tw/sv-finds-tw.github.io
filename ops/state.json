@@ -1036,12 +1036,8 @@
   "music_missing": 0,
   "queue": [
     {
-      "what": "12/31 比首頁加全部文章連結前後：Google 已編入頁數（改前 3 頁，12/25 已 5 頁，12/26 已 9 頁）",
-      "why": "seo_edits 12/24"
-    },
-    {
-      "what": "sitemap 還是『等待中，從未讀取』，2027-01-04 看收錄時一起看",
-      "why": "12/28 沒有重送"
+      "what": "sitemap 12/31 重送過（之前是無法擷取、從未讀取），2027-01-04 看有沒有被讀",
+      "why": "12/31 重送"
     },
     {
       "what": "2027-01-04 更新 data.js：加 OpenGraph Labs（舊金山，2025-12，前種子 325 萬美元，Pear VC 領投）",
@@ -1056,8 +1052,12 @@
       "why": "V3 新創每週一更新"
     },
     {
-      "what": "手機直式追蹤頁最下面一排：『完整做法』『Email』被左右箭頭蓋住，要改排法",
-      "why": "12/30 測版面時看到，原本就這樣"
+      "what": "2027-01-04 更新 data.js：加 Cavela（舊金山，2023，累計約 860 萬美元）、Aron（舊金山，2026，累計 800 萬美元）",
+      "why": "V3 新創每週一更新"
+    },
+    {
+      "what": "寫 fake-overseas-buyer-ship-first（中英一對）時，用輸出入銀行 2026-12-31 說的：展覽假名片、假官網、輸出保險不賠詐騙",
+      "why": "待寫文章①有新事實"
     }
   ],
   "metrics": [
@@ -1821,6 +1821,76 @@
         "svfindstw": 2,
         "svfindstw-en": 0
       }
+    },
+    {
+      "d": "2026-12-31",
+      "read_at": "10:44",
+      "run": "10:40",
+      "site": {
+        "svfindstw": 2,
+        "svfindstw-en": null
+      },
+      "site_note": "當天未過完；英文當天沒有記錄",
+      "site_prev_day": {
+        "svfindstw": 5,
+        "svfindstw-en": null
+      },
+      "gsc": {
+        "impr": 5,
+        "clicks": 0,
+        "pos": 5.8,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 10
+          },
+          "https://sv-finds-tw.github.io/en.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 8
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 1
+          },
+          "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 4
+          },
+          "https://sv-finds-tw.github.io/a/ai-operator-existing-equipment-permissions.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 6
+          }
+        },
+        "asof": "Search Console 28 天，圖表到 2026-12-29",
+        "indexed_pages": 10,
+        "indexed_asof": "報表圖表最後約 2026-12-18 之後的最新點，確切日期未讀",
+        "not_indexed": {
+          "已檢索但尚未編入": 1
+        },
+        "sitemap": "無法擷取（12/25 送出、從未讀取）；12/31 10:47 重送成功",
+        "index_request": "0 頁：中文換帳號文章按『要求建立索引』跳『超過配額』（帳號共用，連續第 3 天）；Google 說還不認得這個網址"
+      },
+      "yt_views": {
+        "at": "10:43",
+        "f0vbefqgAYU": 69,
+        "0ygOz4BrAo4": 64,
+        "wSUfCJQAFs0": 101,
+        "amCwxplZ97g": 258,
+        "ut-1416jDcg": 68,
+        "n7D2DGJrorw": 107,
+        "Vhf_bLqJKcU": 30,
+        "Xxp1HydP9vo": 98,
+        "rJX7IAjOfrA": 98,
+        "note": "公開頁讀的；12/30 三支公開約 15 小時；ut-1416jDcg、n7D2DGJrorw 比昨天讀到的少，原因沒查"
+      },
+      "line": "LINE 後台未檢查（轉到登入頁，要創辦人登入）；LINE 機器人試算表 12/31 10:48 讀過，只有 12/22 的測試，沒有新訊息",
+      "email_inquiry": 0,
+      "email_note": "b2blinktw 收件匣『主要』分頁 0 封；促銷、社群分頁沒看"
     }
   ],
   "gate": {
@@ -1969,6 +2039,12 @@
       "t": "16:40",
       "ok": true,
       "why": "補漏：3 個頻道 12/30、12/31 各 1 支都在 Studio 看到已排定，沒有缺的；國巨那支音樂已處理完、看過波形；3 個頻道沒有未回留言，b2blinktw 主要分頁 0 封，LINE 機器人試算表沒有新訊息"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "10:40",
+      "ok": true,
+      "why": "新創、內部雷達、案例、LINE 按鈕都做了；影片由 14:40 那趟做"
     }
   ],
   "log": [
@@ -2184,6 +2260,15 @@
       "next": "16:40 讀觀看數；1/1 的 3 支明天 14:40 做",
       "fix": "影片學到：英文題目從登記號碼改成猜城市，不懂採購也能猜；假老闆那支 18 小時 253 次，是中文頻道最高，明天看 1,768 萬那支標題放金額有沒有差",
       "note": "新影片的案例是網站 cases.js 已有的新加坡石化公司案，沒有用上一趟提的奈米醫材案（錢有沒有追回沒查到）"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "10:40",
+      "done": "新創：內部雷達補 Cavela、Aron 進表，另記 Acturo；今天沒有查到新宣布又符合條件的募資。網站：假買家案例換進輸出入銀行 12/31 的提醒（展覽上拿假名片下單），拿掉 2014 年的多哥案；查法改正一條：輸出保險不賠詐騙。IndexNow 送 2 頁",
+      "stuck": "Google 要求建立索引連續第 3 天超過配額",
+      "next": "14:40 做 1/1 三支",
+      "fix": "改一件拉 LINE 的事：手機直式追蹤頁最下面，LINE 按鈕原本和上一頁、下一頁箭頭疊在一起，改成不疊而且變大（直式先收起 Email）。改前：LINE 登記 0 家（沿用舊數字，未重查）",
+      "note": "SEO B：5 頁各 1 次曝光、點擊 0，樣本太少，今天不改舊頁。12/30 中文『1,768 萬』15 小時 69 次，標題放金額沒有拉高；假老闆 258 次仍最高"
     }
   ],
   "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
@@ -2209,7 +2294,12 @@
         "pos": 10,
         "google_indexed_pages": 3
       },
-      "due": "2027-01-07"
+      "due": "2027-01-07",
+      "check": {
+        "d": "2026-12-31",
+        "google_indexed_pages": 10,
+        "note": "改前 3 頁，現在 10 頁；同時有要求建立索引，不能說全是連結的功勞"
+      }
     }
   ]
 }
