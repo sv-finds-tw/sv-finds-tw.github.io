@@ -20,6 +20,7 @@ ltn27:['彰化地院判決（自由時報 2026-12-27）','Changhua court ruling 
 lon:['外貿協會倫敦 2022-08-11','TAITRA London, Aug 11, 2022','https://www.taitra.org.tw/News_Content.aspx?n=104&s=43124'],
 lag:['外貿協會拉哥斯 2024-02-19','TAITRA Lagos, Feb 19, 2024','https://www.taitra.org.tw/News_Content.aspx?n=104&s=82878'],
 togo:['台灣經貿網 2014-08-21','Taiwantrade, Aug 21, 2014','https://info.taiwantrade.com/biznews/%E8%A5%BF%E9%9D%9E%E5%A4%9A%E5%93%A5%E8%A9%90%E9%A8%99%E6%A1%88%E4%BE%8B-2014-8-21-46560.html'],
+exim:['輸出入銀行（工商時報 2026-12-31）','Export-Import Bank of Taiwan via Commercial Times, Dec 31, 2026','https://www.ctee.com.tw/news/20261231700186-439901'],
 fbi:['FBI 2014-10-27','FBI, Oct 27, 2014','https://www.fbi.gov/news/stories/purchase-order-scam-leaves-a-trail-of-victims'],
 ic3:['FBI IC3 2023-03-24','FBI IC3, Mar 24, 2023','https://www.ic3.gov/PSA/2023/psa230324'],
 jpn:['日本駐奈及利亞大使館','Embassy of Japan in Nigeria','https://www.ng.emb-japan.go.jp/files/100108953.pdf'],
@@ -85,13 +86,13 @@ const zh=[
  {k:'cases',n:'真的發生過',t:'5 個假買家的真實案例',i:[
   ['23 家台灣供應商','1,768 萬台幣','lost','2017-07 到 11','有人接手一間沒在經營的真公司，找人頭當負責人，用公司支票訂水管蓋、螺絲、電線、不鏽鋼。交貨後支票跳票、公司停業。最慘的一家損失 264 萬。主謀判 4 年 6 月，報導沒寫錢有沒有追回。','ltn27'],
   ['屏東水族公司','貨已寄出','lost','','對方假冒公司信箱，叫客戶把錢匯到英國。公司收到「已匯款」通知就出貨，查帳才發現錢沒進來。','ith14'],
-  ['多哥買家要記憶體','先出貨','warn','2014-08','說外匯管制不能先付款，要先看到出貨，24 小時內就匯。駐外館處查證，照片和文件都是修圖。','togo'],
+  ['展覽上遇到的假採購','名片是假的','warn','2026-12','輸出入銀行副總說，有人在展覽會場拿假名片，冒用真公司下單。廠商只用名片上的公司名去徵信，沒有再核對聯絡方式，就可能出貨後貨被騙走。輸出保險不賠詐騙。','exim'],
   ['倫敦「買家」要樣品','護照影本','warn','2022-08','要負責人護照影本，還要台灣公司先付錢買樣品。外貿協會去查，當地沒有這家公司，登記號碼是別人的。','lon'],
   ['冒用真公司下單','賒帳 30–60 天','warn','2023-03','美國 FBI 公布：有人假冒真公司的網域大量訂貨，附假的信用資料，取得 30 或 60 天後付款。','ic3']]},
  {k:'check',n:'出貨前查 5 件事',t:'第一次來的買家，出貨前查這 5 件事',i:[
   ['從官網找總機打過去','不打信裡的號碼。請總機轉接這個人，問他有沒有下這張單。','fbi'],
   ['查當地的公司登記','名稱、登記號碼、地址三個要對得起來。可以請外貿協會的駐外據點協助。','lon'],
-  ['第一張單不賒帳','先收訂金，或用信用狀。要賒帳，先問輸出保險能不能保。',''],
+  ['第一張單不賒帳','先收訂金，或用信用狀。要賒帳，先請輸出入銀行做徵信，再打報告上的電話確認。輸出保險不賠詐騙。','exim'],
   ['錢進帳才出貨','看自己銀行的入帳，不看對方傳來的匯款單。','ith14'],
   ['比對收貨地址','和公司登記地址不同，就請對方用公司信箱書面說明。','fbi']]}]},
 {id:4,ic:'fee',n:'先付費才成交',q:'大訂單要先付律師費，是詐騙嗎？',line:'對方要我先付律師費、認證費或進口許可費',art:'',
@@ -189,5 +190,5 @@ const en=[
   ['Match the payee','The name must match the contract. A new country needs a written reason.','har'],
   ['Two people approve','For a large sum, send a small test first and wait for a yes by phone.','har']]}]}
 ];
-w.CASES={updated:'2026-12-30',S,zh,en};
+w.CASES={updated:'2026-12-31',S,zh,en};
 })(typeof window!=='undefined'?window:globalThis);
