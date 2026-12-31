@@ -15,6 +15,7 @@ bali:['新北市八里區公所轉載警方資料','New Taipei City, police noti
 cnews:['烏日警分局（匯流新聞網 2026-03-19）','Taichung police via CNEWS, Mar 19, 2026','https://cnews.com.tw/204260319a07/'],
 udn:['聯合報 2026-01','UDN, Jan 2026','https://udn.com/news/story/124490/9296204'],
 cio:['中華數位與 ASRC（CIO Taiwan）','ASRC via CIO Taiwan','https://www.cio.com.tw/103637/'],
+tvbs:['警政署 165 案例（TVBS 2025-12）','Taiwan police 165 case via TVBS, Dec 2025','https://news.tvbs.com.tw/local/3063555'],
 ltn:['自由時報','Liberty Times','https://news.ltn.com.tw/news/society/paper/1772414'],
 ltn27:['彰化地院判決（自由時報 2026-12-27）','Changhua court ruling via Liberty Times, Dec 27, 2026','https://news.ltn.com.tw/news/society/paper/1783830'],
 lon:['外貿協會倫敦 2022-08-11','TAITRA London, Aug 11, 2022','https://www.taitra.org.tw/News_Content.aspx?n=104&s=43124'],
@@ -67,7 +68,7 @@ const zh=[
   ['香港投資公司的會計','480 萬美元','part','2016-10','照著假負責人的信匯到台灣的帳戶。台新銀行行員覺得不對，通報 165，還沒領走的錢被凍結。','ith16'],
   ['台中的公司','44 萬美元','stop','2026-03','騙子在群組裡一人演老闆和國外廠商，叫會計臨櫃匯款。行員覺得金額不像平常，通報警方；會計打給人在國外的真老闆，錢沒匯出去。','cnews'],
   ['嘉義縣的公司','約 3,370 萬台幣','stop','2026-01','對方要會計拍餘額，再匯美元和台幣。會計覺得不對，向警方求證，錢都沒出去。','udn'],
-  ['某臨床心理學會','損失 150 萬台幣','lost','近期','假理事長用 Gmail 叫員工開群組，陸續匯出 350 萬，警方攔下 200 萬。','ltn']]},
+  ['傳統產業公司的總務','55 萬美元','lost','2025-11','假經理用 Gmail 叫他開 LINE 群組，他跑 3 次銀行，匯出 18 萬、10 萬、27 萬美元，約 1,722 萬台幣。行員有問用途，他答「訂單預付款」。報導沒寫錢有沒有追回。','tvbs']]},
  {k:'check',n:'匯款前做 4 件事',t:'老闆叫匯款，會計先做這 4 件事',i:[
   ['打老闆本來的手機','不在群組裡問，也不打群組給的號碼。聽到本人聲音才算數，最好見到面。','moth'],
   ['不傳餘額、不拍存摺','任何群組要看帳戶餘額，都當成警訊。','udn'],
