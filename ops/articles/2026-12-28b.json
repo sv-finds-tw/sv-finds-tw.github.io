@@ -38,10 +38,6 @@
    [
     2,
     "匯款前做 4 件事"
-   ],
-   [
-    3,
-    "怎麼跟老闆開口"
    ]
   ],
   "answer_src": "3,370 萬是警方說的合計。來源：<a href=\"https://udn.com/news/story/124490/9296204\" target=\"_blank\" rel=\"noopener\">聯合報</a>（2026-01）、<a href=\"https://www.cio.com.tw/103637/\" target=\"_blank\" rel=\"noopener\">中華數位與 ASRC</a>。查閱日 2026-12-28。",
@@ -91,26 +87,26 @@
     "src": "2026 年 4 月。來源：<a href=\"https://mothership.sg/2026/05/scammers-trick-ceo-transfer-money/\" target=\"_blank\" rel=\"noopener\">Mothership</a>（2026-05-21）。"
    },
    {
-    "t": "臨床心理學會",
+    "t": "傳統產業公司的總務",
     "dl": [
      [
       "開頭",
-      "假理事長用 Gmail 寄信"
+      "假經理用 Gmail 寄信"
      ],
      [
       "中間",
-      "叫員工自己開 LINE 群組"
+      "叫他加入 LINE 群組"
      ],
      [
       "匯了多少",
-      "陸續 350 萬台幣"
+      "跑 3 趟銀行，共 55 萬美元，約 1,722 萬台幣"
      ],
      [
       "結果",
-      "攔下 200 萬，損失 150 萬"
+      "行員有問，他答「訂單預付款」，錢還是匯出去了"
      ]
     ],
-    "src": "來源：<a href=\"https://news.ltn.com.tw/news/society/paper/1772414\" target=\"_blank\" rel=\"noopener\">自由時報</a>。"
+    "src": "2025 年 11 月；報導沒寫錢有沒有追回。來源：<a href=\"https://news.tvbs.com.tw/local/3063555\" target=\"_blank\" rel=\"noopener\">警政署 165 案例（TVBS 2025-12）</a>。"
    },
    {
     "t": "這種信長什麼樣子",
@@ -193,7 +189,9 @@
     "index.html"
    ]
   ],
-  "next_src": "我們不是警察也不是銀行，錢已經匯出去請先打銀行和 165。"
+  "next_src": "我們不是警察也不是銀行，錢已經匯出去請先打銀行和 165。",
+  "mod": "2027-01-01",
+  "jump_cta": "這個群組怪怪的？LINE 問"
  },
  "en": {
   "title": "Boss asks for a wire in a chat group? Verify it first | SV Finds Taiwan",
