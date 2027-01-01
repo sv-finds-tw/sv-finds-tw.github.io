@@ -37,7 +37,7 @@ def two(items,sec):
         c+=f'<article class="card {"on" if i==0 else ""}"><h2>{e(x["t"])}</h2>{body}'+(f'<p class="src">{x["src"]}</p>' if x.get('src') else '')+'</article>'
     return f'<section class="st"><div class="two"><div class="menu">{m}</div><div>{c}</div></div></section>'
 def page(D,L):
-    d=D[L];en=L=='en';slug=D['slug'];f={'zh':f'a/{slug}.html','en':f'a/en-{slug}.html'}
+    d=D[L];D={**D,**({'mod':d['mod']} if 'mod' in d else {})};en=L=='en';slug=D['slug'];f={'zh':f'a/{slug}.html','en':f'a/en-{slug}.html'}
     cta=d['cta_url']
     ld=[{"@type":"Article","headline":d['h1'],"description":d['desc'],"inlanguage":None,"datePublished":D['date'],"dateModified":D.get('mod',D['date']),"mainEntityOfPage":B+f[L],"author":({"@type":"Person","name":"Bin Chang","url":B+"author-en.html"} if en else {"@type":"Person","name":"Bin Chang","url":B+"author.html"}),"publisher":{"@type":"Organization","name":"B2BWorks","url":"https://b2bworks.ai/"},"articleBody":plain(d['answer'])},
         {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q['t'],"acceptedAnswer":{"@type":"Answer","text":plain(q['p'])}} for q in d['faq']]}]
@@ -50,7 +50,7 @@ def page(D,L):
     ld[0]["citation"]=cit[:10]
     rail=''.join(f'<button data-go="{i}"><b>{i+1}</b>{e(x)}</button>' for i,x in enumerate(d['rail']))
     big=''.join(f'<div><b>{e(a)}</b><span>{e(b)}</span></div>' for a,b in d['big'])
-    jump=''.join(f'<button data-go="{i}">{e(t)}</button>' for i,t in d['jump'])
+    jump=(f'<a class="cta" href="{e(cta)}" target="_blank" rel="noopener">{e(d["jump_cta"])}</a>' if d.get('jump_cta') else '')+''.join(f'<button data-go="{i}">{e(t)}</button>' for i,t in d['jump'])
     nxt=''.join(f'<a class="{"cta" if i==0 else ""}" href="{e(u)}">{e(t)}</a>' for i,(t,u) in enumerate(d['next']))
     return f'''<!DOCTYPE html>
 <html lang="{'en' if en else 'zh-TW'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

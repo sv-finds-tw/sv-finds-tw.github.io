@@ -1068,7 +1068,7 @@
       "why": "V3 新創每週一更新"
     },
     {
-      "what": "要求建立索引（每天 2 頁）接著做：supplier-changed-bank-account 中英 → how-buyers-verify-taiwan-factory 中英 → track.html、track-en.html → boss-line-group-transfer-check 中英",
+      "what": "要求建立索引（每天 2 頁）接著做：how-buyers-verify-taiwan-factory 中英 → track.html、track-en.html → boss-line-group-transfer-check 中英",
       "why": "V3 順序"
     },
     {
@@ -1082,6 +1082,10 @@
     {
       "what": "寫 fake-overseas-buyer-ship-first（中英一對）時，用輸出入銀行 2026-12-31 說的：展覽假名片、假官網、輸出保險不賠詐騙",
       "why": "待寫文章①有新事實"
+    },
+    {
+      "what": "2027-01-04 更新 data.js：加 Pebblous（韓國，2021-11，過橋輪 32 億韓元、累計約 63 億韓元）、Syn2core（慕尼黑，種子 450 萬美元，2026-11）",
+      "why": "V3 新創每週一更新"
     }
   ],
   "metrics": [
@@ -1664,7 +1668,7 @@
       "gsc": {
         "impr": 3,
         "clicks": 0,
-        "pos": 5.0,
+        "pos": 5,
         "pages": {
           "https://sv-finds-tw.github.io/": {
             "impr": 1,
@@ -1754,7 +1758,7 @@
         "swiped_away_pct": {
           "Vhf_bLqJKcU": 97.1,
           "Xxp1HydP9vo": 90.8,
-          "rJX7IAjOfrA": 85.0
+          "rJX7IAjOfrA": 85
         }
       },
       "site_1640": {
@@ -1914,7 +1918,81 @@
       },
       "line": "LINE 後台未檢查（轉到登入頁，要創辦人登入）；LINE 機器人試算表 12/31 10:48 讀過，只有 12/22 的測試，沒有新訊息",
       "email_inquiry": 0,
-      "email_note": "b2blinktw 收件匣『主要』分頁 0 封；促銷、社群分頁沒看"
+      "email_note": "b2blinktw 收件匣『主要』分頁 0 封；促銷、社群分頁沒看",
+      "site_full": {
+        "svfindstw": 8,
+        "svfindstw-en": 2,
+        "note": "12/31 整天（1/1 共用計數補讀）"
+      }
+    },
+    {
+      "d": "2027-01-01",
+      "read_at": "11:10",
+      "run": "10:40",
+      "site": {
+        "svfindstw": 2,
+        "svfindstw-en": null
+      },
+      "site_note": "當天未過完；英文當天沒有記錄",
+      "site_prev_day": {
+        "svfindstw": 8,
+        "svfindstw-en": 2
+      },
+      "gsc": {
+        "impr": 7,
+        "clicks": 0,
+        "pos": 6.7,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 3,
+            "clicks": 0,
+            "pos": 9.3
+          },
+          "https://sv-finds-tw.github.io/en.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 8
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 1
+          },
+          "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 4
+          },
+          "https://sv-finds-tw.github.io/a/ai-operator-existing-equipment-permissions.html": {
+            "impr": 1,
+            "clicks": 0,
+            "pos": 6
+          }
+        },
+        "asof": "Search Console 28 天，圖表到 2026-12-30",
+        "indexed_pages": 10,
+        "sitemap": "無法擷取（12/31 送出、仍未讀取）",
+        "index_request": "2 頁：換帳號文章中文、英文都顯示「已要求建立索引」（前 3 天都超過配額）"
+      },
+      "yt_views": {
+        "at": "11:10",
+        "q_xDTT-0tvY": 4,
+        "ENLWauxqfYs": 72,
+        "nZH95htSJLE": 259,
+        "f0vbefqgAYU": 70,
+        "0ygOz4BrAo4": 65,
+        "wSUfCJQAFs0": 107,
+        "amCwxplZ97g": 258,
+        "ut-1416jDcg": 71,
+        "n7D2DGJrorw": 108,
+        "Vhf_bLqJKcU": 30,
+        "Xxp1HydP9vo": 100,
+        "rJX7IAjOfrA": 99,
+        "note": "公開頁讀的；12/31 三支公開約 15 小時"
+      },
+      "line": "LINE 後台未檢查；LINE 機器人試算表最後修改 12/22，只有測試，沒有新訊息",
+      "email_inquiry": 0,
+      "email_note": "b2blinktw 主要分頁 2 封：Google 通知、台灣熱管理協會回覆投稿規定（不是工廠或新創詢問）；促銷、社群分頁沒看"
     }
   ],
   "gate": {
@@ -2069,6 +2147,12 @@
       "t": "10:40",
       "ok": true,
       "why": "新創、內部雷達、案例、LINE 按鈕都做了；影片由 14:40 那趟做"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "10:40",
+      "ok": true,
+      "why": "新創、內部雷達、案例、改舊頁、LINE 按鈕都做了；影片由 14:40 那趟做"
     }
   ],
   "log": [
@@ -2302,6 +2386,15 @@
       "next": "16:40 看兩支的音樂處理好了沒",
       "fix": "中文：第 0 秒改放存摺，問一個猜得出來的數字（跑了幾趟銀行）。英文：不問登記號碼，改猜電話國碼",
       "note": "12/31 檢查點：中文前 3 支 30、258、69，沒有 2 支超過 500，也不是 3 支都不到 100，照規則再做 3 支，不提改名"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "10:40",
+      "done": "新創：內部雷達加 Pebblous（12/30 新宣布）、Syn2core（11 月漏列），另記 Spectral Labs 當對標。網站：換帳號案例換進香港警方 2026-11 公布的旅遊公司案（逾 300 萬港元），拿掉 2018 年的台中肉品案；假老闆那篇改一次。IndexNow 送 3 頁（送出了，讀不到回應）；Google 要求建立索引 2 頁收下",
+      "stuck": "Chrome 沒連上，全部改用內建瀏覽器",
+      "next": "14:40 做 1/2 三支；中文下一支不再做假文件、假授權書，照檢討用天天看的東西（LINE、存摺、支票）",
+      "fix": "改一件拉 LINE 的事：假老闆文章第一屏加一顆金色 LINE 按鈕，今晚中文影片的說明第一行就連到這頁。改前：LINE 登記 0 家（沿用舊數字，未重查），按鈕點擊沒有量",
+      "note": "12/31 三支公開約 15 小時：國巨 259（該頻道最高）、英文猜城市 72、中文授權書 4（該頻道最低）。中文那支查過：公開、不是兒童專屬、可播放；原因還不知道，Studio 沒看"
     }
   ],
   "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
@@ -2333,6 +2426,17 @@
         "google_indexed_pages": 10,
         "note": "改前 3 頁，現在 10 頁；同時有要求建立索引，不能說全是連結的功勞"
       }
+    },
+    {
+      "d": "2027-01-01",
+      "url": "https://sv-finds-tw.github.io/a/boss-line-group-transfer-check.html",
+      "w": "第一屏加金色 LINE 按鈕「這個群組怪怪的？LINE 問」；第 3 個案例換成 55 萬美元的總務案（和 1/1 中文影片同一案，影片說明第一行就是這頁），拿掉沒有日期的學會案；標題沒動",
+      "b": {
+        "impr": 0,
+        "clicks": 0,
+        "pos": null
+      },
+      "due": "2027-01-15"
     }
   ]
 }
