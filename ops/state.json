@@ -1116,7 +1116,7 @@
       "why": "V3 新創每週一更新"
     },
     {
-      "what": "要求建立索引（每天 2 頁）接著做：how-buyers-verify-taiwan-factory 中英 → track.html、track-en.html → boss-line-group-transfer-check 中英",
+      "what": "要求建立索引（每天 2 頁）接著做：how-buyers-verify-taiwan-factory 中英（1/2 超過配額沒送成）→ track.html、track-en.html → boss-line-group-transfer-check 中英",
       "why": "V3 順序"
     },
     {
@@ -1133,6 +1133,10 @@
     },
     {
       "what": "2027-01-04 更新 data.js：加 Pebblous（韓國，2021-11，過橋輪 32 億韓元、累計約 63 億韓元）、Syn2core（慕尼黑，種子 450 萬美元，2026-11）",
+      "why": "V3 新創每週一更新"
+    },
+    {
+      "what": "2027-01-04 更新 data.js：加 1Buy.AI（新德里，2023，種子 390 萬美元，2026-07 說要在台灣擴團隊）、DataISource（密西根，種子 200 萬美元，2026-10）",
       "why": "V3 新創每週一更新"
     }
   ],
@@ -2040,7 +2044,76 @@
       },
       "line": "LINE 後台未檢查；LINE 機器人試算表最後修改 12/22，只有測試，沒有新訊息",
       "email_inquiry": 0,
-      "email_note": "b2blinktw 主要分頁 2 封：Google 通知、台灣熱管理協會回覆投稿規定（不是工廠或新創詢問）；促銷、社群分頁沒看"
+      "email_note": "b2blinktw 主要分頁 2 封：Google 通知、台灣熱管理協會回覆投稿規定（不是工廠或新創詢問）；促銷、社群分頁沒看",
+      "site_full": {
+        "svfindstw": 8,
+        "svfindstw-en": 2,
+        "note": "1/1 整天（1/2 共用計數補讀）"
+      }
+    },
+    {
+      "d": "2027-01-02",
+      "read_at": "10:45",
+      "run": "10:40",
+      "site": {
+        "svfindstw": null,
+        "svfindstw-en": null
+      },
+      "site_note": "1/2 當天到 10:45 兩站都還沒有記錄",
+      "site_prev_day": {
+        "svfindstw": 8,
+        "svfindstw-en": 2
+      },
+      "gsc": {
+        "impr": 7,
+        "clicks": 0,
+        "pos": 6.7,
+        "pages": {
+          "https://sv-finds-tw.github.io/": {
+            "impr": 3,
+            "clicks": 0
+          },
+          "https://sv-finds-tw.github.io/en.html": {
+            "impr": 1,
+            "clicks": 0
+          },
+          "https://sv-finds-tw.github.io/a/custom-wire-harness-cost-lead-time.html": {
+            "impr": 1,
+            "clicks": 0
+          },
+          "https://sv-finds-tw.github.io/a/en-moq-shelf-life-quote-ai-planning.html": {
+            "impr": 1,
+            "clicks": 0
+          },
+          "https://sv-finds-tw.github.io/a/ai-operator-existing-equipment-permissions.html": {
+            "impr": 1,
+            "clicks": 0
+          }
+        },
+        "asof": "Search Console 28 天，圖表到 2026-12-31；和昨天一樣",
+        "sitemap": "無法擷取（12/31 送出、仍未讀取）",
+        "index_request": "0 頁：how-buyers-verify-taiwan-factory 中文送出後跳『超過配額』（帳號共用）"
+      },
+      "yt_views": {
+        "at": "10:45",
+        "6uisumUcJ3M": 335,
+        "q_xDTT-0tvY": 4,
+        "f0vbefqgAYU": 75,
+        "amCwxplZ97g": 258,
+        "Cij-1fDdbYE": 387,
+        "ENLWauxqfYs": 77,
+        "0ygOz4BrAo4": 67,
+        "ut-1416jDcg": 72,
+        "11oVRdxC4lo": 367,
+        "nZH95htSJLE": 292,
+        "wSUfCJQAFs0": 113,
+        "n7D2DGJrorw": 107,
+        "note": "頻道頁讀的；1/1 三支公開約 15 小時"
+      },
+      "line": "LINE 後台未檢查；LINE 機器人試算表最後修改 12/22，之後沒有新訊息",
+      "email_inquiry": 0,
+      "email_note": "b2blinktw 主要分頁 1 封（台灣熱管理協會，12/31，不是工廠或新創詢問）；促銷、社群分頁沒看",
+      "comments": "未檢查"
     }
   ],
   "gate": {
@@ -2207,6 +2280,12 @@
       "t": "16:40",
       "ok": true,
       "why": "晚到 1/2 早上 9:12 才跑（1/1 的 14:40 沒有紀錄，原因沒查）；補漏：1/2、1/3 三個頻道各 1 支都做好、排定 20:00"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "10:40",
+      "ok": true,
+      "why": "新創、內部雷達、案例、LINE 按鈕都做了；影片由 14:40 那趟做"
     }
   ],
   "log": [
@@ -2458,6 +2537,15 @@
       "next": "重開 1/3 三支編輯器看波形；今天 10:40 照常找新創",
       "fix": "中文：存摺那支 13 小時 343 次（頻道最高），第 0 秒續用 LINE 群組、網銀。英文：國碼那支 388 次，續做「哪一國」。買來的：美光那支 372 次（頻道最高），續挑大家聽過的公司",
       "note": "12/31 授權書那支到現在仍只有 4 次，原因還不知道"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "10:40",
+      "done": "新創：內部雷達加 1Buy.AI、DataISource（都是之前漏列），另記 Instinct Robotics 當對標；沒有查到 12/31 之後新宣布又符合條件的。網站：英文換帳號案例換進印度買家向台灣模具廠付訂金被騙 12,450 美元（2024-06），拿掉 2016 年的俄羅斯客戶案；中文案例今天沒有更好的新案，沒動。IndexNow 送 2 頁（送出了，讀不到回應）",
+      "stuck": "Google 要求建立索引超過配額",
+      "next": "14:40 先重開 1/3 三支編輯器看波形；1/2、1/3 已排定，接著做 1/4 的 3 支",
+      "fix": "改一件拉 LINE 的事：換帳號文章第一屏加一顆金色 LINE 按鈕。改前：LINE 登記 0 家（沿用舊數字，未重查），按鈕點擊沒有量",
+      "note": "SEO B：5 頁最多 3 次曝光、點擊 0，首頁 12/24 改過還在 14 天內，今天不改標題。traffic/data.json 09:35 已有同樣的數字，沒有重寫"
     }
   ],
   "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
@@ -2500,6 +2588,17 @@
         "pos": null
       },
       "due": "2027-01-15"
+    },
+    {
+      "d": "2027-01-02",
+      "url": "https://sv-finds-tw.github.io/a/supplier-changed-bank-account.html",
+      "w": "第一屏加金色 LINE 按鈕「這封信是真的嗎？LINE 問」，拿掉「已經匯了怎麼辦」捷徑（第 4 站常問還在）；標題沒動",
+      "b": {
+        "impr": 0,
+        "clicks": 0,
+        "pos": null
+      },
+      "due": "2027-01-16"
     }
   ]
 }
