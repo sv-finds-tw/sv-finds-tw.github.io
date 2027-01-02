@@ -38,10 +38,6 @@
    [
     2,
     "照著查一次"
-   ],
-   [
-    3,
-    "已經匯了怎麼辦"
    ]
   ],
   "answer_src": "來源：<a href=\"https://www.police.gov.sg/media-hub/news/2026/05/20260505_international_cooperation_leads_to_the_recovery_of_over\" target=\"_blank\" rel=\"noopener\">新加坡警方</a>（2026-05-05）、<a href=\"https://harris-sliwoski.com/blog/the-bank-account-switch-scam-what-to-do-before-and-after-it-happens-to-you/\" target=\"_blank\" rel=\"noopener\">Harris Sliwoski</a>。查閱日 2026-12-28。",
@@ -192,7 +188,9 @@
     "index.html"
    ]
   ],
-  "next_src": "我們不是警察也不是銀行，錢已經匯出去請先打銀行和 165。"
+  "next_src": "我們不是警察也不是銀行，錢已經匯出去請先打銀行和 165。",
+  "mod": "2027-01-02",
+  "jump_cta": "這封信是真的嗎？LINE 問"
  },
  "en": {
   "title": "Taiwan supplier changed bank details? Check before you pay | SV Finds Taiwan",
