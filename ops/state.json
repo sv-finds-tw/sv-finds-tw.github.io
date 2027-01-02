@@ -321,6 +321,54 @@
       "views_7d": null,
       "s5": true,
       "music": "Beat Your Competition（停在 9.5 秒，已送出，處理完要重開看波形）"
+    },
+    {
+      "d": "2027-01-02",
+      "id": "lUSvNS7ScRo",
+      "ch": "zh",
+      "topic": "假老闆：真老闆在群組裡被踢出去，第一封信「不要邀請其他人」就露餡（嘉義縣，攔阻約 3,370 萬）",
+      "style": "5件事",
+      "publish": "2027-01-02 20:00",
+      "views_24h": null,
+      "views_7d": null,
+      "s5": true,
+      "music": "Caballero（停在 9.7 秒，處理完看過波形）"
+    },
+    {
+      "d": "2027-01-02",
+      "id": "Jjo0tqj0DKs",
+      "ch": "en",
+      "topic": "Which country is barcode 471; prefix is not country of origin (GS1)",
+      "style": "5件事",
+      "publish": "2027-01-02 20:00",
+      "views_24h": null,
+      "views_7d": null,
+      "s5": true,
+      "music": "Caballero（停在 9.5 秒，處理完看過波形）"
+    },
+    {
+      "d": "2027-01-03",
+      "id": "hG5ec2ewy0U",
+      "ch": "zh",
+      "topic": "匯款單是真的，錢卻進了騙子帳戶（屏東水族公司，45 萬元的貨）",
+      "style": "5件事",
+      "publish": "2027-01-03 20:00",
+      "views_24h": null,
+      "views_7d": null,
+      "s5": true,
+      "music": "Whatdafunk（停在 10 秒，已送出，處理完要重開看波形）"
+    },
+    {
+      "d": "2027-01-03",
+      "id": "K-VlTFpxG0o",
+      "ch": "en",
+      "topic": "Which country is this bank in: SWIFT letters 5-6; ask why before paying offshore",
+      "style": "5件事",
+      "publish": "2027-01-03 20:00",
+      "views_24h": null,
+      "views_7d": null,
+      "s5": true,
+      "music": "Cut It（停在 9.6 秒，已送出，處理完要重開看波形）"
     }
   ],
   "articles": [
@@ -2153,6 +2201,12 @@
       "t": "10:40",
       "ok": true,
       "why": "新創、內部雷達、案例、改舊頁、LINE 按鈕都做了；影片由 14:40 那趟做"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "16:40",
+      "ok": true,
+      "why": "晚到 1/2 早上 9:12 才跑（1/1 的 14:40 沒有紀錄，原因沒查）；補漏：1/2、1/3 三個頻道各 1 支都做好、排定 20:00"
     }
   ],
   "log": [
@@ -2395,6 +2449,15 @@
       "next": "14:40 做 1/2 三支；中文下一支不再做假文件、假授權書，照檢討用天天看的東西（LINE、存摺、支票）",
       "fix": "改一件拉 LINE 的事：假老闆文章第一屏加一顆金色 LINE 按鈕，今晚中文影片的說明第一行就連到這頁。改前：LINE 登記 0 家（沿用舊數字，未重查），按鈕點擊沒有量",
       "note": "12/31 三支公開約 15 小時：國巨 259（該頻道最高）、英文猜城市 72、中文授權書 4（該頻道最低）。中文那支查過：公開、不是兒童專屬、可播放；原因還不知道，Studio 沒看"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "補 16:40",
+      "done": "1/2、1/3 三個頻道共 6 支做好、上傳、排定、加音樂；cases.js 改兩筆：屏東水族公司補上 45 萬與刑事局出處，嘉義案拿掉「同頭像」（報導只說同名稱）",
+      "stuck": null,
+      "next": "重開 1/3 三支編輯器看波形；今天 10:40 照常找新創",
+      "fix": "中文：存摺那支 13 小時 343 次（頻道最高），第 0 秒續用 LINE 群組、網銀。英文：國碼那支 388 次，續做「哪一國」。買來的：美光那支 372 次（頻道最高），續挑大家聽過的公司",
+      "note": "12/31 授權書那支到現在仍只有 4 次，原因還不知道"
     }
   ],
   "video_files": "影片由 brand/short.html＋render.js 產生：#zhA #zhB #enA #enB（2026-12-16 Vision Lab 版），ffmpeg 合成 15 秒",
