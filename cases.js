@@ -6,6 +6,7 @@ spf5:['新加坡警方 2026-05-05','Singapore Police, May 5, 2026','https://www.
 spf29:['新加坡警方 2026-10-29','Singapore Police, Oct 29, 2026','https://www.police.gov.sg/Media-Hub/News/2026/10/20261029_usd_12_8_million_recovered_from_business_email_compromise_scam_through_strong'],
 spf20:['新加坡警方 2026-05-20','Singapore Police, May 20, 2026','https://www.police.gov.sg/media-hub/news/2026/05/20260520_operation_frontier_iii_joint_two_month_crackdown_on_transnational_scams'],
 moth:['Mothership 2026-05-21','Mothership, May 21, 2026','https://mothership.sg/2026/05/scammers-trick-ceo-transfer-money/'],
+fpj:['Free Press Journal 2024-09-15','Free Press Journal, Sep 15, 2024','https://www.freepressjournal.in/amp/mumbai/mumbai-63-yr-old-businessman-loses-103-lakh-in-man-in-the-middle-cyber-fraud-during-transaction-with-taiwan-firm'],
 ith18:['iThome 2018-10-16','iThome, Oct 16, 2018','https://www.ithome.com.tw/news/126447'],
 ith24:['iThome 2024-07-09','iThome, Jul 9, 2024','https://www.ithome.com.tw/news/163841'],
 ith16:['iThome：聯防案例','iThome, two 2016 cases','https://www.ithome.com.tw/news/116961'],
@@ -183,7 +184,7 @@ const en=[
   ['Singapore petrochemical company','US$12.8M','back','Oct 2026','Staff noticed a mismatch in the documents. The scammers sent a letter with a signature and company stamp, and the payment went to Cambodia. Reported 13 days later, fully recovered.','spf29'],
   ['A Taiwan factory’s customer','US$1.05M','hold','May 2024','Someone posed as Wei Bao Precision’s Dongguan unit and sent the customer to a Hong Kong account. Found in June, reported, account frozen.','ith24'],
   ['Singapore trading firm','US$6.6M','back','Apr 2026','Two letters swapped in the domain. Paid the next day, reported the day after, fully recovered from Oman.','spf5'],
-  ['Russian buyer of a Taiwan firm','US$90,000','stop','Nov 2016','A security company spotted the fake email. Police phoned the Taiwan firm, and the payment was stopped.','ith16'],
+  ['Indian buyer of a Taiwan mold maker','US$12,450','lost','Jun 2024','The real quote asked for a 30% deposit but gave no bank details. The buyer asked for them, and a look-alike address answered. He paid the next day. The report does not say if the money came back.','fpj'],
   ['Taiwan meat importer','US$175,000','lost','Sep 2018','A .com.py address became -py.com. The real supplier called to say no money had arrived.','ith18']]},
  {k:'check',n:'Before you pay',t:'Five checks before you pay a new account',i:[
   ['Stop. Do not reply','Do not use the reply button or the phone number in that email.','spf5'],
@@ -192,5 +193,5 @@ const en=[
   ['Match the payee','The name must match the contract. A new country needs a written reason.','har'],
   ['Two people approve','For a large sum, send a small test first and wait for a yes by phone.','har']]}]}
 ];
-w.CASES={updated:'2027-01-01',S,zh,en};
+w.CASES={updated:'2027-01-02',S,zh,en};
 })(typeof window!=='undefined'?window:globalThis);
